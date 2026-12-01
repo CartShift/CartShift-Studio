@@ -6,7 +6,7 @@ type Props = { projects: PortfolioShowcaseProject[]; locale: 'en' | 'he' };
 
 const editorialCopy: Record<string, { en: string; he: string }> = {
   starlinker: { en: 'Make the connections visible.', he: 'להפוך את הקשרים לגלויים.' },
-  pileheads: { en: 'The card table, reinvented for the browser.', he: 'שולחן הקלפים, מחדש בדפדפן.' },
+  pileheads: { en: 'Engineering real-time multiplayer.', he: 'הנדסת מערכות מולטיפלייר בזמן אמת.' },
   rightflow: { en: 'From document chaos to explainable decisions.', he: 'מערימות מסמכים להחלטות שאפשר להסביר.' },
   wakemyway: { en: 'A better beginning to the day.', he: 'התחלה טובה יותר ליום.' },
   'cartshift-studio': { en: 'The infrastructure behind a working studio.', he: 'התשתית שמפעילה סטודיו אמיתי.' },
@@ -16,9 +16,7 @@ const editorialCopy: Record<string, { en: string; he: string }> = {
 function Exhibit({ project, locale, featured }: { project: PortfolioShowcaseProject; locale: Props['locale']; featured: boolean }) {
   const he = locale === 'he';
   const href = '/' + locale + '/yotam/work/' + project.slug;
-  const companion = project.slug === 'wakemyway' ? project.gallery[2]
-    : project.slug === 'pileheads' ? project.gallery[1]
-    : undefined;
+  const companion = project.slug === 'wakemyway' ? project.gallery[2] : undefined;
   return (
     <article className={'work-exhibit' + (featured ? ' work-exhibit--featured' : '')} data-work-project={project.slug}>
       <a href={href} className="work-exhibit-visual" aria-label={(he ? 'לסיפור הפרויקט: ' : 'Explore case study: ') + project.title}>
@@ -53,7 +51,7 @@ function Exhibit({ project, locale, featured }: { project: PortfolioShowcaseProj
         </ul>
         <div className="work-exhibit-actions">
           <a className="work-exhibit-primary" href={href}>{he ? 'לסיפור הפרויקט' : 'Explore case study'} <ArrowUpRight size={17} aria-hidden="true" /></a>
-          {project.liveUrl && <a className="work-exhibit-secondary" href={project.liveUrl} target="_blank" rel="noreferrer">{project.slug === 'pileheads' ? (he ? 'לשחק' : 'Play online') : (he ? 'למוצר' : 'Live product')} <ArrowUpRight size={15} aria-hidden="true" /></a>}
+          {project.liveUrl && <a className="work-exhibit-secondary" href={project.liveUrl} target="_blank" rel="noreferrer">{project.slug === 'pileheads' ? (he ? 'הדגמת המוצר' : 'Live demo') : (he ? 'למוצר' : 'Live product')} <ArrowUpRight size={15} aria-hidden="true" /></a>}
           {project.repositoryUrl && <a className="work-exhibit-secondary" href={project.repositoryUrl} target="_blank" rel="noreferrer"><Github size={16} aria-hidden="true" /> GitHub</a>}
         </div>
       </div>
