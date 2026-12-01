@@ -50,7 +50,10 @@ describe('personal portfolio showcase data', () => {
     expect(project?.repositoryUrl).toBe('https://github.com/CartShift/pileheads');
     expect(project?.hero?.src).toContain('pileheads-tabletop.webp');
     expect(project?.gallery.some(media => media.src.endsWith('/pileheads-deck.webp'))).toBe(true);
-    expect(getPortfolioShowcases('he').find(item => item.slug === 'pileheads')?.summary).toContain('54');
+    expect(project?.summary).toContain('revision-based concurrency control');
+    const he = getPortfolioShowcases('he').find(item => item.slug === 'pileheads');
+    expect(he?.summary).toContain('בקרת מקביליות');
+    expect(he?.summary).toContain('2–5');
   });
 
   it('serves every local portfolio media reference from the public directory', () => {
