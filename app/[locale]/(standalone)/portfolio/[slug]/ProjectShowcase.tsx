@@ -262,26 +262,46 @@ function StarLinkerProof({ isHebrew }: { isHebrew: boolean }) {
 }
 
 function PileheadsProof({ isHebrew }: { isHebrew: boolean }) {
-  const [played, setPlayed] = useState(false);
-  return <section data-interactive-proof="pileheads" className="bg-[#e9d8b8] px-5 py-16 sm:px-8 sm:py-24 lg:px-12">
-    <div className="mx-auto grid max-w-[1680px] gap-10 lg:grid-cols-[.65fr_1fr] lg:items-center">
-      <div>
-        <Label>{copy(isHebrew, 'המחשת חוק · לא משחק מלא', 'Rule illustration · not a full game')}</Label>
-        <h2 className="mt-6 max-w-[14ch] text-4xl font-medium tracking-tight sm:text-6xl">{copy(isHebrew, 'ארבעה קלפים. הערימה נשרפת.', 'Four of a kind. Burn the pile.')}</h2>
-        <p className="mt-5 max-w-lg text-base leading-7 text-black/70">{copy(isHebrew, 'הניחו את הקלף הרביעי כדי לראות חוק אחד בפעולה. במשחק המלא מנוע החוקים מאמת את המהלך לפני שהאנימציה מציגה אותו.', 'Play the fourth matching card to see one rule in action. In the full game, the rules engine validates the move before motion renders the result.')}</p>
-      </div>
-      <div className="bg-[#34251d] p-5 text-white sm:p-8">
-        <div className="flex min-h-32 flex-wrap items-center justify-center gap-2 sm:gap-4" aria-label={copy(isHebrew, 'ערימת קלפים', 'Card pile')}>
-          {played ? <span className="text-xl font-semibold text-[#f4d5a5]">{copy(isHebrew, 'הערימה נשרפה', 'Pile burned')}</span> : [0,1,2].map(n => <span key={n} className="grid h-24 w-16 place-items-center rounded-md border-2 border-[#b45a40] bg-[#f7e6c6] text-4xl font-black text-[#34251d] sm:h-32 sm:w-24">7</span>)}
+  const [requests, setRequests] = useState<Array<'A' | 'B'>>([]);
+  const submit = (client: 'A' | 'B') => setRequests(previous => previous.includes(client) ? previous : [...previous, client]);
+  const revision = requests.length ? 43 : 42;
+  return (
+    <section data-interactive-proof="pileheads" className="bg-[#1b2028] px-5 py-16 text-white sm:px-8 sm:py-24 lg:px-12">
+      <div className="mx-auto grid max-w-[1680px] gap-10 lg:grid-cols-[.65fr_1fr] lg:items-start">
+        <div>
+          <Label light>{copy(isHebrew, '02 / הדגמת עקביות מצב', '02 / State consistency lab')}</Label>
+          <h2 className="mt-6 max-w-[16ch] text-4xl font-medium tracking-tight sm:text-6xl">{copy(isHebrew, 'שתי בקשות. גרסה אחת.', 'Two requests. One commit.')}</h2>
+          <p className="mt-5 max-w-lg text-base leading-7 text-white/75">{copy(isHebrew, 'שני לקוחות שולחים פעולות חוקיות לכאורה על גרסה 42. בהמחשה, הפעולה הראשונה מתקבלת והשנייה נדחית כמיושנת. נסו את שני סדרי השליחה.', 'Two clients submit otherwise valid actions based on revision 42. In this illustration, the first commits and the second is rejected as stale. Try either submission order.')}</p>
+          <p className="mt-4 text-sm leading-6 text-white/60">{copy(isHebrew, 'סימולציה מקומית של מנגנון השרת, ללא חיבור למשחק חי. אימות חוקי המשחק קורה לפני השמירה.', 'Local illustration of the server mechanism, not a live game connection. Rule validation precedes persistence.')}</p>
+          <a href="https://github.com/CartShift/pileheads/blob/main/api/pilehead.js" target="_blank" rel="noreferrer" className="mt-6 inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-[#f4d5a5] underline underline-offset-4">{copy(isHebrew, 'למימוש בשרת', 'Inspect the server implementation')} <ArrowUpRight aria-hidden="true" className="size-4" /></a>
         </div>
-        <div className="mt-5 flex flex-wrap gap-3 border-t border-white/25 pt-5">
-          <button type="button" data-proof-action onClick={() => setPlayed(true)} disabled={played} className="min-h-11 rounded-full bg-[#f4d5a5] px-5 py-3 text-sm font-bold text-[#34251d] disabled:opacity-50">{copy(isHebrew, 'לשחק 7', 'Play 7')}</button>
-          <button type="button" onClick={() => setPlayed(false)} disabled={!played} className="min-h-11 rounded-full border border-white/40 px-5 py-3 text-sm text-white disabled:opacity-50">{copy(isHebrew, 'איפוס', 'Reset')}</button>
+        <div className="min-w-0 border border-white/15 bg-[#111318] p-4 sm:p-7">
+          <div className="grid gap-3 sm:grid-cols-2" dir="ltr">
+            {(['A', 'B'] as const).map(client => (
+              <div key={client} className="min-w-0 border border-white/15 bg-white/5 p-4">
+                <p className="font-mono text-xs text-white/65">CLIENT {client} / REV 42</p>
+                <button type="button" data-proof-action={client} onClick={() => submit(client)} disabled={requests.includes(client)} className="mt-4 min-h-11 w-full rounded-md bg-[#f4d5a5] px-3 py-2 text-sm font-semibold text-[#111318] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white disabled:opacity-50">{copy(isHebrew, 'שליחת פעולה', 'Submit action')} {client}</button>
+              </div>
+            ))}
+          </div>
+          <div className="mt-5 flex flex-wrap items-center justify-between gap-3 border-y border-white/15 py-4">
+            <p className="text-sm font-semibold">{copy(isHebrew, 'מצב השרת', 'Authoritative state')}</p>
+            <span data-room-revision={revision} dir="ltr" className="font-mono text-xl text-[#f4d5a5]">REV {revision}</span>
+          </div>
+          <div role="log" aria-live="polite" aria-label={copy(isHebrew, 'יומן אירועי השרת', 'Server event log')} dir="ltr" className="mt-4 min-h-40 space-y-2 break-words font-mono text-xs leading-6 sm:text-sm">
+            <p className="text-white/60">[INIT] room revision 42</p>
+            {requests.map((client, index) => (
+              <div key={client} data-proof-result={index === 0 ? 'committed' : 'stale'}>
+                <p className="text-white/75">[HTTP] Client {client} · revision 42</p>
+                {index === 0 ? <><p className="text-emerald-300">[200] committed · revision 43</p><p className="text-sky-300">[WS] invalidate · revision 43</p></> : <><p className="text-rose-300">[409] stale_revision</p><p className="text-sky-300">[RECOVERY] fetch current private view</p></>}
+              </div>
+            ))}
+          </div>
+          <button type="button" data-proof-reset onClick={() => setRequests([])} disabled={!requests.length} className="mt-5 min-h-11 rounded-md border border-white/40 px-5 py-2 text-sm text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white disabled:opacity-50">{copy(isHebrew, 'איפוס הסימולציה', 'Reset simulation')}</button>
         </div>
-        <p className="mt-4 min-h-12 text-sm leading-6 text-white/85" aria-live="polite">{played ? copy(isHebrew, 'ארבעה קלפים זהים רצופים השלימו את התנאי לשריפת הערימה.', 'Four consecutive matching cards completed the condition for burning the pile.') : copy(isHebrew, 'שלושה קלפים זהים בראש הערימה. נסו להוסיף את הרביעי.', 'Three matching cards are on top of the pile. Try adding the fourth.')}</p>
       </div>
-    </div>
-  </section>;
+    </section>
+  );
 }
 
 function StarLinkerStory({ project, isHebrew, reveal, onOpen }: StoryProps) {
@@ -921,92 +941,93 @@ function CartShiftStory({ project, isHebrew, reveal, onOpen }: StoryProps) {
 
 function PileheadsStory({ project, isHebrew, reveal, onOpen }: StoryProps) {
   const hero = project.hero;
-  const [back, result, opening, deck] = project.gallery;
-
+  const decisions: Array<[string, string, string]> = [
+    ['Deterministic engine', copy(isHebrew, 'מנוע ללא תלות בפלטפורמה, עם RNG מבוסס seed, שעון מוזרק וגרסאות snapshot. אותם חוקים משמשים את הדפדפן, השרת והסימולציות.', 'A platform-independent engine with seeded RNG, an injected clock and versioned snapshots. Browser, server and simulations share the rules.'), 'https://github.com/CartShift/pileheads/tree/main/packages/game-engine'],
+    ['Optimistic concurrency', copy(isHebrew, 'השרת בודק את גרסת החדר לפני עדכון המצב. עדכון מותנה בגרסה מונע משתי בקשות מתחרות לדרוס זו את זו; בקשה מיושנת מקבלת 409.', 'The server checks room revisions and commits conditionally, preventing competing requests from silently overwriting one another. Stale requests receive HTTP 409.'), 'https://github.com/CartShift/pileheads/blob/main/api/pilehead.js'],
+    ['Authenticated real-time', copy(isHebrew, 'WebSockets מעבירים התראות על גרסה חדשה ותגובות; HTTP משמש לפעולות ולשליפת מצב. סנכרון בין מופעי שרת, heartbeat ו-polling מסייעים בהתאוששות.', 'Authenticated sockets carry revision invalidations and reactions; HTTP handles commands and state retrieval. Cross-instance reconciliation, heartbeats and polling support recovery.'), 'https://github.com/CartShift/pileheads/blob/main/scripts/realtime-hub.cjs'],
+    ['Privacy by seat', copy(isHebrew, 'השרת יוצר תצוגת מצב נפרדת לכל שחקן, ללא היד הפרטית של יריב או הקלפים הסמויים בחפיסה. טוקני session נשמרים כ-hash.', 'The server projects a seat-specific view instead of exposing opponents’ private hands or the hidden stock. Session tokens are stored as hashes.'), 'https://github.com/CartShift/pileheads/blob/main/api/pilehead.js'],
+    ['Event-driven presentation', copy(isHebrew, 'האנימציות מתארות אירועים שאושרו במנוע או בשרת. הן אינן קובעות את סדר הפעולות או את תוצאתן, גם בהתערבויות מחוץ לתור.', 'Motion renders events committed by the engine or server. It never determines action priority or outcomes, even during out-of-turn interactions.'), 'https://github.com/CartShift/pileheads/blob/main/docs/ARCHITECTURE.md'],
+    ['Verification & delivery', copy(isHebrew, 'בדיקות רגרסיה למנוע, פרטיות, פרוטוקול ופעולות בדפדפן לצד סימולציות עם seed. Vercel ו-Neon הם יעד הפריסה; Render נשמר כחלופה.', 'Engine, privacy, protocol and browser regression suites complement seeded simulations. Vercel and Neon are the hosting target, with Render retained as fallback.'), 'https://github.com/CartShift/pileheads/blob/main/docs/vercel-hosting.md'],
+  ];
   return (
     <>
-      <section className="relative overflow-hidden bg-[#241b18] px-5 pb-16 pt-32 text-white sm:px-8 sm:pb-24 lg:px-12">
-        <div className="mx-auto grid max-w-[1680px] items-center gap-12 lg:grid-cols-[.8fr_1.2fr] lg:gap-16">
+      <section className="relative overflow-hidden bg-[#111318] px-5 pb-16 pt-32 text-white sm:px-8 sm:pb-24 lg:px-12">
+        <div className="mx-auto grid max-w-[1680px] items-center gap-12 lg:grid-cols-[.95fr_1fr] lg:gap-16">
           <div>
-            <Label light>{project.number} · {copy(isHebrew, 'משחק פיזי ודיגיטלי', 'Physical-first game')}</Label>
+            <Label light>{project.number} / {copy(isHebrew, 'פרויקט הנדסי עצמאי', 'Independent engineering project')}</Label>
             <motion.h1 {...reveal} dir="ltr" className="mt-8 text-[15vw] font-black leading-[.85] tracking-[-.065em] text-[#f4d5a5] sm:text-[11vw] lg:text-[6.6vw]">PILEHEADS</motion.h1>
-            <p className="mt-8 max-w-xl text-xl leading-8 text-white/80 sm:text-2xl">{copy(isHebrew, 'אותו שולחן, גם כשכל שחקן נמצא במקום אחר.', 'One tabletop, even when everyone is somewhere else.')}</p>
-            <p className="mt-5 max-w-xl text-base leading-7 text-white/65">{project.summary}</p>
+            <p className="mt-8 max-w-xl text-2xl leading-tight tracking-tight sm:text-4xl">{copy(isHebrew, 'הנדסת מערכות מולטיפלייר בזמן אמת.', 'Engineering real-time multiplayer.')}</p>
+            <p className="mt-5 max-w-xl text-base leading-7 text-white/75">{project.summary}</p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <a href="https://pileheads.com/play" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full bg-[#f4d5a5] px-5 py-3 text-sm font-semibold text-[#241b18]">{copy(isHebrew, 'למשחק בדפדפן', 'Play in browser')} <ArrowUpRight className="size-4" /></a>
-              <a href="https://pileheads.com/pilehead/gallery.html" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-white/30 px-5 py-3 text-sm text-white">{copy(isHebrew, 'גלריית הקלפים', 'Deck gallery')} <ArrowUpRight className="size-4" /></a>
+              <a href="https://github.com/CartShift/pileheads" target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center gap-2 rounded-full bg-[#f4d5a5] px-5 py-3 text-sm font-semibold text-[#111318]"><Github aria-hidden="true" className="size-4" /> {copy(isHebrew, 'קוד המקור', 'Source code')}</a>
+              <a href="https://pileheads.com/play" target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center gap-2 rounded-full border border-white/40 px-5 py-3 text-sm text-white">{copy(isHebrew, 'הדגמת המוצר', 'Live demo')} <ArrowUpRight aria-hidden="true" className="size-4" /></a>
             </div>
           </div>
-          {hero ? <motion.figure {...reveal} className="bg-[#f0d7b4] p-4 sm:p-8">
-            <Screen media={hero} onOpen={() => onOpen(hero)} eager mode="bare" />
-            <figcaption className="mt-4 text-sm leading-6 text-[#241b18]">{hero.caption}</figcaption>
-          </motion.figure> : null}
+          <div className="grid grid-cols-2 gap-px border border-white/15 bg-white/15">
+            {[
+              ['2–5', copy(isHebrew, 'מושבים בחדר', 'Seats per room')],
+              ['01', copy(isHebrew, 'מנוע חוקים קנוני', 'Canonical rules engine')],
+              ['Server', copy(isHebrew, 'מקור הסמכות במצב מקוון', 'Online state authority')],
+              ['WS + HTTP', copy(isHebrew, 'שכבת תקשורת משולבת', 'Hybrid transport')],
+            ].map(([value, label]) => <div key={value} className="min-w-0 bg-[#191c22] p-4 sm:p-7"><p dir="ltr" className="break-words text-2xl font-semibold tracking-tight text-[#f4d5a5] sm:text-4xl">{value}</p><p className="mt-3 text-sm leading-6 text-white/70">{label}</p></div>)}
+          </div>
         </div>
       </section>
       <ProjectSnapshot project={project} isHebrew={isHebrew} />
-      <section className="bg-[#f0d7b4] px-5 py-20 sm:px-8 sm:py-28 lg:px-12">
-        <div className="mx-auto grid max-w-[1680px] items-center gap-12 lg:grid-cols-[1fr_.42fr] lg:gap-20">
-          <motion.div {...reveal}>
-            <Label>{copy(isHebrew, 'אתגר המוצר', 'The product challenge')}</Label>
-            <h2 className="mt-7 max-w-[13ch] text-[12vw] font-medium leading-[.86] tracking-[-.06em] sm:text-[7vw] lg:text-[5vw]">{copy(isHebrew, 'לשמור על הקצב של משחק אמיתי.', 'Keep the rhythm of a real card game.')}</h2>
-            <p className="mt-8 max-w-2xl text-lg leading-8 text-black/70">{copy(isHebrew, 'המשחק משלב שלוש שכבות קלפים, פעולות מיוחדות והתערבויות מהירות מחוץ לתור. הסימולטור מאפשר לבדוק את החוקים, בעוד שעיצוב החפיסה הפיזית מכתיב חוויית משחק ברורה וטקטילית.', 'Three layers of cards, special actions and fast out-of-turn interventions make the rules deceptively complex. The simulator helps explore the rules while the physical deck informs a clear, tactile experience.')}</p>
-            <div className="mt-10 grid grid-cols-2 gap-4 border-t border-black/20 pt-6">
-              <div><p className="text-5xl font-medium tracking-tight">54</p><p className="mt-2 text-sm">{copy(isHebrew, 'קלפים בחפיסה', 'Cards in the deck')}</p></div>
-              <div><p className="text-5xl font-medium tracking-tight">2–5</p><p className="mt-2 text-sm">{copy(isHebrew, 'שחקנים', 'Players')}</p></div>
+      <section data-pileheads-architecture className="bg-[#111318] px-5 py-16 text-white sm:px-8 sm:py-24 lg:px-12">
+        <div className="mx-auto grid max-w-[1680px] gap-10 lg:grid-cols-[.65fr_1fr] lg:gap-20">
+          <div>
+            <Label light>{copy(isHebrew, '01 / ארכיטקטורת מערכת', '01 / System architecture')}</Label>
+            <h2 className="mt-6 text-4xl font-medium tracking-tight sm:text-6xl">{copy(isHebrew, 'מנוע אחד. מצב אחד מוסמך.', 'One engine. One authoritative state.')}</h2>
+            <p className="mt-6 max-w-lg text-base leading-7 text-white/75">{copy(isHebrew, 'האתגר הוא לא ציור קלפים אלא תיאום בין לקוחות, שמירה על פרטיות ופעולות בזמן אמת. במצב מקומי הדפדפן משתמש במנוע ישירות; במצב מקוון רק השרת מאשר ושומר את המצב.', 'The challenge is coordinating clients, preserving hidden information and handling real-time interactions. Local play uses the engine directly; online state is validated and persisted only by the server.')}</p>
+            <p className="mt-6 text-sm leading-6 text-white/65">{copy(isHebrew, 'התרשים מציג את נתיב הפקודות המקוון ואת ערוץ ההתאוששות בנפרד.', 'The diagram separates the online command path from the notification and recovery path.')}</p>
+          </div>
+          <figure className="min-w-0 border border-white/15 bg-[#191c22] p-4 sm:p-7">
+            <div dir="ltr" className="space-y-3 text-center font-mono text-xs sm:text-sm">
+              <div className="grid grid-cols-2 gap-3">{['Client A', 'Client B'].map(client => <div key={client} className="border border-white/20 p-3">{client}<p className="mt-1 text-white/60">React / Next.js</p></div>)}</div>
+              <p className="text-[#f4d5a5]">↓ HTTP commands</p>
+              <div className="border border-[#f4d5a5]/60 bg-[#f4d5a5]/10 p-4"><p className="font-semibold">Authoritative Node.js API</p><p className="mt-2 text-white/70">Session · validation · revision</p></div>
+              <p className="text-white/65">↕ validate / return transition</p>
+              <div className="border border-white/20 p-4">Shared deterministic engine<p className="mt-1 text-white/60">Rules · seeded RNG · events</p></div>
+              <p className="text-[#f4d5a5]">↓ API commits conditional update</p>
+              <div className="border border-white/20 p-4">Neon PostgreSQL<p className="mt-1 text-white/60">Room state + revision</p></div>
+              <div className="grid gap-3 border-t border-dashed border-white/25 pt-4 sm:grid-cols-2">
+                <div className="border border-white/20 p-3">WebSocket ↗<p className="mt-1 text-white/60">Revision invalidation</p></div>
+                <div className="border border-white/20 p-3">HTTP ↗<p className="mt-1 text-white/60">Private view / polling</p></div>
+              </div>
             </div>
-          </motion.div>
-          {back ? <motion.figure {...reveal} className="mx-auto w-full max-w-[280px]">
-            <Screen media={back} onOpen={() => onOpen(back)} mode="bare" />
-            <figcaption className="mt-4 text-sm leading-6 text-black/65">{back.caption}</figcaption>
-          </motion.figure> : null}
+            <figcaption className="mt-5 text-xs leading-5 text-white/65">{copy(isHebrew, 'תרשים מפושט. המנוע מחזיר מעבר מצב ל-API; ה-API שומר את המצב. הלקוחות מקבלים התראה ושולפים תצוגה מסוננת.', 'Simplified architecture. The engine returns a transition to the API, which persists it. Clients receive an invalidation and fetch their filtered view.')}</figcaption>
+          </figure>
         </div>
       </section>
-      {result && (
-        <section className="bg-[#183b34] px-5 py-16 text-[#fff0ce] sm:px-8 lg:px-12">
-          <div className="mx-auto grid max-w-5xl items-center gap-8 md:grid-cols-[1fr_.65fr] md:gap-16">
-            <div>
-              <h2 className="text-4xl font-black tracking-tight sm:text-6xl">{copy(isHebrew, 'איך נגמר הסיבוב?', 'How did the round end?')}</h2>
-              <p className="mt-5 max-w-md text-lg leading-7">{result.caption}</p>
-            </div>
-            <Screen media={result} onOpen={() => onOpen(result)} mode="bare" />
-          </div>
-        </section>
-      )}
-      {opening && deck && (
-        <section className="bg-[#f7ead2] px-5 py-16 text-[#241b18] sm:px-8 lg:px-12">
-          <div className="mx-auto grid max-w-6xl gap-10 md:grid-cols-2">
-            {[opening, deck].map(media => (
-              <figure key={media.src} className="min-w-0">
-                <Screen media={media} onOpen={() => onOpen(media)} mode="bare" />
-                <figcaption className="mt-3 text-sm leading-6">{media.caption}</figcaption>
-              </figure>
-            ))}
-          </div>
-        </section>
-      )}
       <PileheadsProof isHebrew={isHebrew} />
-      <TechnicalEvidence isHebrew={isHebrew} dark
-        eyebrow={copy(isHebrew, 'ארכיטקטורת המשחק', 'Game architecture')}
-        title={copy(isHebrew, 'החוקים קובעים. האנימציה מציגה.', 'Rules decide. Motion tells the story.')}
-        body={copy(isHebrew, 'מנוע חוקים משותף מאמת מהלכים. בחדרים מקוונים השרת שומר את המצב ב-Neon PostgreSQL עם בקרת גרסאות, והלקוחות מקבלים תצוגות מוגבלות לפי שחקן ועדכוני WebSocket עם גיבוי HTTP.', 'A shared rules engine validates moves. Online rooms persist revisioned state in Neon PostgreSQL and return seat-specific views. WebSocket updates notify clients of changes, with HTTP polling as a fallback.')}
-        steps={['React tabletop', 'Room commands', 'Shared rules engine', 'Neon + room revisions', 'Private views + WebSocket']}
-      />
-      <EngineeringDecisions isHebrew={isHebrew} items={[
-        [copy(isHebrew, 'הוגנות לפני אנימציה', 'Fairness before effects'), copy(isHebrew, 'האנימציה מתארת אירוע שכבר אושר במנוע או בשרת ואינה קובעת את תוצאת המהלך.', 'Motion describes committed events; it never determines the outcome or priority of an action.')],
-        [copy(isHebrew, 'מידע פרטי לפי שחקן', 'Private by seat'), copy(isHebrew, 'השרת מחזיר לכל שחקן רק את המידע שהוא רשאי לראות ומשתמש בגרסאות חדר כדי להתמודד עם מהלכים מתנגשים.', 'Seat-specific responses protect hidden cards, while room revisions resolve competing requests.')],
-        [copy(isHebrew, 'חוקים שניתנים לשחזור', 'Reproducible rules'), copy(isHebrew, 'בוטים, סימולציות עם seed ובדיקות רגרסיה מאפשרים לשחזר מקרי קצה בלי להחליף בדיקות עם בני אדם.', 'Bots, seeded simulations and regression tests reproduce edge cases without replacing human playtests.')],
-      ]} />
+      <section className="bg-[#f7f5f0] px-5 py-16 text-[#171719] sm:px-8 sm:py-24 lg:px-12">
+        <div className="mx-auto max-w-[1680px]">
+          <Label>{copy(isHebrew, '03 / עומק הנדסי', '03 / Engineering deep dive')}</Label>
+          <h2 className="mt-5 max-w-3xl text-4xl font-medium tracking-tight sm:text-6xl">{copy(isHebrew, 'ההחלטות שמאחורי המערכת.', 'The decisions behind the system.')}</h2>
+          <div className="mt-10 grid gap-px bg-black/15 sm:grid-cols-2 lg:grid-cols-3">
+            {decisions.map(([title, body, href], index) => <article key={title} className="flex min-w-0 flex-col bg-[#f7f5f0] p-5 sm:p-7"><span className="font-mono text-xs text-black/60">{String(index + 1).padStart(2, '0')}</span><h3 dir="ltr" className="mt-5 text-2xl font-medium tracking-tight">{title}</h3><p className="mt-4 flex-1 text-sm leading-7 text-black/75">{body}</p><a href={href} target="_blank" rel="noreferrer" className="mt-5 inline-flex min-h-11 items-center gap-2 self-start text-sm font-semibold underline underline-offset-4">{copy(isHebrew, 'למקור בקוד', 'Inspect source')} <ArrowUpRight aria-hidden="true" className="size-4" /></a></article>)}
+          </div>
+        </div>
+      </section>
+      {hero && <section className="bg-[#191c22] px-5 py-16 text-white sm:px-8 lg:px-12">
+        <div className="mx-auto grid max-w-[1680px] items-center gap-8 lg:grid-cols-[.5fr_1fr]">
+          <div><Label light>{copy(isHebrew, '04 / המערכת בפעולה', '04 / Product evidence')}</Label><h2 className="mt-5 text-4xl font-medium tracking-tight">{copy(isHebrew, 'ההנדסה מאחורי הממשק.', 'Engineering behind the interface.')}</h2><p className="mt-5 text-base leading-7 text-white/75">{copy(isHebrew, 'שולחן המשחק הוא שכבת התצוגה של המנוע המשותף. התמונה מציגה משחק מקומי מול בוט, לא הוכחה לסנכרון מרחוק.', 'The tabletop is the presentation layer of the shared engine. This capture shows local bot play, not proof of remote synchronization.')}</p></div>
+          <figure className="min-w-0 border border-white/15 p-3 sm:p-5"><Screen media={hero} onOpen={() => onOpen(hero)} mode="bare" /><figcaption className="mt-4 text-sm leading-6 text-white/70">{hero.caption}</figcaption></figure>
+        </div>
+      </section>}
       <section className="bg-white px-5 py-16 sm:px-8 lg:px-12">
         <div className="mx-auto max-w-[1680px]">
-          <Label>{copy(isHebrew, 'סטטוס נוכחי', 'Current status')}</Label>
-          <p className="mt-5 max-w-3xl text-lg leading-8 text-black/70">{copy(isHebrew, 'המוצר נמצא בשלב Playtest פעיל. בדיקות אוטומטיות תומכות בפיתוח, אך אינן תחליף לאימות משחק מרובה משתתפים במכשירים אמיתיים. אפליקציות native והשקה מסחרית עדיין אינן מוצגות כיכולות שהושלמו.', 'An active playtest product. Automated checks support development, but do not replace real-device multiplayer acceptance. Native apps and commercial release are not presented as completed work.')}</p>
-          <a href="https://github.com/CartShift/pileheads/blob/main/docs/CASE-STUDY.md" target="_blank" rel="noreferrer" className="mt-6 inline-flex items-center gap-2 font-semibold underline underline-offset-4">{copy(isHebrew, 'למסמך ההנדסי בריפו', 'Read the engineering case study')} <ArrowUpRight className="size-4" /></a>
+          <Label>{copy(isHebrew, '05 / סטטוס ואימות', '05 / Status & verification')}</Label>
+          <p className="mt-5 max-w-3xl text-lg leading-8 text-black/70">{copy(isHebrew, 'מוצר בשלב Playtest פעיל. תיעוד הפריסה מציין בדיקת multiplayer אוטומטית בסביבת Vercel מדורגת ב-26 בנובמבר 2026. זו אינה הוכחה לזמינות כיום או לקבלה במכשירים אמיתיים. השקה מסחרית ואפליקציות native אינן מוצגות כהושלמו.', 'An active playtest product. The hosting record documents an automated multiplayer smoke test on staged Vercel on November 26, 2026. That is not proof of current availability or real-device acceptance. Commercial release and native apps are not presented as complete.')}</p>
+          <a href="https://github.com/CartShift/pileheads/blob/main/docs/vercel-hosting.md" target="_blank" rel="noreferrer" className="mt-6 inline-flex min-h-11 items-center gap-2 font-semibold underline underline-offset-4">{copy(isHebrew, 'תיעוד הפריסה והבדיקות', 'Hosting and verification record')} <ArrowUpRight aria-hidden="true" className="size-4" /></a>
         </div>
       </section>
-      <ProjectCredits project={project} isHebrew={isHebrew} tone="light" lead={copy(isHebrew, 'מוצר עצמאי שבניתי מהרעיון וחוקי המשחק ועד למערכת המולטיפלייר.', 'An independent product I built from the first game rules to the multiplayer system.')} />
+      <ProjectCredits project={project} isHebrew={isHebrew} tone="light" lead={copy(isHebrew, 'פרויקט עצמאי שבו הובלתי את הארכיטקטורה, מנוע החוקים, פיתוח Full-stack, חוויית המשתמש ותהליכי האימות והפריסה.', 'An independent project where I led architecture, game-engine design, full-stack implementation, interaction design, verification and deployment.')} />
     </>
   );
 }
+
 
 function ProjectCredits({ project, isHebrew, tone, lead }: { project: PortfolioShowcaseProject; isHebrew: boolean; tone: 'light' | 'dark'; lead: string }) {
   const dark = tone === 'dark';
