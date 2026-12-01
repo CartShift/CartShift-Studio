@@ -116,8 +116,19 @@ async function main() {
             assert(await page.waitForSelector('[data-interactive-proof="starlinker"] button:nth-child(2)[aria-pressed="true"]'), name + ': graph illustration failed');
           }
           if (storySlug === 'pileheads') {
-            await page.click('[data-interactive-proof="pileheads"] [data-proof-action]');
-            assert(await page.$('[data-interactive-proof="pileheads"] [data-proof-action]:disabled'), name + ': rule illustration failed');
+            const lab = '[data-interactive-proof="pileheads"]';
+            assert(await page.$('[data-pileheads-architecture]'), name + ': missing architecture');
+            for (const [first, second] of [['A', 'B'], ['B', 'A']]) {
+              await page.click(lab + ' [data-proof-action="' + first + '"]');
+              await page.waitForSelector(lab + ' [data-room-revision="43"]');
+              await page.waitForSelector(lab + ' [data-proof-result="committed"]');
+              await page.click(lab + ' [data-proof-action="' + second + '"]');
+              await page.waitForSelector(lab + ' [data-proof-result="stale"]');
+              assert(await page.$(lab + ' [data-room-revision="43"]'), name + ': stale request changed revision');
+              await page.click(lab + ' [data-proof-reset]');
+              await page.waitForSelector(lab + ' [data-room-revision="42"]');
+              assert(!(await page.$(lab + ' [data-proof-result]')), name + ': reset failed');
+            }
           }
         }
         if (test.page === 'about') {
