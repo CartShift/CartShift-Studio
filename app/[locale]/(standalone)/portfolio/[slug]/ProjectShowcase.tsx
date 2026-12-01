@@ -51,28 +51,25 @@ function Screen({
   mode?: 'desktop' | 'phone' | 'bare';
   className?: string;
 }) {
-  const shell =
-    mode === 'phone'
-      ? 'aspect-[9/16] rounded-[2.2rem] bg-[#101012] p-2.5 shadow-[0_35px_100px_rgba(0,0,0,.24)] sm:p-3'
-      : mode === 'bare'
-        ? 'bg-transparent'
-        : 'aspect-[16/10] bg-white p-2 shadow-[0_28px_90px_rgba(18,18,20,.14)] sm:p-3';
+  const frame = mode === 'desktop' ? 'laptop' : mode;
 
   return (
     <button
       type="button"
       onClick={onOpen}
-      className={`group relative block w-full overflow-hidden text-start focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#111113] ${shell} ${className}`}
+      className={`showcase-device showcase-device--${frame} group relative block w-full text-start ${className}`}
+      data-device-frame={frame}
       aria-label={media.alt}
     >
-      <ProductImage
-        media={media}
-        eager={eager}
-        className={`h-full w-full transition-transform duration-700 ease-out group-hover:scale-[1.01] ${mode === 'phone' ? 'rounded-[1.55rem]' : ''}`}
-      />
-      <span className="absolute end-3 top-3 rounded-full bg-[#111113] px-3 py-2 text-[8px] font-semibold uppercase tracking-[0.14em] text-white opacity-0 transition-opacity group-hover:opacity-100">
-        ↗
+      <span className="showcase-device__body">
+        <span className="showcase-device__display">
+          <ProductImage media={media} eager={eager} className="showcase-device__image" />
+          <span aria-hidden="true" className="showcase-device__expand">
+            <ArrowUpRight className="size-4" />
+          </span>
+        </span>
       </span>
+      {frame === 'laptop' && <span aria-hidden="true" className="showcase-device__base" />}
     </button>
   );
 }
@@ -938,7 +935,7 @@ function PileheadsStory({ project, isHebrew, reveal, onOpen }: StoryProps) {
             </div>
           </div>
           {hero ? <motion.figure {...reveal} className="bg-[#f0d7b4] p-4 sm:p-8">
-            <Screen media={hero} onOpen={() => onOpen(hero)} eager mode="bare" />
+            <Screen media={hero} onOpen={() => onOpen(hero)} eager />
             <figcaption className="mt-4 text-sm leading-6 text-[#241b18]">{hero.caption}</figcaption>
           </motion.figure> : null}
         </div>
@@ -977,7 +974,7 @@ function PileheadsStory({ project, isHebrew, reveal, onOpen }: StoryProps) {
           <div className="mx-auto grid max-w-6xl gap-10 md:grid-cols-2">
             {[opening, deck].map(media => (
               <figure key={media.src} className="min-w-0">
-                <Screen media={media} onOpen={() => onOpen(media)} mode="bare" />
+                <Screen media={media} onOpen={() => onOpen(media)} mode={media === opening ? 'desktop' : 'bare'} />
                 <figcaption className="mt-3 text-sm leading-6">{media.caption}</figcaption>
               </figure>
             ))}
