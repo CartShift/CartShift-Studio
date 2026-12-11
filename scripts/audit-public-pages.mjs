@@ -47,7 +47,7 @@ for (const locale of ['he', 'en']) {
       ];
       if (!suffix) checks.push([document.querySelectorAll('figure blockquote').length >= 3, 'real testimonials missing from home']);
       if (suffix === '/free-store-review') checks.push([html.includes(locale === 'he' ? 'מה ההבדל בין סקירה' : 'Which review is right'), 'review scopes not explained']);
-      if (suffix === '/work/stiletto-piercing-disposable-jewelry-supply') checks.push([html.includes(locale === 'he' ? 'לפני השקה' : 'not yet launched'), 'Stiletto prelaunch note missing']);
+      if (suffix === '/work/stiletto-piercing-disposable-jewelry-supply') checks.push([html.includes(locale === 'he' ? 'החנות המחודשת באוויר' : 'Redesigned storefront live'), 'Stiletto live status missing']);
       const errors = checks.filter(([pass]) => !pass).map(([, message]) => message);
       if (errors.length) failed.push({ route, errors });
       checked++;

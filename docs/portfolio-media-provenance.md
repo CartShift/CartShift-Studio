@@ -8,3 +8,5 @@
 - PILEHEADS round result: the game's exported share card for a two-player round. The portfolio serves a WebP derivative and displays it separately from the original deck artwork.
 
 - Live web captures: two desktop states from a local PILEHEADS bot match and StarLinker’s public interactive dependency demo with fictional project data. WebP copies crop surrounding margins. The corresponding original JPEGs are in the live capture archive.
+
+- Stiletto: reviewed real desktop screenshots captured on December 11, 2026 from the public Shopify storefront, with only the browser scrollbar cropped. The hero is the homepage (https://stilettopiercing.co.il/); gallery-01 shows the taper collection (https://stilettopiercing.co.il/collections/tapers); gallery-02, gallery-03 and gallery-04 show the 16G taper product page, the product-level bulk-order dialog with a temporary selection, and the embedded buying guide (https://stilettopiercing.co.il/products/tapers-16g). No cart submission or transaction was made. The separate professional-resources page returned 404 during verification; the development-only cross-product workspace is not claimed as live.

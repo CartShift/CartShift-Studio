@@ -1,277 +1,214 @@
 ---
-title: 'Stiletto Piercing Supply Storefront'
-slug: 'stiletto-piercing-disposable-jewelry-supply'
-client: 'Stiletto Piercing'
-projectStage: 'New Shopify theme in review — not yet launched'
-industry: 'Professional Beauty & Piercing'
-platform: 'Shopify'
+title: Stiletto | Shopify for Professional Piercing Studios
+slug: stiletto-piercing-disposable-jewelry-supply
+client: Stiletto Piercing
+platform: Shopify
 duration: ''
 featured: true
 portfolioOrder: 3
-siteUrl: 'https://stilettopiercing.co.il/'
+siteUrl: https://stilettopiercing.co.il/
 brand:
-  primary: '#8728af'
-  accent: '#75bcfb'
-thumbnail: '/images/case-studies/stiletto-piercing-disposable-jewelry-supply/hero.jpg'
-heroImage: '/images/case-studies/stiletto-piercing-disposable-jewelry-supply/hero.jpg'
+  primary: '#bd205b'
+  accent: '#ec8bb0'
+thumbnail: /images/case-studies/stiletto-piercing-disposable-jewelry-supply/hero.jpg
+heroImage: /images/case-studies/stiletto-piercing-disposable-jewelry-supply/hero.jpg
+projectStage: Redesigned storefront live
+industry: Professional Piercing & B2B Supply
+summary: A Hebrew-first Shopify redesign with gauge-led catalog discovery, technical product pages and a custom multi-variant ordering interface for professional studios.
 hero:
-  image: '/images/case-studies/stiletto-piercing-disposable-jewelry-supply/hero.jpg'
-  alt: 'Stiletto Piercing homepage featuring biodegradable packaging and a bold branded hero'
-  supportingCopy: 'A sharper Shopify storefront for a specialized piercing supply catalog, built to make disposable workflows, sterile standards, and product discovery easier for professional buyers.'
+  image: /images/case-studies/stiletto-piercing-disposable-jewelry-supply/hero.jpg
+  alt: Live Stiletto homepage with professional piercing needle packs and category navigation
+  supportingCopy: 'More than a visual refresh: a specialized Shopify buying experience that helps studios find the right product options and assemble an order with less repetition.'
 overview:
-  title: 'Giving a niche B2B catalog a stronger brand voice and clearer buying flow'
-  summary: 'The goal was to make the storefront feel more deliberate than a generic product grid. We organized the experience around category context, cleaner merchandising, and stronger product storytelling so studio owners can understand what they are buying faster and trust the standards behind it.'
-summary: 'A brand-led Shopify storefront for disposable piercing tools and studio equipment, with clearer category framing, stronger product pages, and a more confident professional-facing experience.'
+  title: From a product catalog to a professional buying experience
+  summary: Piercing studios shop by gauge, length, connector and pack size, often buying several variants of one product. We redesigned the storefront around that workflow, combining a Hebrew RTL design system, clearer product information and custom Shopify purchasing interfaces. The refreshed storefront and product-level bulk ordering are live.
 cta:
-  title: 'Selling a technical B2B catalog on Shopify?'
-  description: 'We can make complex products, standards, and purchase policies easier for professional buyers to understand and act on.'
+  title: Need Shopify to fit the way your business customers actually buy?
+  description: We design and develop custom Shopify experiences for complex catalogs, technical products and repeat B2B purchasing.
 deliverables:
-  - title: 'B2B-first storefront framing'
-    description: 'Surfaced the business-only purchasing context early so the commercial model feels clear from the first interaction.'
-  - title: 'Sharper category and collection structure'
-    description: 'Organized the catalog around practical studio workflows so sterile tools, accessories, and equipment are easier to browse with purpose.'
-  - title: 'Product detail storytelling'
-    description: 'Built product pages that pair large imagery, specifications, and purchasing context in a format that is faster to scan.'
-  - title: 'Brand-led visual direction'
-    description: 'Leaned into the brand palette and packaging language so the storefront feels distinctive instead of interchangeable.'
-  - title: 'Trust and standards narrative'
-    description: 'Brought clean-room context, sterile production language, and disposable-tool positioning into the visible brand story.'
+- title: Hebrew-first storefront redesign
+  description: Rebuilt the homepage, navigation and category presentation around professional buyers; unified typography, layout, brand colors and RTL behavior across the theme.
+- title: Catalog discovery by technical attributes
+  description: Added gauge-oriented category navigation, filters and product-card specifications so buyers can narrow a specialized catalog by relevant attributes.
+- title: Technical product pages
+  description: Reworked variant selectors, product media, pack-size and price presentation, and contextual information around connection type and length.
+- title: Custom multi-variant bulk ordering
+  description: Developed a product-level order dialog with searchable variant rows, SKUs, individual quantities, prices and a selection summary, designed to add the selected variants to the Shopify cart together.
+- title: Professional guides and manufacturer resources
+  description: Integrated contextual terminology, collection guides, links to manufacturer documents and relevant studio supplies directly into the shopping journey.
+- title: Theme engineering and purchase safeguards
+  description: Implemented custom Shopify Liquid sections, JavaScript quantity handling, cart safeguards, responsive RTL hardening, accessibility refinements and SEO content structure.
+- title: Additional studio procurement tools
+  description: We also developed a separate cross-product fast-order workspace, browser-local saved lists, a curated equipment finder and calendar file export; these are not presented as publicly launched features.
 gallery:
-  - image: '/images/case-studies/stiletto-piercing-disposable-jewelry-supply/hero.jpg'
-    alt: 'Stiletto homepage hero promoting the biodegradable product line'
-    caption: 'The homepage opens with a bold branded visual instead of a neutral catalog view, immediately signaling what makes the line distinctive.'
-  - image: '/images/case-studies/stiletto-piercing-disposable-jewelry-supply/gallery-01.jpg'
-    alt: 'Stiletto about page presenting the brand story and sterile product philosophy'
-    caption: 'The about experience gives the catalog more weight by explaining the disposable-product philosophy and sterile production context.'
-  - image: '/images/case-studies/stiletto-piercing-disposable-jewelry-supply/gallery-02.jpg'
-    alt: 'Stiletto product page for assorted tapers with imagery and technical details'
-    caption: 'Product pages combine high-contrast visuals, specs, and purchase controls in a way that feels precise and easier to trust.'
-  - image: '/images/case-studies/stiletto-piercing-disposable-jewelry-supply/gallery-03.jpg'
-    alt: 'Stiletto product page for ultrasonic cleaner with technical specifications'
-    caption: 'Technical equipment pages stay readable by pairing dense specifications with a straightforward, product-first layout.'
+- image: /images/case-studies/stiletto-piercing-disposable-jewelry-supply/gallery-01.jpg
+  alt: Taper collection with color-coded gauge shortcuts and product filters
+  caption: Collection navigation uses gauge-specific visuals and a filterable catalog, making technical variants easier to distinguish at a glance.
+- image: /images/case-studies/stiletto-piercing-disposable-jewelry-supply/gallery-02.jpg
+  alt: 16G taper product page with connection type, length, and bulk-order entry point
+  caption: The product page puts technical options and purchase controls together, with a guide available when the buyer needs more context.
+- image: /images/case-studies/stiletto-piercing-disposable-jewelry-supply/gallery-03.jpg
+  alt: Live multi-variant bulk-order dialog with SKU, price, quantity and selection summary
+  caption: A custom ordering table lets studios select different variants and quantities of one product rather than repeat the same product-page flow.
+- image: /images/case-studies/stiletto-piercing-disposable-jewelry-supply/gallery-04.jpg
+  alt: Embedded guide to threaded and threadless options and manufacturer documents
+  caption: Contextual explanations and manufacturer resources are part of the product page, alongside a persistent purchase bar.
 evidence:
-  - title: 'Business-only policy is surfaced clearly'
-    value: 'B2B Clarity'
-    description: 'Shipping and purchase context are visible early, so professional buyers understand the commercial model before getting deep into the catalog.'
-    before: 'Policy easy to miss'
-    after: 'Context visible from the first screen'
-    tone: 'qualitative'
-  - title: 'Disposable workflow is easier to understand'
-    value: 'Category Story'
-    description: 'The storefront gives single-use tools and sterile products a clearer narrative, helping buyers connect categories to studio workflows.'
-    before: 'Catalog-first browsing'
-    after: 'Use-case-led browsing'
-    tone: 'qualitative'
-  - title: 'Product pages pair visuals with technical detail'
-    value: 'Sharper PDPs'
-    description: 'Core product pages combine large imagery, specifications, and purchase controls in a format that feels more confident and easier to scan.'
-    before: 'Specs felt scattered'
-    after: 'Visual plus technical layout'
-    tone: 'qualitative'
-  - title: 'Standards became part of the trust layer'
-    value: 'Trust Story'
-    description: 'Clean-room and sterile production context are surfaced more clearly, giving the storefront stronger credibility for professional buyers.'
-    before: 'Standards buried in supporting pages'
-    after: 'Trust language woven into the experience'
-    tone: 'qualitative'
-results:
-  - metric: 'Business Context'
-    before: 'Easy to miss'
-    after: 'Visible up front'
-    improvement: 'Clearer'
-  - metric: 'Category Story'
-    before: 'Catalog-led'
-    after: 'Workflow-led'
-    improvement: 'Reframed'
-  - metric: 'Product Pages'
-    before: 'Scattered specs'
-    after: 'Visual + technical'
-    improvement: 'Sharpened'
-  - metric: 'Trust Layer'
-    before: 'Buried'
-    after: 'Integrated'
-    improvement: 'Stronger'
+- title: Published storefront
+  value: Live Shopify
+  description: The redesigned Hebrew homepage, brand-led category navigation and collection pages are publicly available.
+  tone: qualitative
+- title: Multi-variant ordering
+  value: Custom Shopify UI
+  description: The live product-level ordering dialog exposes multiple variants, SKU search, individual quantities and an estimated selection total.
+  tone: qualitative
+- title: Product guidance
+  value: Technical discovery
+  description: Gauge shortcuts, technical option selectors and embedded terminology guides give buyers more context while browsing.
+  tone: qualitative
+- title: Professional buying context
+  value: B2B focus
+  description: Business-only messaging, prices before VAT, manufacturer resources and related studio categories are visible in the storefront.
+  tone: qualitative
 services:
-  - 'Shopify Storefront Design'
-  - 'E-commerce UX'
-  - 'Hebrew-First Experience'
-  - 'Product Detail Design'
-  - 'Brand-Led Merchandising'
-
+- Shopify Theme Development
+- B2B E-commerce UX
+- Hebrew & RTL Design
+- Custom Bulk Ordering
+- Technical Catalog & SEO
 he:
-  projectStage: 'תבנית Shopify חדשה בבדיקת לקוח — לפני השקה'
-  cta:
-    title: 'מוכרים קטלוג B2B טכני ב-Shopify?'
-    description: 'אפשר להפוך מוצרים מורכבים, תקנים ומדיניות רכישה לברורים יותר עבור קונים מקצועיים.'
-  title: 'חנות האונליין של Stiletto Piercing Supply'
-  summary: 'חוויית Shopify ממותגת עבור קטלוג ציוד פירסינג וציוד לסטודיו, עם מסגור קטגוריות ברור יותר, עמודי מוצר חזקים יותר, וחוויה מקצועית ובטוחה יותר לקונים עסקיים.'
-  industry: 'ביוטי מקצועי ופירסינג'
-  duration: ''
-  hero:
-    alt: 'דף הבית של Stiletto עם הירו ממותג לקו המתכלה'
-    supportingCopy: 'חנות Shopify חדה יותר לקטלוג נישתי של ציוד פירסינג, שנבנתה כדי להפוך זרימות עבודה חד-פעמיות, סטנדרטים סטריליים וגילוי מוצרים לברורים יותר עבור קונים מקצועיים.'
-  overview:
-    title: 'לתת לקטלוג B2B נישתי קול מותג חזק יותר וזרימת קנייה ברורה יותר'
-    summary: 'המטרה הייתה לגרום לחנות להרגיש הרבה יותר מכוונת מגריד מוצרים גנרי. ארגנו את החוויה סביב הקשר קטגוריאלי, מרצ׳נדייזינג נקי יותר וסיפור מוצר חזק יותר, כדי שבעלי סטודיו יבינו מהר יותר מה הם קונים ויבטחו בסטנדרטים שמאחוריו.'
-  deliverables:
-    - title: 'מסגור חנות בגישת B2B'
-      description: 'הבלטנו מוקדם את ההקשר העסקי של הרכישה, כך שמודל המכירה ברור כבר מהאינטראקציה הראשונה.'
-    - title: 'מבנה קטגוריות וקולקשנים חד יותר'
-      description: 'ארגנו את הקטלוג סביב זרימות עבודה פרקטיות של סטודיו, כך שקל יותר לגלוש בכלים סטריליים, אביזרים וציוד משלים.'
-    - title: 'סיפור מוצר בעמודי PDP'
-      description: 'בנינו עמודי מוצר שמחברים בין תמונות גדולות, מפרטים והקשר רכישה בפורמט שנוח ומהיר יותר לסריקה.'
-    - title: 'כיוון ויזואלי מונחה מותג'
-      description: 'נשענו על צבעי המותג ושפת האריזות כדי לגרום לחנות להרגיש ייחודית במקום ניתנת להחלפה.'
-    - title: 'נרטיב של אמון וסטנדרטים'
-      description: 'הבאנו קדימה את ההקשר של חדר נקי, ייצור סטרילי ומוצרי חד-פעמי כדי לחזק את שכבת האמון.'
-  gallery:
-    - image: '/images/case-studies/stiletto-piercing-disposable-jewelry-supply/hero.jpg'
-      alt: 'הירו של דף הבית ב-Stiletto שמקדם את סדרת אדמה'
-      caption: 'העמוד הראשי נפתח בויזואל ממותג ובולט במקום בתצוגת קטלוג ניטרלית, וכך מבהיר מיד מה מיוחד במותג.'
-    - image: '/images/case-studies/stiletto-piercing-disposable-jewelry-supply/gallery-01.jpg'
-      alt: 'עמוד האודות של Stiletto המציג את סיפור המותג והגישה הסטרילית'
-      caption: 'עמוד האודות נותן לקטלוג יותר עומק בכך שהוא מסביר את תפיסת המוצרים החד-פעמיים ואת הקשר הייצור הסטרילי.'
-    - image: '/images/case-studies/stiletto-piercing-disposable-jewelry-supply/gallery-02.jpg'
-      alt: 'עמוד מוצר של מארז טייפרים מגוון עם תמונות ופרטים טכניים'
-      caption: 'עמודי המוצר משלבים ויזואל חד, מפרטים וכלי רכישה בצורה שמרגישה מדויקת ואמינה יותר.'
-    - image: '/images/case-studies/stiletto-piercing-disposable-jewelry-supply/gallery-03.jpg'
-      alt: 'עמוד מוצר של אמבט אולטרסוניק עם מפרט טכני'
-      caption: 'עמודי ציוד טכני נשארים קריאים גם עם הרבה מידע, בזכות פריסה ישירה וממוקדת מוצר.'
-  evidence:
-    - title: 'הקשר העסקי מוצג בצורה ברורה'
-      value: 'בהירות B2B'
-      description: 'הקשר של משלוחים ורכישה לעסקים בלבד מוצג מוקדם, כך שקונים מקצועיים מבינים את מודל המכירה לפני שהם נכנסים לעומק הקטלוג.'
-      before: 'קל לפספס את המדיניות'
-      after: 'הקשר גלוי מהמסך הראשון'
-      tone: 'qualitative'
-    - title: 'הזרימה החד-פעמית נהיית ברורה יותר'
-      value: 'סיפור קטגוריאלי'
-      description: 'החנות נותנת לכלים חד-פעמיים ולמוצרים סטריליים נרטיב ברור יותר, שמחבר בין הקטגוריות לבין זרימות העבודה בסטודיו.'
-      before: 'גלישה קטלוגית בלבד'
-      after: 'גלישה לפי שימוש'
-      tone: 'qualitative'
-    - title: 'עמודי המוצר מחברים ויזואל עם טכניקה'
-      value: 'PDP חד יותר'
-      description: 'עמודי מוצר מרכזיים משלבים תמונות גדולות, מפרטים וכלי רכישה בפורמט שקל יותר לסרוק ולסמוך עליו.'
-      before: 'מפרטים מפוזרים'
-      after: 'פריסה ויזואלית וטכנית'
-      tone: 'qualitative'
-    - title: 'הסטנדרטים הפכו לחלק משכבת האמון'
-      value: 'סיפור אמון'
-      description: 'הקשר של חדר נקי וייצור סטרילי מוצג בצורה ברורה יותר, ומחזק את האמינות של החנות עבור קהל מקצועי.'
-      before: 'הסטנדרטים נקברו בעמודי משנה'
-      after: 'שפת אמון משולבת בחוויה'
-      tone: 'qualitative'
-  results:
-    - metric: 'הקשר עסקי'
-      before: 'קל לפספס'
-      after: 'גלוי מראש'
-      improvement: 'ברור יותר'
-    - metric: 'סיפור הקטגוריות'
-      before: 'קטלוגי'
-      after: 'מבוסס שימוש'
-      improvement: 'מוסגר מחדש'
-    - metric: 'עמודי מוצר'
-      before: 'מפרטים מפוזרים'
-      after: 'ויזואלי + טכני'
-      improvement: 'מחודד'
-    - metric: 'שכבת אמון'
-      before: 'קבור'
-      after: 'משולב'
-      improvement: 'חזק יותר'
-  services:
-    - 'עיצוב חנות Shopify'
-    - 'UX למסחר אלקטרוני'
-    - 'חוויה בעברית'
-    - 'עיצוב עמודי מוצר'
-    - 'מרצ׳נדייזינג מונחה מותג'
-de:
-  title: Schaufenster für Stiletto-Piercing-Zubehör
-  summary: Eine markengeführte Shopify-Storefront für Einweg-Piercingwerkzeuge und Studioausrüstung mit klarerem Kategorienrahmen, stärkeren Produktseiten und einem selbstbewussteren, professionellen Erlebnis.
-  industry: Professionelle Schönheit und Piercing
-  duration: ''
-  projectStage: Neues Shopify-Theme im Test – noch nicht veröffentlicht
-  cta:
-    title: Einen technischen B2B-Katalog auf Shopify verkaufen?
-    description: Wir können komplexe Produkte, Standards und Kaufrichtlinien für professionelle Einkäufer verständlicher und einfacher machen.
+  title: Stiletto | חנות Shopify לסטודיואים לפירסינג
+  projectStage: החנות המחודשת באוויר
+  industry: ציוד מקצועי לפירסינג ומסחר B2B
+  summary: עיצוב ופיתוח מחדש של חנות Shopify בעברית, עם קטלוג לפי מידות, עמודי מוצר טכניים ומנגנון הזמנה מרוכזת של וריאנטים לסטודיואים.
   hero:
     image: /images/case-studies/stiletto-piercing-disposable-jewelry-supply/hero.jpg
-    alt: Stiletto Piercing-Homepage mit biologisch abbaubarer Verpackung und einem auffälligen Markenhelden
-    supportingCopy: Eine schärfere Shopify-Storefront für einen speziellen Katalog für Piercing-Artikel, der darauf ausgelegt ist, Einweg-Workflows, Sterilstandards und die Produktfindung für professionelle Käufer einfacher zu machen.
+    alt: דף הבית החי של סטילטו עם מארזי מחטים מקצועיים וניווט לפי קטגוריות
+    supportingCopy: 'לא רק עיצוב מחדש: חוויית רכישה ב-Shopify המותאמת לצרכים של סטודיואים, לבחירת ציוד מקצועי ולהזמנת כמה אפשרויות במקביל.'
   overview:
-    title: Verleihen Sie einem Nischen-B2B-Katalog eine stärkere Markenstimme und einen klareren Kauffluss
-    summary: Das Ziel bestand darin, der Ladenfront einen bewussteren Eindruck zu verleihen als einem generischen Produktraster. Wir haben das Erlebnis rund um den Kategorienkontext, saubereres Merchandising und stärkeres Produkt-Storytelling organisiert, damit Studiobesitzer schneller verstehen, was sie kaufen, und den dahinter stehenden Standards vertrauen können.
+    title: מקטלוג מוצרים לחוויית רכישה מקצועית
+    summary: סטודיואים לפירסינג בוחרים ציוד לפי מידה, אורך, סוג חיבור וגודל מארז, ולעיתים מזמינים כמה וריאנטים של אותו מוצר. עיצבנו ופיתחנו את החנות סביב אופן העבודה הזה, עם מערכת עיצוב בעברית וב-RTL, מידע מקצועי וכלי רכישה מותאמים ב-Shopify. החנות המחודשת ומנגנון ההזמנה המרוכזת מעמוד המוצר נמצאים באוויר.
+  cta:
+    title: גם הלקוחות העסקיים שלכם צריכים חוויית רכישה מותאמת?
+    description: אנחנו מעצבים ומפתחים פתרונות Shopify מותאמים לקטלוגים מורכבים, מוצרים טכניים ורכישה חוזרת של לקוחות עסקיים.
   deliverables:
-  - title: B2B-First-Schaufensterrahmen
-    description: Der rein geschäftliche Einkaufskontext wurde frühzeitig hervorgehoben, sodass das Geschäftsmodell bereits bei der ersten Interaktion klar erkennbar wird.
-  - title: Schärfere Kategorie- und Sammlungsstruktur
-    description: Der Katalog wurde nach praktischen Arbeitsabläufen im Studio organisiert, damit sterile Werkzeuge, Zubehör und Ausrüstung einfacher und gezielter durchsucht werden können.
-  - title: Produktdetail-Storytelling
-    description: Erstellen Sie Produktseiten, die große Bilder, Spezifikationen und Kaufkontext in einem Format vereinen, das sich schneller scannen lässt.
-  - title: Markenorientierte visuelle Ausrichtung
-    description: Anlehnung an die Markenpalette und die Verpackungssprache, damit sich die Ladenfront unverwechselbar und nicht austauschbar anfühlt.
-  - title: Erzählung über Vertrauen und Standards
-    description: Bringte den Reinraumkontext, die sterile Produktionssprache und die Positionierung von Einwegwerkzeugen in die sichtbare Markengeschichte ein.
+  - title: עיצוב מחדש בעברית וב-RTL
+    description: בנינו מחדש את דף הבית, הניווט ותצוגת הקטגוריות סביב הקהל המקצועי, ויצרנו שפה עקבית של טיפוגרפיה, צבעים, פריסה וכיווניות בתבנית.
+  - title: גילוי מוצרים לפי מאפיינים טכניים
+    description: הוספנו ניווט לפי Gauge, סינון ומידע טכני בכרטיסי מוצר כדי להקל על מציאת האפשרויות הרלוונטיות בקטלוג.
+  - title: עמודי מוצר טכניים
+    description: שדרגנו בחירת וריאנטים, הצגת תמונות ומידע על מארזים ומחירים, ושילבנו הסברים על סוגי חיבור ואורכים.
+  - title: מנגנון הזמנה מרוכזת מותאם
+    description: פיתחנו ממשק הזמנה מתוך עמוד המוצר עם טבלת וריאנטים, חיפוש לפי שם או מק״ט, כמות לכל אפשרות, מחירים וסיכום בחירה, שנועד להוסיף את האפשרויות שנבחרו לסל Shopify בפעולה אחת.
+  - title: מדריכים ומשאבי יצרן
+    description: שילבנו מדריכי מונחים בהקשר המוצר, מדריכי קטגוריות, קישורים למסמכי יצרן וקטגוריות ציוד משלימות ישירות במסע הרכישה.
+  - title: הנדסת תבנית ושכבת רכישה
+    description: פיתחנו רכיבי Shopify Liquid מותאמים, טיפול בכמויות ב-JavaScript, הגנות סל, התאמות RTL רספונסיביות, תיקוני נגישות ומבנה תוכן ל-SEO.
+  - title: כלי רכש נוספים לסטודיואים
+    description: פיתחנו גם סביבת הזמנה מרוכזת בין מוצרים שונים, רשימות שמורות בדפדפן, מאתר ציוד לפי מאפיינים וייצוא תזכורת ליומן. כלים אלה אינם מוצגים כפיצ׳רים שהושקו לציבור.
   gallery:
-  - image: /images/case-studies/stiletto-piercing-disposable-jewelry-supply/hero.jpg
-    alt: Stiletto-Homepage-Held wirbt für die biologisch abbaubare Produktlinie
-    caption: Die Homepage öffnet sich mit einem auffälligen Markenbild anstelle einer neutralen Katalogansicht und signalisiert sofort, was die Linie unverwechselbar macht.
   - image: /images/case-studies/stiletto-piercing-disposable-jewelry-supply/gallery-01.jpg
-    alt: Stiletto About-Seite, die die Markengeschichte und die sterile Produktphilosophie präsentiert
-    caption: Die About-Erfahrung verleiht dem Katalog mehr Gewicht, indem sie die Einwegproduktphilosophie und den Kontext der sterilen Produktion erläutert.
+    alt: קטגוריית טייפרים עם קיצורי דרך צבעוניים לפי Gauge וסינון מוצרים
+    caption: הניווט לפי מידות ותצוגת קטלוג עם סינון עוזרים להבחין בין אפשרויות טכניות כבר במבט ראשון.
   - image: /images/case-studies/stiletto-piercing-disposable-jewelry-supply/gallery-02.jpg
-    alt: Stiletto-Produktseite für verschiedene Taper mit Bildern und technischen Details
-    caption: Produktseiten kombinieren kontrastreiche Grafiken, Spezifikationen und Kaufkontrollen auf eine Art und Weise, die präzise und vertrauenswürdiger wirkt.
+    alt: עמוד טייפרים 16G עם אפשרויות חיבור, אורך וכניסה להזמנה מרוכזת
+    caption: בעמוד המוצר ריכזנו את המאפיינים הטכניים וכלי הרכישה, לצד מדריך למי שצריך מידע נוסף.
   - image: /images/case-studies/stiletto-piercing-disposable-jewelry-supply/gallery-03.jpg
-    alt: Stiletto-Produktseite für Ultraschallreiniger mit technischen Spezifikationen
-    caption: Technische Ausrüstungsseiten bleiben lesbar, indem sie ausführliche Spezifikationen mit einem unkomplizierten, produktorientierten Layout kombinieren.
+    alt: חלון הזמנה מרוכזת בחנות החיה עם מק״ט, מחיר, כמויות וסיכום בחירה
+    caption: טבלת הזמנה מותאמת מאפשרת לבחור כמה וריאנטים וכמויות של אותו מוצר, במקום לחזור שוב ושוב על תהליך הבחירה.
+  - image: /images/case-studies/stiletto-piercing-disposable-jewelry-supply/gallery-04.jpg
+    alt: מדריך מונחים על סוגי הברגה וקישורים למסמכי יצרן
+    caption: הסברים מקצועיים ומשאבי יצרן משולבים בעמוד המוצר לצד סרגל רכישה נגיש בגלילה.
   evidence:
-  - title: Die reine Geschäftspolitik wird deutlich zum Ausdruck gebracht
-    value: B2B-Klarheit
-    description: Der Versand- und Kaufkontext ist frühzeitig sichtbar, sodass professionelle Käufer das Geschäftsmodell verstehen, bevor sie sich eingehend mit dem Katalog befassen.
-    before: Politik ist leicht zu übersehen
-    after: Der Kontext ist auf dem ersten Bildschirm sichtbar
+  - title: החנות המחודשת פורסמה
+    value: Shopify חי
+    description: דף הבית המחודש בעברית, ניווט הקטגוריות ועמודי הקטלוג נגישים לציבור.
     tone: qualitative
-  - title: Der Einweg-Workflow ist einfacher zu verstehen
-    value: Kategorie Geschichte
-    description: Die Storefront bietet Einwegwerkzeugen und sterilen Produkten eine klarere Darstellung und hilft Käufern, Kategorien mit Studio-Workflows zu verknüpfen.
-    before: Durchsuchen Sie zuerst den Katalog
-    after: Anwendungsfallorientiertes Surfen
+  - title: הזמנת כמה וריאנטים
+    value: ממשק Shopify מותאם
+    description: חלון ההזמנה הפעיל בעמוד המוצר מציג וריאנטים, חיפוש לפי מק״ט, כמויות לכל אפשרות וסיכום מחיר משוער.
     tone: qualitative
-  - title: Produktseiten kombinieren visuelle Elemente mit technischen Details
-    value: Schärfere PDPs
-    description: Kernproduktseiten kombinieren große Bilder, Spezifikationen und Kaufkontrollen in einem Format, das sich sicherer anfühlt und einfacher zu scannen ist.
-    before: Die technischen Daten fühlten sich verstreut an
-    after: Visuelles und technisches Layout
+  - title: הכוונה מקצועית
+    value: גילוי טכני
+    description: קיצורי דרך לפי מידות, בחירת מאפיינים ומדריכי מונחים משולבים נותנים לקונים יותר הקשר.
     tone: qualitative
-  - title: Standards wurden Teil der Vertrauensschicht
-    value: Vertrauensgeschichte
-    description: Reinraum- und sterile Produktionskontexte werden deutlicher hervorgehoben, was der Schaufensterfront eine größere Glaubwürdigkeit für professionelle Einkäufer verleiht.
-    before: In unterstützenden Seiten vergrabene Standards
-    after: Vertrauen Sie der Sprache, die in die Erfahrung eingewoben ist
+  - title: רכישה לעסקים
+    value: מיקוד B2B
+    description: החנות מציגה רכישה לעסקים בלבד, מחירים לפני מע״מ, משאבי יצרן וקטגוריות ציוד משלימות.
     tone: qualitative
-  results:
-  - metric: Geschäftskontext
-    before: Leicht zu übersehen
-    after: Vorne sichtbar
-    improvement: Klarer
-  - metric: Kategorie Geschichte
-    before: Kataloggeführt
-    after: Workflowgesteuert
-    improvement: Neu gerahmt
-  - metric: Produktseiten
-    before: Verstreute Spezifikationen
-    after: Visuell + technisch
-    improvement: Geschärft
-  - metric: Vertrauensschicht
-    before: Begraben
-    after: Integriert
-    improvement: Stärker
   services:
-  - Shopify Storefront-Design
-  - E-Commerce-UX
-  - Hebräisch-erste Erfahrung
-  - Produktdetaildesign
-  - Markenorientiertes Merchandising
-  content: ''
+  - פיתוח תבניות Shopify
+  - UX למסחר B2B
+  - עיצוב בעברית ו-RTL
+  - הזמנה מרוכזת מותאמת
+  - קטלוג טכני ו-SEO
+  results: []
+de:
+  title: Stiletto | Shopify für professionelle Piercingstudios
+  projectStage: Neuer Shop live
+  industry: Professioneller Piercingbedarf & B2B
+  summary: Ein auf Hebräisch ausgerichteter Shopify-Relaunch mit größenbasierter Katalognavigation, technischen Produktseiten und einer individuellen Sammelbestellung für Produktvarianten.
+  hero:
+    image: /images/case-studies/stiletto-piercing-disposable-jewelry-supply/hero.jpg
+    alt: Live-Startseite von Stiletto mit professionellen Nadelpackungen und Kategorienavigation
+    supportingCopy: 'Mehr als ein neues Design: ein Shopify-Einkaufserlebnis für Studios, das die Produktauswahl und die Bestellung mehrerer Varianten erleichtert.'
+  overview:
+    title: Vom Produktkatalog zum professionellen Einkaufserlebnis
+    summary: 'Piercingstudios kaufen nach Stärke, Länge, Verbindungstyp und Packungsgröße und bestellen häufig mehrere Varianten eines Produkts. Wir haben den Shop auf diesen Ablauf ausgerichtet: mit einem hebräischen RTL-Designsystem, verständlicheren Produktinformationen und individuellen Shopify-Kauffunktionen. Der überarbeitete Shop und die Sammelbestellung auf Produktebene sind live.'
+  cta:
+    title: Soll Shopify besser zu den Einkaufsabläufen Ihrer Geschäftskunden passen?
+    description: Wir gestalten und entwickeln individuelle Shopify-Lösungen für komplexe Sortimente, technische Produkte und wiederkehrende B2B-Bestellungen.
+  deliverables:
+  - title: Hebräischsprachiges Shopdesign mit RTL
+    description: Startseite, Navigation und Kategorien wurden auf professionelle Käufer ausgerichtet; Typografie, Farben, Layout und Schreibrichtung sind im Theme vereinheitlicht.
+  - title: Technische Katalognavigation
+    description: Größenbasierte Navigation, Filter und technische Angaben auf Produktkarten unterstützen die gezielte Produktsuche.
+  - title: Technische Produktseiten
+    description: Überarbeitete Variantenauswahl, Produktbilder, Packungsgrößen und Preisdarstellung sowie Hinweise zu Verbindungstyp und Länge.
+  - title: Individuelle Sammelbestellung
+    description: Ein Bestelldialog auf Produktebene mit Variantensuche, Artikelnummern, Einzelmengen, Preisen und Auswahlübersicht ermöglicht die gemeinsame Auswahl von Varianten für den Shopify-Warenkorb.
+  - title: Fachinformationen und Herstellerressourcen
+    description: Begriffserklärungen, Kategorieratgeber, Herstellerdokumente und ergänzende Studioprodukte sind direkt in die Einkaufsstrecke eingebunden.
+  - title: Theme-Entwicklung und Bestelllogik
+    description: Individuelle Shopify-Liquid-Abschnitte, JavaScript-Mengenlogik, Warenkorbschutz, responsive RTL-Anpassungen, Barrierefreiheitsverbesserungen und SEO-Inhaltsstruktur.
+  - title: Weitere Studio-Einkaufswerkzeuge
+    description: Zusätzlich entstanden ein produktübergreifender Schnellbestellbereich, lokal im Browser gespeicherte Listen, eine kuratierte Produktsuche und ein Kalenderdatei-Export. Diese Funktionen werden nicht als öffentlich veröffentlicht dargestellt.
+  gallery:
+  - image: /images/case-studies/stiletto-piercing-disposable-jewelry-supply/gallery-01.jpg
+    alt: Taper-Kategorie mit farbigen Größenverweisen und Produktfiltern
+    caption: Die Navigation nach Gauge und die Filter machen technische Produktvarianten auf einen Blick unterscheidbar.
+  - image: /images/case-studies/stiletto-piercing-disposable-jewelry-supply/gallery-02.jpg
+    alt: 16G-Taper-Produktseite mit Verbindungstyp, Länge und Sammelbestellungsfunktion
+    caption: Technische Optionen, Kaufsteuerung und ein ergänzender Ratgeber sind direkt auf der Produktseite vereint.
+  - image: /images/case-studies/stiletto-piercing-disposable-jewelry-supply/gallery-03.jpg
+    alt: Live-Sammelbestellungsdialog mit Artikelnummer, Preis, Menge und Auswahlübersicht
+    caption: Eine individuelle Bestelltabelle ermöglicht die Auswahl mehrerer Varianten und Mengen desselben Produkts ohne wiederholte Einzelauswahl.
+  - image: /images/case-studies/stiletto-piercing-disposable-jewelry-supply/gallery-04.jpg
+    alt: Integrierter Ratgeber zu Gewindearten und Herstellerdokumenten
+    caption: Fachinformationen sind direkt auf der Produktseite verfügbar, zusammen mit einer beim Scrollen sichtbaren Kaufleiste.
+  evidence:
+  - title: Veröffentlichter Shop
+    value: Live auf Shopify
+    description: Die neue hebräische Startseite, markenorientierte Kategorienavigation und Katalogseiten sind öffentlich verfügbar.
+    tone: qualitative
+  - title: Bestellung mehrerer Varianten
+    value: Individuelle Shopify-UI
+    description: Der Live-Bestelldialog auf Produktebene zeigt Varianten, Artikelnummernsuche, Einzelmengen und eine geschätzte Auswahlsumme.
+    tone: qualitative
+  - title: Fachliche Orientierung
+    value: Technische Produktsuche
+    description: Größenverweise, technische Variantenauswahl und integrierte Begriffserklärungen geben Käufern mehr Kontext.
+    tone: qualitative
+  - title: Professioneller Einkauf
+    value: B2B-Fokus
+    description: Geschäftskundenhinweis, Nettopreise, Herstellerressourcen und ergänzende Studiokategorien sind im Shop sichtbar.
+    tone: qualitative
+  services:
+  - Shopify-Theme-Entwicklung
+  - B2B-E-Commerce-UX
+  - Hebräisch & RTL-Design
+  - Individuelle Sammelbestellung
+  - Technischer Katalog & SEO
+  results: []
+results: []
 ---
