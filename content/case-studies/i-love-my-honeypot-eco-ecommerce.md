@@ -12,11 +12,11 @@ siteUrl: 'https://ilovemyhoneypot.com/'
 brand:
   primary: '#d338a4'
   accent: '#108474'
-thumbnail: '/images/case-studies/i-love-my-honeypot-eco-ecommerce/hero.jpg?v=20260422b'
-heroImage: '/images/case-studies/i-love-my-honeypot-eco-ecommerce/hero.jpg?v=20260422b'
+thumbnail: '/images/case-studies/i-love-my-honeypot-eco-ecommerce/hero.jpg?v=20261211'
+heroImage: '/images/case-studies/i-love-my-honeypot-eco-ecommerce/hero.jpg?v=20261211'
 hero:
-  image: '/images/case-studies/i-love-my-honeypot-eco-ecommerce/hero.jpg?v=20260422b'
-  alt: 'I Love My Honeypot homepage hero with quiz entry points, mission-led messaging, and featured products below'
+  image: '/images/case-studies/i-love-my-honeypot-eco-ecommerce/hero.jpg?v=20261211'
+  alt: 'I Love My Honeypot homepage hero with quiz entry points, mission-led messaging, and trust signals'
   supportingCopy: 'A guided Shopify experience for a mission-led wellness brand, designed to educate first and reduce friction across a nuanced product catalog.'
 overview:
   title: 'Turning a mission-led wellness catalog into a guided buying experience'
@@ -35,13 +35,13 @@ deliverables:
   - title: 'Trust-forward merchandising'
     description: 'Brought reviews, certifications, impact messaging, and comparison logic forward to help the brand feel credible without overwhelming the page.'
 gallery:
-  - image: '/images/case-studies/i-love-my-honeypot-eco-ecommerce/gallery-01.jpg?v=20260422b'
+  - image: '/images/case-studies/i-love-my-honeypot-eco-ecommerce/gallery-01.jpg?v=20261211'
     alt: 'I Love My Honeypot collection page showing product benefits and a merchandise grid'
     caption: 'The shop view combines trust cues, educational framing, and a clearer product grid so the catalog feels guided instead of overwhelming.'
-  - image: '/images/case-studies/i-love-my-honeypot-eco-ecommerce/gallery-02.jpg?v=20260422b'
-    alt: 'I Love My Honeypot menstrual cup quiz introduction page with a focused product-matching entry point'
+  - image: '/images/case-studies/i-love-my-honeypot-eco-ecommerce/gallery-02.jpg?v=20261211'
+    alt: 'I Love My Honeypot homepage product-matching quiz entry and curated product bundles'
     caption: 'The quiz flow gives first-time shoppers a lower-friction way into the range, turning education into an active decision tool.'
-  - image: '/images/case-studies/i-love-my-honeypot-eco-ecommerce/gallery-03.jpg?v=20260422b'
+  - image: '/images/case-studies/i-love-my-honeypot-eco-ecommerce/gallery-03.jpg?v=20261211'
     alt: 'I Love My Honeypot product page for the Hello Disc with product media, benefits, and purchase controls'
     caption: 'Product pages bring the media gallery, benefits, and buy actions into one tighter layout so fit and trust questions are answered closer to checkout.'
 evidence:
@@ -104,7 +104,7 @@ he:
   industry: 'בריאות ואיכות חיים'
   duration: '10 שבועות'
   hero:
-    alt: 'דף הבית של I Love My Honeypot עם הירו, כניסות לשאלונים ומוצרים מובילים בהמשך'
+    alt: 'דף הבית של I Love My Honeypot עם הירו, כניסות לשאלונים וסימני אמון'
     supportingCopy: 'חוויית שופיפיי מונחית למותג וולנס עם הרבה חינוך מוצרי, לוקליזציה לעברית, ופחות חיכוך בבחירת מוצרים מורכבים.'
   overview:
     title: 'להפוך קטלוג רגיש ומורכב לחוויית קנייה מונחית וברורה'
@@ -119,13 +119,13 @@ he:
     - title: "מרצ'נדייזינג מבוסס אמון"
       description: 'קידמנו ביקורות, תעודות, מסרי השפעה והשוואות מוצרים כדי לבנות אמינות בלי להעמיס על הדף.'
   gallery:
-    - image: '/images/case-studies/i-love-my-honeypot-eco-ecommerce/gallery-01.jpg?v=20260422b'
+    - image: '/images/case-studies/i-love-my-honeypot-eco-ecommerce/gallery-01.jpg?v=20261211'
       alt: 'עמוד הקולקציה של I Love My Honeypot עם יתרונות, סימני אמון וגריד מוצרים'
       caption: 'עמוד החנות משלב סימני אמון, מסגור חינוכי וגריד מוצרים ברור יותר, כך שהקטלוג מרגיש מונחה ולא מציף.'
-    - image: '/images/case-studies/i-love-my-honeypot-eco-ecommerce/gallery-02.jpg?v=20260422b'
-      alt: 'עמוד פתיחה של שאלון הגביעוניות ב-I Love My Honeypot'
+    - image: '/images/case-studies/i-love-my-honeypot-eco-ecommerce/gallery-02.jpg?v=20261211'
+      alt: 'אזור הכניסה לשאלון התאמה בעמוד הבית ומארזי מוצרים'
       caption: 'זרימת השאלון נותנת ללקוחות חדשות נקודת כניסה פשוטה יותר לקטלוג, והופכת את ההדרכה לכלי החלטה פעיל.'
-    - image: '/images/case-studies/i-love-my-honeypot-eco-ecommerce/gallery-03.jpg?v=20260422b'
+    - image: '/images/case-studies/i-love-my-honeypot-eco-ecommerce/gallery-03.jpg?v=20261211'
       alt: 'עמוד המוצר של Hello Disc עם גלריית מדיה, יתרונות ואזור רכישה'
       caption: 'עמודי המוצר מרכזים גלריה, יתרונות ופעולות רכישה לפריסה אחת מהודקת יותר, שעונה על שאלות התאמה ואמון קרוב יותר לרגע הקנייה.'
   evidence:
@@ -208,8 +208,8 @@ de:
     title: Benötigen Sie einen Shopify-Shop, der Kunden dabei hilft, sicher zu wählen?
     description: Wir können Produktschulung, Lokalisierung und Merchandising in einen klareren Kaufprozess verwandeln.
   hero:
-    image: /images/case-studies/i-love-my-honeypot-eco-ecommerce/hero.jpg?v=20260422b
-    alt: I Love My Honeypot-Homepage-Held mit Quiz-Einstiegspunkten, missionsorientierten Nachrichten und unten vorgestellten Produkten
+    image: /images/case-studies/i-love-my-honeypot-eco-ecommerce/hero.jpg?v=20261211
+    alt: I Love My Honeypot-Homepage-Held mit Quiz-Einstiegspunkten, missionsorientierten Botschaften und Vertrauenssignalen
     supportingCopy: Ein geführtes Shopify-Erlebnis für eine missionsorientierte Wellness-Marke, das darauf ausgelegt ist, zunächst aufzuklären und Reibungsverluste in einem differenzierten Produktkatalog zu reduzieren.
   overview:
     title: Verwandeln Sie einen missionsorientierten Wellness-Katalog in ein geführtes Einkaufserlebnis
@@ -224,13 +224,13 @@ de:
   - title: Vertrauensvolles Merchandising
     description: Bewertungen, Zertifizierungen, Wirkungsbotschaften und Vergleichslogik wurden vorangebracht, um der Marke ein glaubwürdiges Gefühl zu verleihen, ohne die Seite zu überfordern.
   gallery:
-  - image: /images/case-studies/i-love-my-honeypot-eco-ecommerce/gallery-01.jpg?v=20260422b
+  - image: /images/case-studies/i-love-my-honeypot-eco-ecommerce/gallery-01.jpg?v=20261211
     alt: „I Love My Honeypot“-Sammlungsseite mit Produktvorteilen und einem Merchandise-Raster
     caption: Die Shop-Ansicht kombiniert Vertrauenshinweise, lehrreichen Rahmen und ein klareres Produktraster, sodass der Katalog geführt und nicht überfordernd wirkt.
-  - image: /images/case-studies/i-love-my-honeypot-eco-ecommerce/gallery-02.jpg?v=20260422b
-    alt: Einführungsseite zum I Love My Honeypot-Menstruationstassen-Quiz mit einem gezielten Einstiegspunkt für die Produktanpassung
+  - image: /images/case-studies/i-love-my-honeypot-eco-ecommerce/gallery-02.jpg?v=20261211
+    alt: Einstieg zum Produktquiz und kuratierte Produktsets auf der I Love My Honeypot-Startseite
     caption: Der Quiz-Flow ermöglicht Erstkäufern einen reibungslosen Einstieg in das Sortiment und macht Bildung zu einem aktiven Entscheidungsinstrument.
-  - image: /images/case-studies/i-love-my-honeypot-eco-ecommerce/gallery-03.jpg?v=20260422b
+  - image: /images/case-studies/i-love-my-honeypot-eco-ecommerce/gallery-03.jpg?v=20261211
     alt: I Love My Honeypot-Produktseite für die Hello Disc mit Produktmedien, Vorteilen und Kaufkontrollen
     caption: Auf den Produktseiten werden die Mediengalerie, Vorteile und Kaufaktionen in einem übersichtlicheren Layout zusammengefasst, sodass Fragen zur Passform und zum Vertrauen näher an der Kasse beantwortet werden.
   evidence:
