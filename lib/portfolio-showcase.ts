@@ -97,7 +97,7 @@ const projects: LocalizedProject[] = [
       number: '02',
       title: 'PILEHEADS',
       year: '2026',
-      updatedAt: '2026-11-28',
+      updatedAt: '2026-12-11',
       technologies: ['Next.js', 'React', 'TypeScript', 'Node.js', 'WebSockets', 'Neon PostgreSQL', 'Vercel'],
       accent: '#a43b29',
       accentSoft: '#f0d7b4',
@@ -187,7 +187,7 @@ const projects: LocalizedProject[] = [
     en: {
       descriptor: 'Physical-first game · Real-time multiplayer',
       status: 'Active playtest product',
-      summary: 'An original 54-card game and browser tabletop for 2–5 players, combining physical game design, bot opponents and private multiplayer around one deterministic rules engine.',
+      summary: 'An original 58-card game and browser tabletop for 2–5 players, combining physical game design, bot opponents and private multiplayer around one deterministic rules engine.',
       audience: 'Friends and card-game players who want to share a fast, tactical tabletop experience in person or online.',
       role: 'Founder · Game design · Product & UX · Full-stack engineering',
       highlights: ['Server-authoritative moves, revision control and private player views', 'Shared deterministic rules engine with bots and seeded simulations', 'Responsive React tabletop with event-driven motion and WebSocket updates'],
@@ -195,7 +195,7 @@ const projects: LocalizedProject[] = [
     he: {
       descriptor: 'משחק קלפים פיזי ודיגיטלי · מולטיפלייר בזמן אמת',
       status: 'מוצר פעיל בשלב Playtest',
-      summary: 'משחק קלפים מקורי עם 54 קלפים ושולחן משחק בדפדפן ל-2–5 שחקנים, המשלב משחק פיזי, בוטים וחדרים פרטיים סביב מנוע חוקים דטרמיניסטי אחד.',
+      summary: 'משחק קלפים מקורי עם 58 קלפים ושולחן משחק בדפדפן ל-2–5 שחקנים, המשלב משחק פיזי, בוטים וחדרים פרטיים סביב מנוע חוקים דטרמיניסטי אחד.',
       audience: 'לחברים ולחובבי משחקי קלפים שרוצים חוויית משחק מהירה וטקטית, פנים אל פנים או אונליין.',
       role: 'Founder · עיצוב משחק · מוצר ו-UX · פיתוח Full-stack',
       highlights: ['אימות מהלכים בשרת, בקרת גרסאות והגנה על מידע פרטי של שחקנים', 'מנוע חוקים דטרמיניסטי משותף עם בוטים וסימולציות שחזור', 'שולחן React רספונסיבי עם אנימציות מבוססות אירועים ועדכוני WebSocket'],
