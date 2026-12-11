@@ -948,7 +948,7 @@ function PileheadsStory({ project, isHebrew, reveal, onOpen }: StoryProps) {
             <h2 className="mt-7 max-w-[13ch] text-[12vw] font-medium leading-[.86] tracking-[-.06em] sm:text-[7vw] lg:text-[5vw]">{copy(isHebrew, 'לשמור על הקצב של משחק אמיתי.', 'Keep the rhythm of a real card game.')}</h2>
             <p className="mt-8 max-w-2xl text-lg leading-8 text-black/70">{copy(isHebrew, 'המשחק משלב שלוש שכבות קלפים, פעולות מיוחדות והתערבויות מהירות מחוץ לתור. הסימולטור מאפשר לבדוק את החוקים, בעוד שעיצוב החפיסה הפיזית מכתיב חוויית משחק ברורה וטקטילית.', 'Three layers of cards, special actions and fast out-of-turn interventions make the rules deceptively complex. The simulator helps explore the rules while the physical deck informs a clear, tactile experience.')}</p>
             <div className="mt-10 grid grid-cols-2 gap-4 border-t border-black/20 pt-6">
-              <div><p className="text-5xl font-medium tracking-tight">54</p><p className="mt-2 text-sm">{copy(isHebrew, 'קלפים בחפיסה', 'Cards in the deck')}</p></div>
+              <div><p className="text-5xl font-medium tracking-tight">58</p><p className="mt-2 text-sm">{copy(isHebrew, 'קלפים בחפיסה', 'Cards in the deck')}</p></div>
               <div><p className="text-5xl font-medium tracking-tight">2–5</p><p className="mt-2 text-sm">{copy(isHebrew, 'שחקנים', 'Players')}</p></div>
             </div>
           </motion.div>
