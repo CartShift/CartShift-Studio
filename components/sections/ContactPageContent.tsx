@@ -1,5 +1,6 @@
 'use client';
 
+import { trackCaseLead } from '@/lib/analytics';
 import React, { useState, useEffect, useMemo } from 'react';
 import { useForm } from 'react-hook-form';
 import { motion } from '@/lib/motion';
@@ -104,6 +105,7 @@ export const ContactPageContent: React.FC = () => {
       }
 
       trackFormSubmission('contact-form');
+      trackCaseLead('contact');
       setSubmitted(true);
     } catch (error) {
       logError('Form submission error', error);

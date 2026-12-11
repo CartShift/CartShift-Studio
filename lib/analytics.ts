@@ -175,3 +175,8 @@ export const trackPortalComment = (_requestId: string) =>
 export const trackPortalFileUpload = (fileType: string) =>
   trackPortalEvent('file_upload', { file_type: fileType });
 export const trackPortalInviteSent = () => trackPortalEvent('invite_sent');
+
+export function trackCaseLead(form:string){
+ const project=new URLSearchParams(window.location.search).get('case');
+ if(project && /^[a-z0-9-]{1,90}$/.test(project))trackEvent('case_lead_submit',{project,form});
+}

@@ -1,5 +1,6 @@
 'use client';
 
+import { trackCaseLead } from '@/lib/analytics';
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { GoogleReCaptchaProvider, useGoogleReCaptcha } from 'react-google-recaptcha-v3';
 import { useLocale, useTranslations } from 'next-intl';
@@ -76,6 +77,7 @@ function InnerForm({ initialFocus, initialNotes }: { initialFocus?: StoreReviewF
       }
       setRequestId(result.requestId);
       trackFunnelEvent('expert_review_submitted', { intent: focus || 'generic' });
+      trackCaseLead('review');
     } catch (err) {
       const code = err instanceof Error ? err.message : 'GENERIC';
       const known = ['INVALID_INPUT','INVALID_STORE_URL','SECURITY_CHECK_FAILED','INTAKE_PAUSED',

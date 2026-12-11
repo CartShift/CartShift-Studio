@@ -1,4 +1,4 @@
-import Image from 'next/image';
+import { ProjectShowcase } from './ProjectShowcase';
 import { ArrowRight } from 'lucide-react';
 import { Link } from '@/i18n/navigation';
 import type { CaseStudyMeta } from '@/lib/case-studies';
@@ -35,40 +35,7 @@ export async function CaseStudiesTeaser({ caseStudies, locale }: CaseStudiesTeas
           </p>
         </div>
 
-        <div className="grid gap-6 md:grid-cols-3">
-          {caseStudies.map(study => (
-            <Link
-              key={study.slug}
-              href={`/work/${study.slug}`}
-              className="group flex h-full flex-col overflow-hidden rounded-3xl border border-surface-200 bg-white transition-colors hover:border-primary-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary-500 dark:border-white/10 dark:bg-surface-900 dark:hover:border-primary-400"
-            >
-              <div className="relative aspect-[16/10] overflow-hidden bg-surface-100 dark:bg-surface-800">
-                <Image
-                  src={study.thumbnail || study.hero.image}
-                  alt={study.hero.alt || study.title}
-                  fill
-                  sizes="(min-width: 768px) 33vw, 100vw"
-                  className="object-cover object-top transition-transform duration-500 motion-safe:group-hover:scale-[1.03]"
-                />
-              </div>
-              <div className="flex flex-1 flex-col p-6">
-                <p className="mb-3 text-xs font-semibold text-surface-500 dark:text-surface-400">
-                  {study.platform} · {study.industry}
-                </p>
-                {study.projectStage && <p className="mb-2 text-xs font-semibold text-primary-700 dark:text-primary-300">{study.projectStage}</p>}
-                <h3 className="text-xl font-bold leading-snug">{study.title}</h3>
-                <p className="mt-3 line-clamp-3 text-sm leading-relaxed text-surface-600 dark:text-surface-300">
-                  {study.summary}
-                </p>
-                <span className="mt-auto inline-flex items-center gap-2 pt-6 text-sm font-semibold text-primary-600 dark:text-primary-400">
-                  {t('readMore')}
-                  <ArrowRight aria-hidden="true" className="h-4 w-4 rtl:rotate-180" />
-                </span>
-              </div>
-            </Link>
-          ))}
-        </div>
-
+        <ProjectShowcase projects={caseStudies} home />
         <div className="mt-10">
           <Link
             href="/work"

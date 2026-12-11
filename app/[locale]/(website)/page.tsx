@@ -76,7 +76,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   const selectedCaseSlugs = new Set([
     'i-love-my-honeypot-eco-ecommerce',
     'stiletto-piercing-disposable-jewelry-supply',
-    'alondon-community-portal',
+    'curalife-metabolic-wellness-platform',
   ]);
   const selectedCaseStudies = getAllCaseStudies(locale).filter(study =>
     selectedCaseSlugs.has(study.slug)

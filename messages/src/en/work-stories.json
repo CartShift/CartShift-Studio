@@ -1,0 +1,112 @@
+{
+  "work": {
+    "stories": {
+      "title": "Inside the work",
+      "review": "Get a free store review",
+      "visit": "Visit website",
+      "zoom": "Enlarge screen",
+      "close": "Close",
+      "more": "Behind the build",
+      "result": "What changed",
+      "next": "Next project",
+      "role": "In-house at CuraLife",
+      "personal": "Independent project",
+      "contact": "Talk to us",
+      "projects": {
+        "stiletto-piercing-disposable-jewelry-supply": {
+          "title": "Ordering several sizes in one go",
+          "deck": "Studios restock by gauge, length and connector. A single product can mean a dozen decisions. We built the order around a list of sizes and quantities.",
+          "chapters": [
+            "Choose quantities side by side",
+            "Start with the right gauge",
+            "Check the fit",
+            "Read the guide in place"
+          ],
+          "outcome": "A buyer can select multiple sizes of one product and add them to the cart together."
+        },
+        "i-love-my-honeypot-eco-ecommerce": {
+          "title": "A little help choosing the right cup",
+          "deck": "First-time buyers have questions about size and fit. We designed a Hebrew quiz that guides them through the choices before they reach a product page.",
+          "chapters": [
+            "Find a match",
+            "Compare the range",
+            "Check the details"
+          ],
+          "outcome": "The preview connects the quiz, the recommendation and the product details in a single shopping journey."
+        },
+        "curalife-metabolic-wellness-platform": {
+          "title": "One shop, two paths to care",
+          "deck": "Visitors arrive to buy supplements or to speak to a dietitian. Yotam led development across the storefront, intake forms and the systems that follow each request.",
+          "chapters": [
+            "Finding a dietitian",
+            "Explaining digital care",
+            "Connecting services and products"
+          ],
+          "outcome": "Shopify and HubSpot share customer context so the team can follow up on each request."
+        },
+        "alondon-community-portal": {
+          "title": "A magazine built for reading in Hebrew",
+          "deck": "London news, long reads and years of back issues compete for attention. We gave each its own rhythm on WordPress.",
+          "chapters": [
+            "Read the feature",
+            "Explore past issues",
+            "Scan the news"
+          ],
+          "outcome": "Readers can move between today’s stories and the magazine archive on the same site."
+        },
+        "carmel-faraggi-independent-design-studio": {
+          "title": "A design portfolio with a door for musicians",
+          "deck": "A restaurant owner and an artist releasing a record look for different work. We gave musicians their own way into the studio.",
+          "chapters": [
+            "Browse the work",
+            "Explore album design",
+            "Meet the designer"
+          ],
+          "outcome": "Musicians can go from cover artwork to a project inquiry on a dedicated page."
+        },
+        "hands-and-vision-artist-collective": {
+          "title": "Finding the artist behind the work",
+          "deck": "Some visitors have a mural in mind. Others know an artist by name. We made the collection searchable from both directions.",
+          "chapters": [
+            "Choose a service",
+            "Filter by artist",
+            "Shop the collection"
+          ],
+          "outcome": "Visitors can explore the collective by discipline or artist in Hebrew and English."
+        },
+        "colbotekk-label-collective-platform": {
+          "title": "From the first listen to the dance floor",
+          "deck": "The collective needed a place for records, broadcasts and parties. We connected them around the way fans discover music.",
+          "chapters": [
+            "Preview a release",
+            "Book a ticket",
+            "Tune in between shows"
+          ],
+          "outcome": "Listeners can play a track, support the label and find the next event in one place."
+        },
+        "atlas-irwin-music-identity": {
+          "title": "An artist site that starts with a record",
+          "deck": "The first thing a listener wants to do is press play. We put the latest release up front and gave collaborators a separate way to get in touch.",
+          "chapters": [
+            "Play the EP",
+            "Discover the process",
+            "Get in touch"
+          ],
+          "outcome": "Listeners can follow new music while collaborators can send an inquiry directly."
+        },
+        "pedro-music-digital-release-store": {
+          "title": "Hear the track. Own the download.",
+          "deck": "Fans want to hear a song before choosing between a single and the full album. We put playback and purchasing together in WooCommerce.",
+          "chapters": [
+            "Preview a track",
+            "Explore the album",
+            "Buy one song"
+          ],
+          "outcome": "Fans can listen on the page and buy a single or the full release directly from the artist."
+        }
+      },
+      "reviewOffer": "Share your store and tell us what is holding it back. We’ll review it and recommend what to fix first. If you need a development partner, we can help you implement the fixes.",
+      "contactOffer": "Tell us what you’re building and where you need help. We’ll work out what a first phase could look like."
+    }
+  }
+}

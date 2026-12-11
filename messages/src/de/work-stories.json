@@ -1,0 +1,112 @@
+{
+  "work": {
+    "stories": {
+      "title": "Unsere Projekte",
+      "review": "Kostenlose Shop-Analyse",
+      "visit": "Zur Website",
+      "zoom": "Ansicht vergrößern",
+      "close": "Schließen",
+      "more": "Zur Entwicklung",
+      "result": "Das Ergebnis",
+      "next": "Nächstes Projekt",
+      "role": "Inhouse bei CuraLife",
+      "personal": "Eigenes Projekt",
+      "contact": "Kontakt aufnehmen",
+      "projects": {
+        "stiletto-piercing-disposable-jewelry-supply": {
+          "title": "Mehrere Größen in einer Bestellung",
+          "deck": "Piercingstudios bestellen denselben Artikel in verschiedenen Größen. Eine Bestelltabelle in Shopify bildet diesen Einkaufszettel ab.",
+          "chapters": [
+            "Mengen je Größe wählen",
+            "Die passende Stärke finden",
+            "Die Verbindung prüfen",
+            "Im Ratgeber nachlesen"
+          ],
+          "outcome": "Mehrere Varianten eines Artikels lassen sich gemeinsam in den Warenkorb legen."
+        },
+        "i-love-my-honeypot-eco-ecommerce": {
+          "title": "Welche Tasse passt zu mir?",
+          "deck": "Beim ersten Kauf gibt es viele Fragen zur Größe. Ein Quiz auf Hebräisch führt zur passenden Menstruationstasse.",
+          "chapters": [
+            "Das Quiz starten",
+            "Modelle vergleichen",
+            "Details prüfen"
+          ],
+          "outcome": "Die Vorschau verbindet Beratung, Empfehlung und Produktdetails."
+        },
+        "curalife-metabolic-wellness-platform": {
+          "title": "Vom Shop zur Ernährungsberatung",
+          "deck": "Manche Besucher suchen Produkte, andere Beratung. Yotam leitete die Entwicklung vom Shop über die Aufnahmeformulare bis zur Anbindung des CRM.",
+          "chapters": [
+            "Beratung finden",
+            "Digitale Betreuung verstehen",
+            "Produkte und Angebote verbinden"
+          ],
+          "outcome": "Shopify und HubSpot liefern dem Team den Kontext für die weitere Betreuung."
+        },
+        "alondon-community-portal": {
+          "title": "Ein Magazin für Leser auf Hebräisch",
+          "deck": "Nachrichten, Reportagen und ein umfangreiches Archiv brauchen unterschiedliche Layouts. Wir haben sie in WordPress umgesetzt.",
+          "chapters": [
+            "Reportagen lesen",
+            "Im Archiv stöbern",
+            "Nachrichten überfliegen"
+          ],
+          "outcome": "Aktuelle Artikel und frühere Ausgaben sind über dieselbe Navigation erreichbar."
+        },
+        "carmel-faraggi-independent-design-studio": {
+          "title": "Ein eigener Einstieg für Musiker",
+          "deck": "Ein Restaurant und eine Band suchen unterschiedliche Referenzen. Deshalb bekam Musikdesign eine eigene Seite im Portfolio.",
+          "chapters": [
+            "Projekte ansehen",
+            "Cover entdecken",
+            "Die Designerin kennenlernen"
+          ],
+          "outcome": "Musiker können direkt von der Auswahl an Covern eine Anfrage stellen."
+        },
+        "hands-and-vision-artist-collective": {
+          "title": "Wer steckt hinter dem Werk?",
+          "deck": "Einige suchen ein Wandbild, andere einen bestimmten Künstler. Beide Wege führen in die Sammlung.",
+          "chapters": [
+            "Leistung auswählen",
+            "Nach Künstler filtern",
+            "Den Shop besuchen"
+          ],
+          "outcome": "Die Werke sind nach Bereich oder Künstler auf Hebräisch und Englisch zugänglich."
+        },
+        "colbotekk-label-collective-platform": {
+          "title": "Vom ersten Track auf die Tanzfläche",
+          "deck": "Platten, Sendungen und Partys gehören für das Kollektiv zusammen. Wir haben sie über die Musik verbunden.",
+          "chapters": [
+            "Reinhören",
+            "Tickets buchen",
+            "Radio hören"
+          ],
+          "outcome": "Fans können Musik hören, das Label unterstützen und die nächste Party finden."
+        },
+        "atlas-irwin-music-identity": {
+          "title": "Eine Künstlerseite zum Reinhören",
+          "deck": "Wer Musik entdeckt, möchte direkt auf Play drücken. Das Album steht im Mittelpunkt, Anfragen haben einen eigenen Weg.",
+          "chapters": [
+            "Die EP hören",
+            "Den Prozess entdecken",
+            "Kontakt aufnehmen"
+          ],
+          "outcome": "Fans können Neuigkeiten abonnieren und Partner direkt anfragen."
+        },
+        "pedro-music-digital-release-store": {
+          "title": "Erst reinhören, dann herunterladen",
+          "deck": "Fans möchten einen Titel hören, bevor sie sich für die Single oder das Album entscheiden. Wir haben den Player in den Shop integriert.",
+          "chapters": [
+            "Reinhören",
+            "Das Album entdecken",
+            "Einen Song kaufen"
+          ],
+          "outcome": "Fans können einzelne Tracks oder das ganze Album direkt beim Künstler kaufen."
+        }
+      },
+      "reviewOffer": "Schicken Sie uns Ihren Shop und sagen Sie uns, wo es hakt. Wir prüfen den Shop und empfehlen, womit Sie anfangen können. Bei Bedarf helfen wir auch bei der Umsetzung.",
+      "contactOffer": "Erzählen Sie uns von Ihrem Vorhaben. Gemeinsam finden wir heraus, was in die erste Phase gehört."
+    }
+  }
+}

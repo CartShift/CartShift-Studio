@@ -8,13 +8,16 @@ import {
 } from '@/lib/seo';
 import Script from 'next/script';
 import type { Metadata } from 'next';
-import { getCaseStudyBySlug, getCaseStudySlugs } from '@/lib/case-studies';
+import { orderProjects } from '@/lib/work-projects';
+import { getAllCaseStudies, getCaseStudyBySlug, getCaseStudySlugs } from '@/lib/case-studies';
 import { CaseStudyDetailContent } from '@/components/sections/CaseStudyDetailContent';
 
 export async function generateStaticParams() {
   const slugs = getCaseStudySlugs();
 
-  return routing.locales.filter(locale => locale !== 'de').flatMap(locale => slugs.map(slug => ({ locale, slug })));
+  return routing.locales
+    .filter(locale => locale !== 'de')
+    .flatMap(locale => slugs.map(slug => ({ locale, slug })));
 }
 
 export async function generateMetadata({
@@ -33,7 +36,9 @@ export async function generateMetadata({
         title: isHe ? 'הפרויקט לא נמצא' : isDe ? 'Projekt nicht gefunden' : 'Case Study Not Found',
         description: isHe
           ? 'הפרויקט המבוקש לא נמצא.'
-          : isDe ? 'Das angeforderte Projekt wurde nicht gefunden.' : 'The requested case study could not be found.',
+          : isDe
+            ? 'Das angeforderte Projekt wurde nicht gefunden.'
+            : 'The requested case study could not be found.',
         url: `/work/${slug}`,
         noindex: true,
       },
@@ -88,6 +93,8 @@ export default async function CaseStudyPage({
     locale as 'en' | 'he' | 'de'
   );
 
+  const projects = orderProjects(getAllCaseStudies(locale));
+  const next = projects[(projects.findIndex(p => p.slug === slug) + 1) % projects.length];
   const articleSchema = generateArticleSchema({
     title: caseStudy.title,
     description: caseStudy.summary,
@@ -109,7 +116,10 @@ export default async function CaseStudyPage({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
       />
-      <CaseStudyDetailContent caseStudy={caseStudy} />
+      <CaseStudyDetailContent
+        caseStudy={caseStudy}
+        next={next && { slug: next.slug, client: next.client }}
+      />
     </>
   );
 }
