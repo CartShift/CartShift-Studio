@@ -76,19 +76,17 @@ const baseCaseStudy: CaseStudy = {
 };
 
 describe('CaseStudyDetailContent', () => {
-  it('renders the editorial sections and evidence-backed content', () => {
+  it('renders the lean story page without specification sections', () => {
     render(<CaseStudyDetailContent caseStudy={baseCaseStudy} />);
 
     expect(screen.getByRole('heading', { name: 'Test Case Study' })).toBeInTheDocument();
-    expect(screen.getAllByText('The proof').length).toBeGreaterThan(0);
-    expect(screen.getAllByText('The challenge').length).toBeGreaterThan(0);
-    expect(screen.getByRole('heading', { name: 'Turning complexity into a calmer shopping flow' })).toBeInTheDocument();
-    expect(screen.getAllByText('What we built').length).toBeGreaterThan(0);
-    expect(screen.getByRole('heading', { name: 'Guided merchandising' })).toBeInTheDocument();
-    expect(screen.getAllByText('Scope of work').length).toBeGreaterThan(0);
-    expect(screen.getByText('UX/UI Design')).toBeInTheDocument();
-    expect(screen.getByText('RTL Complete')).toBeInTheDocument();
-    expect(screen.getByText('Observed in the delivered storefront.')).toBeInTheDocument();
+    expect(screen.queryByText('The proof')).not.toBeInTheDocument();
+    expect(screen.queryByText('The challenge')).not.toBeInTheDocument();
+    expect(screen.queryByText('What we built')).not.toBeInTheDocument();
+    expect(screen.queryByText('Scope of work')).not.toBeInTheDocument();
+    expect(screen.queryByText('RTL Complete')).not.toBeInTheDocument();
+    expect(screen.queryByText('Observed in the delivered storefront.')).not.toBeInTheDocument();
+    expect(screen.getByText('Homepage hierarchy after the redesign.')).toBeInTheDocument();
     expect(
       screen.getByRole('heading', { name: 'Need a clearer Shopify buying journey?' })
     ).toBeInTheDocument();
@@ -114,7 +112,7 @@ describe('CaseStudyDetailContent', () => {
     expect(screen.queryByText('RTL Complete')).not.toBeInTheDocument();
   });
 
-  it('labels quantitative evidence as results', () => {
+  it('does not render evidence metrics on the lean page', () => {
     const measuredCaseStudy: CaseStudy = {
       ...baseCaseStudy,
       evidence: [
@@ -130,8 +128,8 @@ describe('CaseStudyDetailContent', () => {
 
     render(<CaseStudyDetailContent caseStudy={measuredCaseStudy} />);
 
-    expect(screen.getAllByText('The proof').length).toBeGreaterThan(0);
-    expect(screen.getByText('Example measured KPI')).toBeInTheDocument();
+    expect(screen.queryByText('The proof')).not.toBeInTheDocument();
+    expect(screen.queryByText('Example measured KPI')).not.toBeInTheDocument();
   });
 
   it('renders in RTL mode for Hebrew locale', () => {

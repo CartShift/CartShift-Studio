@@ -46,7 +46,6 @@ const messages = {
       visit: 'Visit website',
       zoom: 'Enlarge screen',
       close: 'Close',
-      more: 'Behind the build',
       result: 'What changed',
       next: 'Next project',
       role: 'In-house role',
@@ -54,10 +53,6 @@ const messages = {
       contact: 'Talk to us',
       reviewOffer: 'Share your store and tell us what is holding it back.',
       contactOffer: 'Tell us what you are building and where you need help.',
-      proof: 'The proof',
-      challenge: 'The challenge',
-      built: 'What we built',
-      scope: 'Scope of work',
       projects: {},
     },
     empty: {

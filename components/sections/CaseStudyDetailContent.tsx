@@ -75,33 +75,9 @@ export function CaseStudyDetailContent({
           <Screen media={p.hero} priority large />
         </header>
         {p.attribution && <p className={s.note}>{p.attribution}</p>}
-        {p.evidence.length > 0 && (
-          <section aria-label={l.proof} className={s.proof}>
-            <span className={s.eyebrow}>{l.proof}</span>
-            <div className={s.proofGrid}>
-              {p.evidence.map(e => (
-                <div key={e.title} className={s.proofItem}>
-                  {e.value && <strong>{e.value}</strong>}
-                  <h2>{e.title}</h2>
-                  <p>{e.description}</p>
-                  {e.context && <p>{e.context}</p>}
-                  {(e.before || e.after) && (
-                    <p className={s.beforeAfter}>
-                      {e.before && <span>{e.before}</span>}
-                      {e.before && e.after && <span aria-hidden>→</span>}
-                      {e.after && <span>{e.after}</span>}
-                    </p>
-                  )}
-                </div>
-              ))}
-            </div>
-          </section>
-        )}
-        {p.overview?.summary && (
-          <section className={s.overview}>
-            <span className={s.eyebrow}>{l.challenge}</span>
-            <h2>{p.overview.title}</h2>
-            <p>{p.overview.summary}</p>
+        {story.middle && (
+          <section className={s.story}>
+            <p>{story.middle}</p>
           </section>
         )}
         <div ref={root}>
@@ -158,30 +134,6 @@ export function CaseStudyDetailContent({
           <span>{l.result}</span>
           <h2>{story.outcome}</h2>
         </div>
-        {p.deliverables.length > 0 && (
-          <section className={s.built}>
-            <span className={s.eyebrow}>{l.built}</span>
-            <div className={s.builtGrid}>
-              {p.deliverables.map((d, i) => (
-                <div key={d.title} className={s.builtItem}>
-                  <span aria-hidden>{String(i + 1).padStart(2, '0')}</span>
-                  <h3>{d.title}</h3>
-                  <p>{d.description}</p>
-                </div>
-              ))}
-            </div>
-            {p.services.length > 0 && (
-              <>
-                <span className={s.eyebrow}>{l.scope}</span>
-                <ul className={s.chips}>
-                  {p.services.map(service => (
-                    <li key={service}>{service}</li>
-                  ))}
-                </ul>
-              </>
-            )}
-          </section>
-        )}
         {p.testimonial && (
           <figure className={s.result}>
             <blockquote>“{p.testimonial.quote}”</blockquote>
