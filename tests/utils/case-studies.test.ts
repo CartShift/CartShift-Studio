@@ -88,8 +88,9 @@ describe('case studies normalization', () => {
     expect(englishStudy?.gallery).toHaveLength(3);
     expect(englishStudy?.evidence).toEqual(
       expect.arrayContaining([
-        expect.objectContaining({ value: '5 Service Verticals', tone: 'qualitative' }),
-        expect.objectContaining({ value: '13 Artist Profiles', tone: 'qualitative' }),
+        expect.objectContaining({ value: '8 Service Areas', tone: 'qualitative' }),
+        expect.objectContaining({ value: '7 Artist Profiles', tone: 'qualitative' }),
+        expect.objectContaining({ value: '70 Gallery Works', tone: 'qualitative' }),
       ])
     );
 
