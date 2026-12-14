@@ -10,10 +10,10 @@ siteUrl: 'https://handsandvision.com/'
 brand:
   primary: '#254b61'
   accent: '#d9b6dc'
-thumbnail: '/images/case-studies/hands-and-vision-artist-collective/hero.jpg?v=20260630b'
-heroImage: '/images/case-studies/hands-and-vision-artist-collective/hero.jpg?v=20260630b'
+thumbnail: '/images/case-studies/hands-and-vision-artist-collective/hero.jpg?v=20261214'
+heroImage: '/images/case-studies/hands-and-vision-artist-collective/hero.jpg?v=20261214'
 hero:
-  image: '/images/case-studies/hands-and-vision-artist-collective/hero.jpg?v=20260630b'
+  image: '/images/case-studies/hands-and-vision-artist-collective/hero.jpg?v=20261214'
   alt: 'Hands & Vision homepage with the collective wordmark, bilingual navigation, and primary calls to action'
   supportingCopy: 'A bilingual WordPress platform for an artist-representation and creative-production agency: eight service areas, seven artist profiles, and a 70-work gallery, connected in both directions.'
 overview:
@@ -37,18 +37,18 @@ deliverables:
   - title: 'Inquiry paths, not a hard sell'
     description: 'Connected the editorial experience to a contact form, WhatsApp and newsletter calls to action, per-service inquiry prompts, and an inquiry-based WooCommerce art collection, so collectible work sits inside the same ecosystem as services and representation.'
 gallery:
-  - image: '/images/case-studies/hands-and-vision-artist-collective/hero.jpg?v=20260630b'
+  - image: '/images/case-studies/hands-and-vision-artist-collective/hero.jpg?v=20261214'
     alt: 'Hands & Vision homepage with the collective wordmark, bilingual navigation, and primary calls to action'
     caption: 'The homepage opens with the collective identity, bilingual navigation, and two direct paths into artist discovery and project inquiries.'
-  - image: '/images/case-studies/hands-and-vision-artist-collective/gallery-01.jpg?v=20260630b'
-    alt: 'Hands & Vision services page with bilingual navigation, editorial typography, and an industrial-object feature image'
+  - image: '/images/case-studies/hands-and-vision-artist-collective/gallery-01.jpg?v=20261214'
+    alt: 'Hands & Vision live art service page with a collage hero and works-by-artist filter'
     caption: 'Service pages turn a broad creative practice into a clear professional offer, then show the works behind each service grouped by artist.'
-  - image: '/images/case-studies/hands-and-vision-artist-collective/gallery-02.jpg?v=20260630b'
-    alt: 'Hands & Vision gallery page with artist filters and a responsive artwork grid'
+  - image: '/images/case-studies/hands-and-vision-artist-collective/gallery-02.jpg?v=20261214'
+    alt: 'Hands & Vision art gallery page with a collage hero and works-by-artist filter'
     caption: 'The gallery groups 70 works by artist with filtering, so visitors can browse the whole collective or follow one artist at a time.'
-  - image: '/images/case-studies/hands-and-vision-artist-collective/gallery-03.jpg?v=20260630b'
-    alt: 'Hands & Vision art collection with bilingual navigation and category filters'
-    caption: 'The art collection extends the same visual language into an inquiry-based WooCommerce catalog, alongside services and artist representation.'
+  - image: '/images/case-studies/hands-and-vision-artist-collective/gallery-03.jpg?v=20261214'
+    alt: 'Hands & Vision artists index with circular portraits of the seven collective artists'
+    caption: 'The artists index puts faces to the collective: seven profiles, each linking onward to the services that artist offers.'
 evidence:
   - title: 'The offer is organized without losing its creative range'
     value: '8 Service Areas'
@@ -126,18 +126,18 @@ he:
     - title: 'מסלולי פנייה, לא מכירה קשה'
       description: 'חיברנו את החוויה העריכתית לטופס יצירת קשר, קריאות WhatsApp וניוזלטר, הנחיות פנייה בכל שירות וקולקציית אמנות ב-WooCommerce במסלול בקשת הצעת מחיר, כך שיצירות לאספנות חיות באותה מערכת עם שירותים וייצוג.'
   gallery:
-    - image: '/images/case-studies/hands-and-vision-artist-collective/hero.jpg?v=20260630b'
+    - image: '/images/case-studies/hands-and-vision-artist-collective/hero.jpg?v=20261214'
       alt: 'דף הבית של Hands & Vision עם לוגו הקולקטיב, ניווט דו-לשוני וקריאות לפעולה'
       caption: 'דף הבית נפתח בזהות הקולקטיב, ניווט דו-לשוני ושני מסלולים ישירים לגילוי אמנים ולפניות פרויקט.'
-    - image: '/images/case-studies/hands-and-vision-artist-collective/gallery-01.jpg?v=20260630b'
-      alt: 'עמוד שירות של Hands & Vision עם ניווט דו-לשוני, טיפוגרפיה עריכתית ותמונת אובייקט תעשייתי'
+    - image: '/images/case-studies/hands-and-vision-artist-collective/gallery-01.jpg?v=20261214'
+      alt: 'עמוד שירות האמנות לייב של Hands & Vision עם קולאז׳ ראשי וסינון עבודות לפי אמן'
       caption: 'עמודי השירות הופכים פרקטיקה יצירתית רחבה להצעה מקצועית וברורה, ואז מציגים את העבודות מאחורי כל שירות מקובצות לפי אמן.'
-    - image: '/images/case-studies/hands-and-vision-artist-collective/gallery-02.jpg?v=20260630b'
-      alt: 'עמוד הגלריה של Hands & Vision עם סינון לפי אמן וגריד עבודות רספונסיבי'
+    - image: '/images/case-studies/hands-and-vision-artist-collective/gallery-02.jpg?v=20261214'
+      alt: 'עמוד גלריית האמנות של Hands & Vision עם קולאז׳ ראשי וסינון עבודות לפי אמן'
       caption: 'הגלריה מקבצת 70 עבודות לפי אמן עם סינון, כך שאפשר לגלוש בכל הקולקטיב או לעקוב אחרי אמן אחד בכל פעם.'
-    - image: '/images/case-studies/hands-and-vision-artist-collective/gallery-03.jpg?v=20260630b'
-      alt: 'קולקציית האמנות של Hands & Vision עם ניווט דו-לשוני ומסנני קטגוריה'
-      caption: 'קולקציית האמנות מרחיבה את אותה שפה ויזואלית לקטלוג WooCommerce במסלול בקשת הצעת מחיר, לצד שירותים וייצוג אמנים.'
+    - image: '/images/case-studies/hands-and-vision-artist-collective/gallery-03.jpg?v=20261214'
+      alt: 'אינדקס האמנים של Hands & Vision עם דיוקנאות עגולים של שבעת אמני הקולקטיב'
+      caption: 'אינדקס האמנים נותן פנים לקולקטיב: שבעה פרופילים, וכל אחד מהם ממשיך לשירותים שאותו אמן מציע.'
   evidence:
     - title: 'ההצעה מאורגנת בלי לאבד את המגוון היצירתי'
       value: '8 תחומי שירות'
@@ -211,7 +211,7 @@ de:
     title: Eine kreative Plattform für mehrere Zielgruppen aufbauen?
     description: Wir können Dienste, Künstler, Inhalte und Anfragewege so strukturieren, dass jedes Publikum einen klaren Weg erhält, ohne die kreative Identität zu verlieren.
   hero:
-    image: /images/case-studies/hands-and-vision-artist-collective/hero.jpg?v=20260630b
+    image: /images/case-studies/hands-and-vision-artist-collective/hero.jpg?v=20261214
     alt: Hands & Vision-Homepage mit der gemeinsamen Wortmarke, zweisprachiger Navigation und primären Handlungsaufforderungen
     supportingCopy: 'Eine zweisprachige WordPress-Plattform für eine Agentur für Künstlervertretung und kreative Produktion: acht Servicebereiche, sieben Künstlerprofile und eine Galerie mit 70 Arbeiten, in beide Richtungen verbunden.'
   overview:
@@ -231,18 +231,18 @@ de:
   - title: Anfragewege statt harter Verkauf
     description: Das redaktionelle Erlebnis mit Kontaktformular, WhatsApp- und Newsletter-Aufrufen, Anfragehinweisen auf jeder Serviceseite und einer anfragenbasierten WooCommerce-Kunstkollektion verbunden, sodass Sammlerstücke im selben Ökosystem wie Services und Vertretung leben.
   gallery:
-  - image: /images/case-studies/hands-and-vision-artist-collective/hero.jpg?v=20260630b
+  - image: /images/case-studies/hands-and-vision-artist-collective/hero.jpg?v=20261214
     alt: Hands & Vision-Homepage mit der gemeinsamen Wortmarke, zweisprachiger Navigation und primären Handlungsaufforderungen
     caption: Die Homepage öffnet sich mit der kollektiven Identität, zweisprachiger Navigation und zwei direkten Wegen zur Künstlersuche und Projektanfragen.
-  - image: /images/case-studies/hands-and-vision-artist-collective/gallery-01.jpg?v=20260630b
-    alt: Hands & Vision-Serviceseite mit zweisprachiger Navigation, redaktioneller Typografie und einem Industrieobjekt-Feature-Bild
+  - image: /images/case-studies/hands-and-vision-artist-collective/gallery-01.jpg?v=20261214
+    alt: Hands & Vision-Serviceseite für Live-Art mit Collage-Hero und Filter für Arbeiten nach Künstler
     caption: Serviceseiten verwandeln eine breite kreative Praxis in ein klares professionelles Angebot und zeigen dann die Arbeiten hinter jedem Service, gruppiert nach Künstler.
-  - image: /images/case-studies/hands-and-vision-artist-collective/gallery-02.jpg?v=20260630b
-    alt: Hands & Vision-Galerieseite mit Künstlerfiltern und responsivem Werk-Raster
+  - image: /images/case-studies/hands-and-vision-artist-collective/gallery-02.jpg?v=20261214
+    alt: Hands & Vision-Kunstgalerie mit Collage-Hero und Filter für Arbeiten nach Künstler
     caption: Die Galerie gruppiert 70 Arbeiten nach Künstler mit Filter, sodass Besucher das ganze Kollektiv durchstöbern oder einem Künstler folgen können.
-  - image: /images/case-studies/hands-and-vision-artist-collective/gallery-03.jpg?v=20260630b
-    alt: Hands & Vision-Kunstkollektion mit zweisprachiger Navigation und Kategoriefiltern
-    caption: Die Kunstkollektion überträgt die gleiche visuelle Sprache auf einen anfragenbasierten WooCommerce-Katalog, neben Services und Künstlervertretung.
+  - image: /images/case-studies/hands-and-vision-artist-collective/gallery-03.jpg?v=20261214
+    alt: Hands & Vision-Künstlerindex mit runden Porträts der sieben Kollektivkünstler
+    caption: 'Der Künstlerindex gibt dem Kollektiv Gesichter: sieben Profile, jedes mit Links zu den Services des jeweiligen Künstlers.'
   evidence:
   - title: Das Angebot ist organisiert, ohne seine kreative Bandbreite einzubüßen
     value: 8 Servicebereiche
