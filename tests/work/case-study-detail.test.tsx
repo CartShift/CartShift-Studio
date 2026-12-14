@@ -80,16 +80,19 @@ describe('CaseStudyDetailContent', () => {
     render(<CaseStudyDetailContent caseStudy={baseCaseStudy} />);
 
     expect(screen.getByRole('heading', { name: 'Test Case Study' })).toBeInTheDocument();
-    expect(screen.getAllByText('Project Overview').length).toBeGreaterThan(0);
-    expect(screen.getAllByText('What We Shipped').length).toBeGreaterThan(0);
-    expect(screen.getAllByText('Selected Screens').length).toBeGreaterThan(0);
-    expect(screen.getByRole('heading', { name: 'What Changed' })).toBeInTheDocument();
+    expect(screen.getAllByText('The proof').length).toBeGreaterThan(0);
+    expect(screen.getAllByText('The challenge').length).toBeGreaterThan(0);
+    expect(screen.getByRole('heading', { name: 'Turning complexity into a calmer shopping flow' })).toBeInTheDocument();
+    expect(screen.getAllByText('What we built').length).toBeGreaterThan(0);
+    expect(screen.getByRole('heading', { name: 'Guided merchandising' })).toBeInTheDocument();
+    expect(screen.getAllByText('Scope of work').length).toBeGreaterThan(0);
+    expect(screen.getByText('UX/UI Design')).toBeInTheDocument();
     expect(screen.getByText('RTL Complete')).toBeInTheDocument();
     expect(screen.getByText('Observed in the delivered storefront.')).toBeInTheDocument();
     expect(
       screen.getByRole('heading', { name: 'Need a clearer Shopify buying journey?' })
     ).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: /Visit Live Site/i })).toHaveAttribute(
+    expect(screen.getByRole('link', { name: /Visit website/i })).toHaveAttribute(
       'href',
       'https://example.com'
     );
@@ -107,9 +110,8 @@ describe('CaseStudyDetailContent', () => {
     render(<CaseStudyDetailContent caseStudy={minimalCaseStudy} />);
 
     expect(screen.getByRole('heading', { name: 'Test Case Study' })).toBeInTheDocument();
-    expect(screen.queryByText('Client Quote')).not.toBeInTheDocument();
-    expect(screen.queryByText('What Changed')).not.toBeInTheDocument();
-    expect(screen.queryByText('Project Evidence')).not.toBeInTheDocument();
+    expect(screen.queryByText('The proof')).not.toBeInTheDocument();
+    expect(screen.queryByText('RTL Complete')).not.toBeInTheDocument();
   });
 
   it('labels quantitative evidence as results', () => {
@@ -128,7 +130,7 @@ describe('CaseStudyDetailContent', () => {
 
     render(<CaseStudyDetailContent caseStudy={measuredCaseStudy} />);
 
-    expect(screen.getByRole('heading', { name: 'Evidence & Results' })).toBeInTheDocument();
+    expect(screen.getAllByText('The proof').length).toBeGreaterThan(0);
     expect(screen.getByText('Example measured KPI')).toBeInTheDocument();
   });
 

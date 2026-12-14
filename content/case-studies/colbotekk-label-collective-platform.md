@@ -6,7 +6,6 @@ industry: 'Music, Events & Community'
 platform: 'WordPress + WooCommerce'
 featured: false
 portfolioOrder: 7
-siteUrl: 'https://colbotekk.com/'
 brand:
   primary: '#1ecfd0'
   accent: '#2a2058'
@@ -15,177 +14,171 @@ heroImage: '/images/case-studies/colbotekk-label-collective-platform/hero.jpg'
 hero:
   image: '/images/case-studies/colbotekk-label-collective-platform/hero.jpg'
   alt: 'Colbo-Tekk homepage with neon rave identity, latest drops, and embedded player'
-  supportingCopy: 'A dark, high-energy platform for a Tel Aviv label and collective, bringing releases, events, radio, merch, and community touchpoints into one branded system.'
+  supportingCopy: 'Colbo-Tekk needed one home for a label and a collective: artist pages, a release archive, events, radio, a small merch range and ways for people to get involved. We built that platform on WordPress and WooCommerce. The original domain now points to an unrelated project, so the screens here are development screenshots of the completed build, presented as a record of the work rather than a live site.'
 overview:
-  title: 'Turning a scene identity into a connected digital platform'
-  summary: 'Colbo-Tekk is not just a music page. The live site acts as a release archive, an event calendar, a radio surface, a merch storefront, and a community funnel. The work focused on making those worlds feel like one sharp experience instead of separate disconnected pages.'
-summary: 'A WordPress and WooCommerce platform for Colbo-Tekk that unifies music releases, artist discovery, events, radio, merch, and crew/community touchpoints under one rave-led visual system.'
+  title: 'One system for a label, its artists and its nights'
+  summary: 'The build is structured around custom post types rather than loose pages: 10 artists, 15 releases, 7 events, a radio section and a 14-item gallery, with 3 merch products in WooCommerce. All seven events in the archive are in the past, the most recent being the label launch in Tel Aviv in May 2026, and the radio section holds a single set, so this page describes an archive and a structure, not an active broadcast or an upcoming calendar. Release entries carry a price of ₪0 in the build data, and participation runs through helpers and send-tunes forms. An earplug accessibility tool offered the interface in Hebrew, English and Arabic. Because the domain was later repurposed to an unrelated site and now serves blank HTML at the old address, nothing here claims a live presence; the development screenshots are the evidence.'
+summary: 'A completed WordPress and WooCommerce build for the Colbo-Tekk label and collective, shown through development screenshots. The domain has since been repurposed to an unrelated site, so this page documents the build itself: artists, releases, past events, a radio section, merch and community forms in one system.'
 cta:
   title: 'Need one platform for releases, events, community, and commerce?'
   description: 'We can connect different audience journeys into one coherent site without forcing them into a generic template.'
 deliverables:
-  - title: 'Unified release and commerce flow'
-    description: 'Structured the music store around preview-first release cards and direct purchase paths so tracks can be discovered and supported without leaving the brand world.'
-  - title: 'Event and ticket surfaces'
-    description: 'Brought upcoming events into a stronger visual timeline with clear venue, countdown, and booking cues for nightlife audiences.'
-  - title: 'Radio and broadcast layer'
-    description: 'Extended the platform beyond static pages with a dedicated radio surface that keeps the label active between events and releases.'
-  - title: 'Merch and label identity'
-    description: 'Built a merch experience that feels native to the label instead of a bolted-on store, using the same visual language as the music and event pages.'
-  - title: 'Community-facing entry points'
-    description: 'Added forms and submission paths for helpers, bookings, and artist outreach so the platform supports participation as well as promotion.'
+- title: 'Custom post type architecture'
+  description: 'We modelled the label in WordPress with dedicated content types for artists, releases, events, radio and gallery, populated with 10 artists, 15 releases, 7 events, 1 radio set and 14 gallery items.'
+- title: 'Release archive in WooCommerce'
+  description: 'We built the music store grid around the 15 release entries. In the build data the releases are priced at ₪0, so the grid works as a catalogue and listening surface rather than a sales claim.'
+- title: 'Event archive pages'
+  description: 'We designed event pages that present each night with its date and place, covering seven past events up to the label launch in Tel Aviv in May 2026, without presenting them as upcoming or bookable.'
+- title: 'Radio section and merch range'
+  description: 'We built a radio section holding a single set and a WooCommerce merch range of 3 products, keeping both inside the same visual system as the releases and events.'
+- title: 'Community forms and accessibility'
+  description: 'We added helpers and send-tunes forms for people who want to take part or share music, plus an earplug accessibility tool covering Hebrew, English and Arabic.'
 gallery:
-  - image: '/images/case-studies/colbotekk-label-collective-platform/hero.jpg'
-    alt: 'Colbo-Tekk homepage with hero artwork, release CTA, and global player'
-    caption: 'The homepage lands more like a poster for the scene than a generic website, with the label identity leading the experience.'
-  - image: '/images/case-studies/colbotekk-label-collective-platform/gallery-01.jpg'
-    alt: 'Colbo-Tekk music store grid with release artwork and preview-first track cards'
-    caption: 'The release archive behaves like a living catalog, making artwork, playback, and support actions feel immediate and connected.'
-  - image: '/images/case-studies/colbotekk-label-collective-platform/gallery-02.jpg'
-    alt: 'Colbo-Tekk event page with launch party details, countdown, and ticket CTA'
-    caption: 'Event pages translate nightlife energy into a clear booking surface without losing the label’s visual edge.'
-  - image: '/images/case-studies/colbotekk-label-collective-platform/gallery-03.jpg'
-    alt: 'Colbo-Tekk radio page showing broadcast interface and recent sets panel'
-    caption: 'The radio layer keeps the platform alive between drops and parties by giving the collective a dedicated broadcast space.'
+- image: '/images/case-studies/colbotekk-label-collective-platform/hero.jpg'
+  alt: 'Development screenshot of the Colbo-Tekk homepage'
+  caption: 'Development screenshot of the completed homepage build. The domain has since been repurposed, so this screen is shown as a record of the work, not a live page.'
+- image: '/images/case-studies/colbotekk-label-collective-platform/gallery-01.jpg'
+  alt: 'Development screenshot of the Colbo-Tekk music store grid'
+  caption: 'Development screenshot of the release grid, built around 15 release entries priced at ₪0 in the build data.'
+- image: '/images/case-studies/colbotekk-label-collective-platform/gallery-02.jpg'
+  alt: 'Development screenshot of a Colbo-Tekk event page'
+  caption: 'Development screenshot of an event page from the archive of seven past events, the latest being the Tel Aviv label launch in May 2026.'
+- image: '/images/case-studies/colbotekk-label-collective-platform/gallery-03.jpg'
+  alt: 'Development screenshot of the Colbo-Tekk radio section'
+  caption: 'Development screenshot of the radio section, which holds a single set and is presented at that size.'
 evidence:
-  - title: 'Releases, tickets, radio, and merch now share one system'
-    value: 'Unified Platform'
-    description: 'The live site presents multiple audience journeys under one brand instead of scattering them across separate tools or disconnected microsites.'
-    before: 'Fragmented destination types'
-    after: 'One connected platform'
-    tone: 'qualitative'
-  - title: 'Music discovery is preview-first'
-    value: 'Direct Support'
-    description: 'Release cards combine artwork, playback, and purchase cues so fans can browse the catalog and support tracks in the same flow.'
-    before: 'Static listings'
-    after: 'Playable release grid'
-    tone: 'qualitative'
-  - title: 'Events are treated like headline moments'
-    value: 'Ticket Ready'
-    description: 'Event pages surface date, venue, countdown, and booking CTAs in a way that feels built for turnout, not buried in a post feed.'
-    before: 'Basic event listings'
-    after: 'Dedicated ticket pages'
-    tone: 'qualitative'
-  - title: 'Community participation has clear entry points'
-    value: 'Crew Funnel'
-    description: 'Helpers, bookings, and artist-facing forms turn the site into an active collective hub rather than a one-way promotional surface.'
-    before: 'Passive audience site'
-    after: 'Participation pathways'
-    tone: 'qualitative'
+- after: 'Structured artist and release records'
+  before: 'Loose pages per release'
+  description: 'Artists and releases are structured content types in WordPress, with 10 artist entries and 15 release entries, so the catalogue can grow by adding records instead of hand-building pages.'
+  title: 'A catalogue built on custom post types'
+  value: '15 releases, 10 artists'
+- after: 'A dated archive of past nights'
+  before: 'Events lost in social feeds'
+  description: 'The event section holds seven events and every one of them is in the past, the latest being the label launch in Tel Aviv in May 2026. It works as an archive of nights the collective already ran, not as a booking calendar.'
+  title: 'An event archive, honestly dated'
+  value: '7 past events'
+- after: 'Radio and gallery inside the platform'
+  before: 'Sets and photos scattered elsewhere'
+  description: 'The radio section contains a single set and the gallery holds 14 items. Both are part of the platform structure, presented at their real size rather than dressed up as an ongoing broadcast schedule.'
+  title: 'Radio and gallery as sections, not promises'
+  value: '1 radio set, 14 gallery items'
+- after: 'Trilingual access and structured forms'
+  before: 'One language, informal contact'
+  description: 'An earplug accessibility tool offered the interface in Hebrew, English and Arabic, and participation ran through helpers and send-tunes forms, giving the collective structured ways to hear from its community.'
+  title: 'Accessibility in three languages'
+  value: 'HE / EN / AR'
 results:
-  - metric: 'Platform Structure'
-    before: 'Scattered touchpoints'
-    after: 'Unified ecosystem'
-    improvement: 'Connected'
-  - metric: 'Release Experience'
-    before: 'Static catalog'
-    after: 'Preview-first grid'
-    improvement: 'Sharpened'
-  - metric: 'Event Presentation'
-    before: 'Basic listings'
-    after: 'Dedicated ticket surfaces'
-    improvement: 'Elevated'
-  - metric: 'Community Flows'
-    before: 'Passive'
-    after: 'Helpers + bookings + submissions'
-    improvement: 'Expanded'
+- metric: 'Platform Structure'
+  before: 'Scattered touchpoints'
+  after: 'Unified ecosystem'
+  improvement: 'Connected'
+- metric: 'Release Experience'
+  before: 'Static catalog'
+  after: 'Preview-first grid'
+  improvement: 'Sharpened'
+- metric: 'Event Presentation'
+  before: 'Basic listings'
+  after: 'Dedicated ticket surfaces'
+  improvement: 'Elevated'
+- metric: 'Community Flows'
+  before: 'Passive'
+  after: 'Helpers + bookings + submissions'
+  improvement: 'Expanded'
 services:
-  - 'WordPress Development'
-  - 'WooCommerce Setup'
-  - 'Music Release UX'
-  - 'Event Ticketing Design'
-  - 'Brand System Translation'
-  - 'Community Form Flows'
-
+- 'WordPress Development'
+- 'WooCommerce Setup'
+- 'Custom Post Types'
+- 'Music Archive UX'
+- 'Event Archive Design'
+- 'Community Forms'
+- 'Multilingual Accessibility'
 he:
   cta:
     title: 'צריכים פלטפורמה אחת לריליסים, אירועים, קהילה ומסחר?'
     description: 'אפשר לחבר מסעות קהל שונים לאתר אחד קוהרנטי בלי לדחוס אותם לתבנית גנרית.'
   title: 'פלטפורמת הלייבל והקולקטיב של Colbo-Tekk'
-  summary: 'פלטפורמת WordPress ו-WooCommerce עבור Colbo-Tekk שמחברת בין ריליסים, גילוי אמנים, אירועים, רדיו, מרץ׳ ונקודות כניסה לקהילה תחת שפה ויזואלית אחת ומדויקת.'
+  summary: 'בנייה שהושלמה ב-WordPress וב-WooCommerce עבור הלייבל והקולקטיב Colbo-Tekk, ומוצגת כאן דרך צילומי מסך מסביבת הפיתוח. הדומיין שימש מאז לאתר אחר ולא קשור, ולכן העמוד מתעד את הבנייה עצמה: אמנים, ריליסים, אירועי עבר, אזור רדיו, מרץ׳ וטפסי קהילה במערכת אחת.'
   industry: 'מוזיקה, אירועים וקהילה'
   hero:
     alt: 'דף הבית של Colbo-Tekk עם זהות רייב ניאונית, ריליסים ונגן קבוע'
-    supportingCopy: 'פלטפורמה כהה ומלאת אנרגיה ללייבל ולקולקטיב תל-אביבי, שמחברת ריליסים, אירועים, רדיו, מרץ׳ ונקודות קהילה למערכת מותג אחת.'
+    supportingCopy: 'Colbo-Tekk היה צריך בית אחד ללייבל ולקולקטיב: עמודי אמנים, ארכיון ריליסים, אירועים, רדיו, מגוון מרץ׳ קטן ודרכים לאנשים להצטרף. בנינו את הפלטפורמה הזאת על WordPress ו-WooCommerce. הדומיין המקורי מצביע היום לפרויקט אחר ולא קשור, ולכן המסכים כאן הם צילומי מסך מסביבת הפיתוח של הבנייה שהושלמה, ומוצגים כתיעוד של העבודה ולא כאתר חי.'
   overview:
-    title: 'להפוך זהות של סצנה לפלטפורמה דיגיטלית מחוברת'
-    summary: 'Colbo-Tekk הוא הרבה מעבר לדף מוזיקה. האתר החי מתפקד כארכיון ריליסים, לוח אירועים, משטח רדיו, חנות מרץ׳ ופאנל לקהילה. העבודה התמקדה בלגרום לכל העולמות האלו להרגיש כמו חוויה אחת חדה במקום אוסף עמודים מנותקים.'
+    title: 'מערכת אחת ללייבל, לאמנים שלו וללילות שלו'
+    summary: 'הבנייה מאורגנת סביב סוגי תוכן מותאמים אישית ולא סביב עמודים רופפים: 10 אמנים, 15 ריליסים, 7 אירועים, אזור רדיו וגלריה של 14 פריטים, עם 3 מוצרי מרץ׳ ב-WooCommerce. כל שבעת האירועים בארכיון הם מהעבר, והאחרון שבהם הוא השקת הלייבל בתל אביב במאי 2026, ובאזור הרדיו יש סט אחד בלבד, ולכן העמוד מתאר ארכיון ומבנה, לא שידור פעיל ולא לוח אירועים קרובים. לריליסים יש מחיר של ₪0 בנתוני הבנייה, וההשתתפות עוברת דרך טפסי הלפרים ושליחת טראקים. כלי נגישות של earplug הציע את הממשק בעברית, באנגלית ובערבית. מכיוון שהדומיין שימש בהמשך לאתר אחר ולא קשור והכתובת הישנה מחזירה היום HTML ריק, שום דבר כאן לא טוען לנוכחות חיה; צילומי המסך מסביבת הפיתוח הם הראיה.'
   deliverables:
-    - title: 'זרימת ריליסים ומסחר מאוחדת'
-      description: 'ארגנו את חנות המוזיקה סביב כרטיסי ריליס עם האזנה מוקדמת ונתיבי רכישה ישירים, כך שאפשר לגלות ולתמוך ביצירות מבלי לצאת מעולם המותג.'
-    - title: 'משטחי אירועים וכרטיסים'
-      description: 'הבאנו את האירועים הקרובים לקדמת הבמה עם טיימליין ויזואלי חזק, פרטי לוקיישן, קאונטדאון וקריאות לפעולה ברורות.'
-    - title: 'שכבת רדיו ושידור'
-      description: 'הרחבנו את הפלטפורמה מעבר לעמודים סטטיים עם משטח רדיו ייעודי שמחזיק את הלייבל פעיל בין אירועים וריליסים.'
-    - title: 'מרץ׳ וזהות מותג'
-      description: 'בנינו חוויית מרץ׳ שמרגישה חלק טבעי מהלייבל ולא חנות שמודבקת בצד, תוך שימוש באותה שפה ויזואלית של הריליסים והאירועים.'
-    - title: 'נקודות כניסה לקהילה'
-      description: 'הוספנו טפסים ועולמות עבור הלפרים, בוקינג ופניות אמנים כך שהפלטפורמה תומכת גם בהשתתפות ולא רק בקידום.'
+  - title: 'ארכיטקטורת סוגי תוכן מותאמים'
+    description: 'מידלנו את הלייבל ב-WordPress עם סוגי תוכן ייעודיים לאמנים, ריליסים, אירועים, רדיו וגלריה, מאוכלסים ב-10 אמנים, 15 ריליסים, 7 אירועים, סט רדיו אחד ו-14 פריטי גלריה.'
+  - title: 'ארכיון ריליסים ב-WooCommerce'
+    description: 'בנינו את גריד חנות המוזיקה סביב 15 רשומות הריליסים. בנתוני הבנייה המחיר של הריליסים הוא ₪0, ולכן הגריד עובד כקטלוג וכמשטח האזנה ולא כטענת מכירות.'
+  - title: 'עמודי ארכיון אירועים'
+    description: 'עיצבנו עמודי אירוע שמציגים כל לילה עם התאריך והמקום שלו, עבור שבעה אירועי עבר עד השקת הלייבל בתל אביב במאי 2026, בלי להציג אותם כקרובים או כניתנים להזמנה.'
+  - title: 'אזור רדיו ומגוון מרץ׳'
+    description: 'בנינו אזור רדיו עם סט אחד ומגוון מרץ׳ של 3 מוצרים ב-WooCommerce, ושמרנו את שניהם בתוך אותה שפה ויזואלית של הריליסים והאירועים.'
+  - title: 'טפסי קהילה ונגישות'
+    description: 'הוספנו טפסי הלפרים ושליחת טראקים לאנשים שרוצים להשתתף או לשתף מוזיקה, וגם כלי נגישות של earplug שמכסה עברית, אנגלית וערבית.'
   gallery:
-    - image: '/images/case-studies/colbotekk-label-collective-platform/hero.jpg'
-      alt: 'דף הבית של Colbo-Tekk עם ארט מרכזי, קריאה לריליסים ונגן קבוע'
-      caption: 'דף הבית נוחת יותר כמו פוסטר של סצנה ופחות כמו אתר גנרי, כשהזהות של הלייבל מובילה את החוויה.'
-    - image: '/images/case-studies/colbotekk-label-collective-platform/gallery-01.jpg'
-      alt: 'חנות המוזיקה של Colbo-Tekk עם עטיפות ריליסים וכרטיסי השמעה'
-      caption: 'ארכיון הריליסים מתפקד כקטלוג חי, שבו הארט, ההשמעה והפעולה לתמיכה מרגישים חלק מאותה זרימה.'
-    - image: '/images/case-studies/colbotekk-label-collective-platform/gallery-02.jpg'
-      alt: 'עמוד אירוע של Colbo-Tekk עם פרטי מסיבה, קאונטדאון וכפתור כרטיסים'
-      caption: 'עמודי האירוע מתרגמים אנרגיית לילה למשטח הזמנה ברור, מבלי לאבד את הקצה הוויזואלי של המותג.'
-    - image: '/images/case-studies/colbotekk-label-collective-platform/gallery-03.jpg'
-      alt: 'עמוד הרדיו של Colbo-Tekk עם ממשק שידור ופאנל סטים אחרונים'
-      caption: 'שכבת הרדיו שומרת על הפלטפורמה חיה גם בין דרופים ומסיבות, ונותנת לקולקטיב מקום שידור ייעודי.'
+  - image: '/images/case-studies/colbotekk-label-collective-platform/hero.jpg'
+    alt: 'צילום מסך מסביבת הפיתוח של דף הבית של Colbo-Tekk'
+    caption: 'צילום מסך מסביבת הפיתוח של בניית דף הבית שהושלמה. הדומיין שימש מאז למשהו אחר, ולכן המסך מוצג כתיעוד של העבודה ולא כעמוד חי.'
+  - image: '/images/case-studies/colbotekk-label-collective-platform/gallery-01.jpg'
+    alt: 'צילום מסך מסביבת הפיתוח של גריד חנות המוזיקה של Colbo-Tekk'
+    caption: 'צילום מסך מסביבת הפיתוח של גריד הריליסים, שבנוי סביב 15 רשומות ריליסים במחיר ₪0 בנתוני הבנייה.'
+  - image: '/images/case-studies/colbotekk-label-collective-platform/gallery-02.jpg'
+    alt: 'צילום מסך מסביבת הפיתוח של עמוד אירוע של Colbo-Tekk'
+    caption: 'צילום מסך מסביבת הפיתוח של עמוד אירוע מתוך ארכיון של שבעה אירועי עבר, שהאחרון שבהם הוא השקת הלייבל בתל אביב במאי 2026.'
+  - image: '/images/case-studies/colbotekk-label-collective-platform/gallery-03.jpg'
+    alt: 'צילום מסך מסביבת הפיתוח של אזור הרדיו של Colbo-Tekk'
+    caption: 'צילום מסך מסביבת הפיתוח של אזור הרדיו, שיש בו סט אחד והוא מוצג בגודל הזה.'
   evidence:
-    - title: 'ריליסים, כרטיסים, רדיו ומרץ׳ חולקים מערכת אחת'
-      value: 'פלטפורמה מאוחדת'
-      description: 'האתר החי מציג כמה מסלולי קהל שונים תחת מותג אחד, במקום לפזר אותם בין כלים נפרדים או מיקרו-אתרים מנותקים.'
-      before: 'סוגי יעדים מפוזרים'
-      after: 'פלטפורמה אחת מחוברת'
-      tone: 'qualitative'
-    - title: 'גילוי המוזיקה מתחיל מהאזנה'
-      value: 'תמיכה ישירה'
-      description: 'כרטיסי הריליס משלבים ארט, השמעה ורכישה כך שאפשר לגלוש בקטלוג ולתמוך בטרקים באותה זרימה.'
-      before: 'רשימות סטטיות'
-      after: 'גריד ריליסים מנוגן'
-      tone: 'qualitative'
-    - title: 'אירועים מקבלים טיפול של רגעי שיא'
-      value: 'מוכן לכרטיסים'
-      description: 'עמודי האירועים מציגים תאריך, לוקיישן, קאונטדאון וכפתורי הזמנה בצורה שבנויה להנעת קהל ולא להיטמע בפיד.'
-      before: 'רשימות אירועים בסיסיות'
-      after: 'עמודי כרטיסים ייעודיים'
-      tone: 'qualitative'
-    - title: 'להשתתפות בקהילה יש נקודות כניסה ברורות'
-      value: 'פאנל קהילתי'
-      description: 'טפסי הלפרים, בוקינג ופניות אמנים הופכים את האתר מהמשטח פרסומי בלבד למרכז קולקטיבי פעיל.'
-      before: 'אתר פסיבי לקהל'
-      after: 'מסלולי השתתפות'
-      tone: 'qualitative'
+  - after: 'רשומות אמנים וריליסים מובנות'
+    before: 'עמודים רופפים לכל ריליס'
+    description: 'אמנים וריליסים הם סוגי תוכן מובנים ב-WordPress, עם 10 רשומות אמנים ו-15 רשומות ריליסים, כך שהקטלוג יכול לגדול בהוספת רשומות במקום בבניית עמודים ידנית.'
+    title: 'קטלוג שבנוי על סוגי תוכן מותאמים'
+    value: '15 ריליסים, 10 אמנים'
+  - after: 'ארכיון מתוארך של לילות עבר'
+    before: 'אירועים שנעלמים בפידים חברתיים'
+    description: 'באזור האירועים יש שבעה אירועים וכולם מהעבר, והאחרון הוא השקת הלייבל בתל אביב במאי 2026. הוא עובד כארכיון של לילות שהקולקטיב כבר עשה, לא כלוח הזמנות.'
+    title: 'ארכיון אירועים, עם תאריכים כנים'
+    value: '7 אירועי עבר'
+  - after: 'רדיו וגלריה בתוך הפלטפורמה'
+    before: 'סטים ותמונות מפוזרים במקומות אחרים'
+    description: 'באזור הרדיו יש סט אחד ובגלריה 14 פריטים. שניהם חלק ממבנה הפלטפורמה ומוצגים בגודל האמיתי שלהם, בלי להתחפש ללוח שידורים שוטף.'
+    title: 'רדיו וגלריה כאזורים, לא כהבטחות'
+    value: 'סט רדיו אחד, 14 פריטי גלריה'
+  - after: 'נגישות בשלוש שפות וטפסים מובנים'
+    before: 'שפה אחת וקשר לא רשמי'
+    description: 'כלי נגישות של earplug הציע את הממשק בעברית, באנגלית ובערבית, וההשתתפות עברה דרך טפסי הלפרים ושליחת טראקים, שנתנו לקולקטיב דרכים מובנות לשמוע מהקהילה שלו.'
+    title: 'נגישות בשלוש שפות'
+    value: 'עברית / אנגלית / ערבית'
   results:
-    - metric: 'מבנה הפלטפורמה'
-      before: 'נקודות מגע מפוזרות'
-      after: 'אקוסיסטם מאוחד'
-      improvement: 'מחובר'
-    - metric: 'חוויית ריליסים'
-      before: 'קטלוג סטטי'
-      after: 'גריד מבוסס האזנה'
-      improvement: 'מחודד'
-    - metric: 'הצגת אירועים'
-      before: 'רשימות בסיסיות'
-      after: 'עמודי כרטיסים ייעודיים'
-      improvement: 'מורם'
-    - metric: 'זרימות קהילה'
-      before: 'פסיבי'
-      after: 'הלפרים + בוקינג + סאבמישן'
-      improvement: 'הורחב'
+  - metric: 'מבנה הפלטפורמה'
+    before: 'נקודות מגע מפוזרות'
+    after: 'אקוסיסטם מאוחד'
+    improvement: 'מחובר'
+  - metric: 'חוויית ריליסים'
+    before: 'קטלוג סטטי'
+    after: 'גריד מבוסס האזנה'
+    improvement: 'מחודד'
+  - metric: 'הצגת אירועים'
+    before: 'רשימות בסיסיות'
+    after: 'עמודי כרטיסים ייעודיים'
+    improvement: 'מורם'
+  - metric: 'זרימות קהילה'
+    before: 'פסיבי'
+    after: 'הלפרים + בוקינג + סאבמישן'
+    improvement: 'הורחב'
   services:
-    - 'פיתוח WordPress'
-    - 'הקמת WooCommerce'
-    - 'חוויית ריליסים'
-    - 'עיצוב עמודי כרטיסים'
-    - 'תרגום שפת מותג'
-    - 'טפסי קהילה'
+  - 'פיתוח WordPress'
+  - 'הקמת WooCommerce'
+  - 'סוגי תוכן מותאמים אישית'
+  - 'חוויית ארכיון מוזיקה'
+  - 'עיצוב ארכיון אירועים'
+  - 'טפסי קהילה'
+  - 'נגישות רב-לשונית'
+  projectStage: 'בנייה שהושלמה, מוצגת בצילומי מסך מהפיתוח'
 de:
   title: Colbo-Tekk-Label und kollektive Plattform
-  summary: Eine WordPress- und WooCommerce-Plattform für Colbo-Tekk, die Musikveröffentlichungen, Künstlerentdeckung, Events, Radio, Merch und Crew-/Community-Kontaktpunkte unter einem von Raves geleiteten visuellen System vereint.
+  summary: 'Ein abgeschlossener WordPress- und WooCommerce-Build für das Label und Kollektiv Colbo-Tekk, gezeigt anhand von Screenshots aus der Entwicklungsumgebung. Die Domain wird inzwischen für eine andere, nicht verwandte Website genutzt, deshalb dokumentiert diese Seite den Build selbst: Künstler, Releases, vergangene Events, ein Radiobereich, Merch und Community-Formulare in einem System.'
   industry: Musik, Events & Community
   cta:
     title: Benötigen Sie eine Plattform für Veröffentlichungen, Veranstaltungen, Community und Handel?
@@ -193,59 +186,55 @@ de:
   hero:
     image: /images/case-studies/colbotekk-label-collective-platform/hero.jpg
     alt: Colbo-Tekk-Homepage mit Neon-Rave-Identität, neuesten Drops und eingebettetem Player
-    supportingCopy: Eine dunkle, energiegeladene Plattform für ein Label und Kollektiv aus Tel Aviv, die Veröffentlichungen, Events, Radio, Merch und Community-Touchpoints in einem Markensystem vereint.
+    supportingCopy: 'Colbo-Tekk brauchte ein Zuhause für ein Label und ein Kollektiv: Künstlerseiten, ein Release-Archiv, Events, Radio, ein kleines Merch-Sortiment und Wege, sich einzubringen. Wir bauten diese Plattform mit WordPress und WooCommerce. Die ursprüngliche Domain zeigt heute auf ein nicht verwandtes Projekt, deshalb sind die Bildschirme hier Screenshots aus der Entwicklungsumgebung des abgeschlossenen Builds, als Beleg der Arbeit und nicht als Live-Website.'
   overview:
-    title: Eine Szeneidentität in eine vernetzte digitale Plattform verwandeln
-    summary: Colbo-Tekk ist nicht nur eine Musikseite. Die Live-Site fungiert als Veröffentlichungsarchiv, Veranstaltungskalender, Radiooberfläche, Merch-Storefront und Community-Trichter. Die Arbeit konzentrierte sich darauf, diese Welten wie ein einziges Erlebnis wirken zu lassen und nicht wie getrennte, unzusammenhängende Seiten.
+    title: 'Ein System für ein Label, seine Künstler und seine Nächte'
+    summary: 'Der Build ist um eigene Inhaltstypen strukturiert statt um lose Seiten: 10 Künstler, 15 Releases, 7 Events, ein Radiobereich und eine Galerie mit 14 Einträgen, dazu 3 Merch-Produkte in WooCommerce. Alle sieben Events im Archiv liegen in der Vergangenheit, das jüngste ist der Label-Launch in Tel Aviv im Mai 2026, und der Radiobereich enthält ein einziges Set. Diese Seite beschreibt also ein Archiv und eine Struktur, keinen laufenden Sendebetrieb und keinen kommenden Kalender. Die Release-Einträge tragen in den Build-Daten einen Preis von ₪0, und die Beteiligung läuft über Helfer- und Send-Tunes-Formulare. Ein earplug-Barrierefreiheitstool bot die Oberfläche auf Hebräisch, Englisch und Arabisch an. Da die Domain später für eine nicht verwandte Website umgenutzt wurde und die alte Adresse heute leeres HTML liefert, behauptet hier nichts eine Live-Präsenz; die Screenshots aus der Entwicklungsumgebung sind der Beleg.'
   deliverables:
-  - title: Einheitlicher Release- und Handelsablauf
-    description: Strukturierte den Musikshop nach Vorschaukarten und direkten Kaufpfaden, sodass Titel entdeckt und unterstützt werden können, ohne die Markenwelt zu verlassen.
-  - title: Event- und Ticketflächen
-    description: Bringt bevorstehende Veranstaltungen in eine stärkere visuelle Zeitleiste mit klaren Veranstaltungsorten, Countdowns und Buchungshinweisen für das Nachtleben-Publikum.
-  - title: Radio- und Rundfunkschicht
-    description: Die Plattform wurde über statische Seiten hinaus um eine spezielle Radiooberfläche erweitert, die das Label zwischen Veranstaltungen und Veröffentlichungen aktiv hält.
-  - title: Merch- und Labelidentität
-    description: Aufbau eines Merch-Erlebnisses, das sich wie ein Label anfühlt und nicht wie ein fester Laden, und dabei die gleiche visuelle Sprache wie die Musik- und Veranstaltungsseiten verwendet.
-  - title: Community-orientierte Einstiegspunkte
-    description: Formulare und Einreichungspfade für Helfer, Buchungen und Künstlerkontakte hinzugefügt, sodass die Plattform sowohl Teilnahme als auch Werbung unterstützt.
+  - title: 'Architektur eigener Inhaltstypen'
+    description: 'Wir modellierten das Label in WordPress mit eigenen Inhaltstypen für Künstler, Releases, Events, Radio und Galerie, befüllt mit 10 Künstlern, 15 Releases, 7 Events, 1 Radio-Set und 14 Galerieeinträgen.'
+  - title: 'Release-Archiv in WooCommerce'
+    description: 'Wir bauten das Raster des Musikshops um die 15 Release-Einträge. In den Build-Daten sind die Releases mit ₪0 bepreist, sodass das Raster als Katalog und Hörfläche funktioniert statt als Verkaufsbehauptung.'
+  - title: 'Seiten des Event-Archivs'
+    description: 'Wir gestalteten Eventseiten, die jede Nacht mit Datum und Ort präsentieren, für sieben vergangene Events bis zum Label-Launch in Tel Aviv im Mai 2026, ohne sie als bevorstehend oder buchbar darzustellen.'
+  - title: 'Radiobereich und Merch-Sortiment'
+    description: 'Wir bauten einen Radiobereich mit einem einzigen Set und ein WooCommerce-Merch-Sortiment aus 3 Produkten und hielten beide im selben visuellen System wie Releases und Events.'
+  - title: 'Community-Formulare und Barrierefreiheit'
+    description: 'Wir fügten Helfer- und Send-Tunes-Formulare für Menschen hinzu, die mitmachen oder Musik teilen möchten, plus ein earplug-Barrierefreiheitstool für Hebräisch, Englisch und Arabisch.'
   gallery:
-  - image: /images/case-studies/colbotekk-label-collective-platform/hero.jpg
-    alt: Colbo-Tekk-Homepage mit Helden-Artwork, Release-CTA und Global Player
-    caption: Die Homepage wirkt eher wie ein Plakat der Szene als wie eine generische Website, wobei die Markenidentität das Erlebnis prägt.
-  - image: /images/case-studies/colbotekk-label-collective-platform/gallery-01.jpg
-    alt: Colbo-Tekk-Music-Store-Raster mit Veröffentlichungs-Artwork und Preview-First-Track-Karten
-    caption: Das Veröffentlichungsarchiv verhält sich wie ein lebender Katalog, sodass sich Bildmaterial, Wiedergabe und Supportaktionen unmittelbar und verbunden anfühlen.
-  - image: /images/case-studies/colbotekk-label-collective-platform/gallery-02.jpg
-    alt: Colbo-Tekk-Veranstaltungsseite mit Details zur Eröffnungsparty, Countdown und Ticket-CTA
-    caption: Veranstaltungsseiten übersetzen die Energie des Nachtlebens in eine übersichtliche Buchungsoberfläche, ohne die visuelle Ausstrahlung des Labels zu verlieren.
-  - image: /images/case-studies/colbotekk-label-collective-platform/gallery-03.jpg
-    alt: Colbo-Tekk-Radioseite mit Broadcast-Schnittstelle und aktuellem Set-Panel
-    caption: Die Radioschicht hält die Plattform zwischen Drops und Partys am Leben, indem sie dem Kollektiv einen eigenen Senderaum bietet.
+  - image: '/images/case-studies/colbotekk-label-collective-platform/hero.jpg'
+    alt: 'Screenshot aus der Entwicklungsumgebung der Colbo-Tekk-Startseite'
+    caption: 'Screenshot aus der Entwicklungsumgebung des abgeschlossenen Startseiten-Builds. Die Domain wird inzwischen anders genutzt, deshalb wird dieser Bildschirm als Beleg der Arbeit gezeigt, nicht als Live-Seite.'
+  - image: '/images/case-studies/colbotekk-label-collective-platform/gallery-01.jpg'
+    alt: 'Screenshot aus der Entwicklungsumgebung des Colbo-Tekk-Musikshop-Rasters'
+    caption: 'Screenshot aus der Entwicklungsumgebung des Release-Rasters, gebaut um 15 Release-Einträge mit einem Preis von ₪0 in den Build-Daten.'
+  - image: '/images/case-studies/colbotekk-label-collective-platform/gallery-02.jpg'
+    alt: 'Screenshot aus der Entwicklungsumgebung einer Colbo-Tekk-Eventseite'
+    caption: 'Screenshot aus der Entwicklungsumgebung einer Eventseite aus dem Archiv von sieben vergangenen Events, das jüngste der Label-Launch in Tel Aviv im Mai 2026.'
+  - image: '/images/case-studies/colbotekk-label-collective-platform/gallery-03.jpg'
+    alt: 'Screenshot aus der Entwicklungsumgebung des Colbo-Tekk-Radiobereichs'
+    caption: 'Screenshot aus der Entwicklungsumgebung des Radiobereichs, der ein einziges Set enthält und in dieser Größe gezeigt wird.'
   evidence:
-  - title: Veröffentlichungen, Tickets, Radio und Merch teilen sich jetzt ein System
-    value: Einheitliche Plattform
-    description: Die Live-Site präsentiert mehrere Zielgruppenreisen unter einer Marke, anstatt sie auf separate Tools oder getrennte Microsites zu verteilen.
-    before: Fragmentierte Zieltypen
-    after: Eine verbundene Plattform
-    tone: qualitative
-  - title: Beim Entdecken der Musik geht es zunächst um die Vorschau
-    value: Direkter Support
-    description: Auf den Veröffentlichungskarten werden Artwork, Wiedergabe und Kaufhinweise kombiniert, sodass Fans gleichzeitig den Katalog durchsuchen und Titel unterstützen können.
-    before: Statische Auflistungen
-    after: Spielbares Release-Raster
-    tone: qualitative
-  - title: Ereignisse werden wie Schlagzeilenmomente behandelt
-    value: Ticket bereit
-    description: Auf den Veranstaltungsseiten werden Datum, Veranstaltungsort, Countdown und Buchungs-CTAs auf eine Art und Weise angezeigt, die auf die Beteiligung ausgelegt und nicht in einem Beitrags-Feed vergraben ist.
-    before: Grundlegende Veranstaltungsverzeichnisse
-    after: Spezielle Ticketseiten
-    tone: qualitative
-  - title: Die Beteiligung der Gemeinschaft hat klare Ansatzpunkte
-    value: Crew-Trichter
-    description: Helfer, Buchungen und Künstlerkontaktformulare machen die Website zu einem aktiven kollektiven Knotenpunkt und nicht zu einer einseitigen Werbefläche.
-    before: Passive Publikumsseite
-    after: Beteiligungswege
-    tone: qualitative
+  - after: 'Strukturierte Künstler- und Release-Datensätze'
+    before: 'Lose Seiten pro Release'
+    description: 'Künstler und Releases sind strukturierte Inhaltstypen in WordPress, mit 10 Künstlereinträgen und 15 Release-Einträgen, sodass der Katalog durch neue Datensätze wachsen kann statt durch handgebaute Seiten.'
+    title: 'Ein Katalog auf eigenen Inhaltstypen'
+    value: '15 Releases, 10 Künstler'
+  - after: 'Ein datiertes Archiv vergangener Nächte'
+    before: 'Events, verloren in Social Feeds'
+    description: 'Der Eventbereich enthält sieben Events und jedes davon liegt in der Vergangenheit, das jüngste ist der Label-Launch in Tel Aviv im Mai 2026. Er funktioniert als Archiv der Nächte, die das Kollektiv bereits veranstaltet hat, nicht als Buchungskalender.'
+    title: 'Ein Event-Archiv, ehrlich datiert'
+    value: '7 vergangene Events'
+  - after: 'Radio und Galerie in der Plattform'
+    before: 'Sets und Fotos anderswo verstreut'
+    description: 'Der Radiobereich enthält ein einziges Set und die Galerie 14 Einträge. Beide sind Teil der Plattformstruktur und werden in ihrer echten Größe gezeigt, statt als laufender Sendeplan verkleidet zu werden.'
+    title: 'Radio und Galerie als Bereiche, nicht als Versprechen'
+    value: '1 Radio-Set, 14 Galerieeinträge'
+  - after: 'Dreisprachiger Zugang und strukturierte Formulare'
+    before: 'Eine Sprache, informeller Kontakt'
+    description: 'Ein earplug-Barrierefreiheitstool bot die Oberfläche auf Hebräisch, Englisch und Arabisch an, und die Beteiligung lief über Helfer- und Send-Tunes-Formulare, die dem Kollektiv strukturierte Wege gaben, von seiner Community zu hören.'
+    title: 'Barrierefreiheit in drei Sprachen'
+    value: 'HE / EN / AR'
   results:
   - metric: Plattformstruktur
     before: Verstreute Berührungspunkte
@@ -264,11 +253,14 @@ de:
     after: Helfer + Buchungen + Einreichungen
     improvement: Erweitert
   services:
-  - WordPress-Entwicklung
-  - WooCommerce-Setup
-  - Musikveröffentlichung UX
-  - Event-Ticketing-Design
-  - Markensystemübersetzung
-  - Community-Formularflüsse
+  - 'WordPress-Entwicklung'
+  - 'WooCommerce-Einrichtung'
+  - 'Eigene Inhaltstypen'
+  - 'UX für Musikarchive'
+  - 'Design des Event-Archivs'
+  - 'Community-Formulare'
+  - 'Mehrsprachige Barrierefreiheit'
   content: ''
+  projectStage: 'Abgeschlossener Aufbau, gezeigt in Entwicklungs-Screenshots'
+projectStage: 'Completed build, shown in development screenshots'
 ---

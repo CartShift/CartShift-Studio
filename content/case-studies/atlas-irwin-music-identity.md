@@ -8,242 +8,222 @@ siteUrl: 'https://atlasirwin.com/'
 brand:
   primary: '#4b2178'
   accent: '#d7ff4f'
-thumbnail: '/images/case-studies/atlas-irwin-music-identity/hero.jpg'
-heroImage: '/images/case-studies/atlas-irwin-music-identity/hero.jpg'
+thumbnail: '/images/case-studies/atlas-irwin-music-identity/hero.jpg?v=20261214'
+heroImage: '/images/case-studies/atlas-irwin-music-identity/hero.jpg?v=20261214'
 hero:
-  image: '/images/case-studies/atlas-irwin-music-identity/hero.jpg'
-  alt: 'Atlas Irwin homepage with bold artist typography, cosmic artwork, and a funk-focused call to action'
-  supportingCopy: 'A cinematic artist website for Atlas Irwin that turns music, story, contact, platform links, and fan capture into one focused digital identity.'
+  image: '/images/case-studies/atlas-irwin-music-identity/hero.jpg?v=20261214'
+  alt: 'Atlas Irwin homepage with large artist name, illustrated portrait and funk call to action'
+  supportingCopy: 'One page, one artist, no detours. The site opens on the Atlas Irwin name and the featured track Meet Me At The Dancefloor, then walks a visitor through the catalogue, the story and the ways to work together, in that order.'
 overview:
-  title: 'Turning an artist identity into a release-ready digital home'
-  summary: 'Atlas Irwin needed a website that felt less like a generic link hub and more like a branded listening environment. The experience centers the artist name, visual world, release momentum, and clear paths into music, story, contact, and fan conversion.'
-summary: 'A Next.js artist website for Atlas Irwin, pairing bold music branding, release-led navigation, platform links, contact paths, and newsletter capture in a fast Vercel-hosted experience.'
+  title: 'A personal music project with a proper front door'
+  summary: 'Atlas Irwin is Yotam''s own independent music project, built and run by him rather than for a client, and the site is honest about that from the first scroll. Instead of a link-in-bio list, it is a single page that holds the whole catalogue: five releases, sixteen tracks, with Meet Me At The Dancefloor featured up front and the Funkable EP sitting in the catalogue where it belongs. Listening paths lead to five streaming platforms and an embedded SoundCloud player, the about section explains the project and its open stance on AI in the creative process, and six collaboration formats turn curiosity into a concrete conversation through a contact form that stays separate from the newsletter signup.'
+summary: 'Atlas Irwin is Yotam''s own personal, independent music project, not client work. This single-page Next.js site on Vercel presents five releases and sixteen tracks, leads with the featured track Meet Me At The Dancefloor, links out to five streaming platforms and an embedded SoundCloud player, and keeps collaboration contact and newsletter signup in two separate forms.'
 cta:
   title: 'Need an artist site that turns identity into a release-ready digital home?'
   description: 'We can connect music, story, contact, and audience capture in one focused experience built around the artist.'
 deliverables:
-  - title: 'Immersive homepage identity'
-    description: 'Built the first viewport around large artist typography, cosmic artwork, a direct music CTA, and a strong visual rhythm so the brand lands immediately.'
-  - title: 'Release-led music presentation'
-    description: 'Structured the Funkable release around track listing, player controls, release metadata, and platform links so visitors can move from discovery to listening without friction.'
-  - title: 'Artist story and process section'
-    description: 'Organized the about area around story, creative principles, and available collaboration formats instead of leaving the page as a simple biography.'
-  - title: 'Contact and fan capture flow'
-    description: 'Added clear collaboration contact paths and a newsletter area so bookings, commissions, and fan updates each have an obvious next step.'
-  - title: 'Fast Vercel-hosted frontend'
-    description: 'Delivered the experience as a responsive Next.js site with a focused deployment path and visual polish tuned for a music-first brand.'
+- title: 'Single-page artist site'
+  description: 'A focused Next.js page on Vercel that carries identity, catalogue, story and contact in one continuous scroll, designed for a personal project that needs presence without agency overhead.'
+- title: 'Release catalogue with a featured track'
+  description: 'Five releases and sixteen tracks organised as a catalogue, led by the featured Meet Me At The Dancefloor, with the Funkable EP presented as part of the body of work rather than as the headline.'
+- title: 'Listening paths'
+  description: 'Links to five streaming platforms alongside an embedded SoundCloud player, so visitors can either listen in place or continue in the app they already use.'
+- title: 'About section with open AI framing'
+  description: 'Story and process copy that states plainly how AI figures in the creative process, treating transparency as part of the Atlas Irwin identity instead of a footnote to hide.'
+- title: 'Collaboration and newsletter flows'
+  description: 'Six named collaboration formats feeding a dedicated contact form, kept fully separate from the newsletter signup so professional inquiries and fan updates never mix.'
 gallery:
-  - image: '/images/case-studies/atlas-irwin-music-identity/hero.jpg'
-    alt: 'Atlas Irwin homepage hero with large artist name, cosmic artwork, and call-to-action'
-    caption: 'The homepage opens like a digital album poster, putting the artist identity, sound direction, and primary music action in one visual statement.'
-  - image: '/images/case-studies/atlas-irwin-music-identity/gallery-01.jpg'
-    alt: 'Atlas Irwin release widget with track list, player controls, and streaming platform links'
-    caption: 'The release area combines the Funkable EP artwork, track list, player action, and platform destinations in one focused listening path.'
-  - image: '/images/case-studies/atlas-irwin-music-identity/gallery-02.jpg'
-    alt: 'Atlas Irwin about section with artist story and creative process cards'
-    caption: 'The about section frames the artist through story, process, and collaboration language instead of relying on a flat profile block.'
-  - image: '/images/case-studies/atlas-irwin-music-identity/gallery-03.jpg'
-    alt: 'Atlas Irwin contact and newsletter section with booking form and fan signup'
-    caption: 'The closing section separates collaboration contact from fan updates, keeping both conversion paths clear and easy to act on.'
+- image: '/images/case-studies/atlas-irwin-music-identity/gallery-01.jpg'
+  alt: 'Atlas Irwin release section with the featured track Meet Me At The Dancefloor and the wider catalogue'
+  caption: 'The release section leads with the featured track Meet Me At The Dancefloor, then opens into the full catalogue of five releases and sixteen tracks, with listening links to five streaming platforms.'
+- image: '/images/case-studies/atlas-irwin-music-identity/gallery-02.jpg'
+  alt: 'Atlas Irwin about section with the project story, process notes and collaboration formats'
+  caption: 'About and formats: the story of a personal, independent project, an open account of AI in the process, and six named ways to collaborate, all on the same single page.'
+- image: '/images/case-studies/atlas-irwin-music-identity/gallery-03.jpg'
+  alt: 'Atlas Irwin contact form and newsletter signup shown as two separate blocks'
+  caption: 'Contact and newsletter sit side by side but stay separate: one form for collaboration inquiries, another for release updates, so neither audience has to wade through the other''s questions.'
 evidence:
-  - title: 'The homepage establishes the artist identity immediately'
-    value: 'Brand-first Hero'
-    description: 'The first viewport leads with Atlas Irwin as the primary product, pairing the name, artwork, tagline, and CTA in one unmistakable statement.'
-    before: 'Generic artist entry'
-    after: 'Visual identity-led homepage'
-    tone: 'qualitative'
-  - title: 'The release journey is organized around the music'
-    value: 'Release Hub'
-    description: 'The Funkable section brings release metadata, tracks, playback, and platform links together so listeners are not forced to hunt across disconnected links.'
-    before: 'Scattered music links'
-    after: 'Focused release path'
-    tone: 'qualitative'
-  - title: 'The artist story supports collaboration decisions'
-    value: 'Story + Services'
-    description: 'The site explains the creative world and available formats, helping bookers, collaborators, and commissioners understand what kind of work Atlas Irwin offers.'
-    before: 'Bio-only framing'
-    after: 'Collaboration-ready narrative'
-    tone: 'qualitative'
-  - title: 'Fan and business actions are separated clearly'
-    value: 'Two Conversion Paths'
-    description: 'Contact and newsletter sections serve different visitor intents, avoiding a cluttered single form while still keeping the page focused.'
-    before: 'One vague next step'
-    after: 'Booking plus fan capture'
-    tone: 'qualitative'
+- after: 'One catalogue, featured track first'
+  before: 'Tracks scattered across platforms'
+  description: 'Five releases and sixteen tracks are presented as one catalogue on a single page, with Meet Me At The Dancefloor featured first and the Funkable EP included among the releases. A new listener gets the current focus and the back catalogue in the same scroll, without hunting through platform profiles.'
+  title: 'The whole catalogue on one page'
+  value: '5 releases, 16 tracks'
+- after: '5 platforms plus embedded SoundCloud'
+  before: 'One link, one platform'
+  description: 'Every release path leads out to five streaming platforms, and an embedded SoundCloud player lets visitors press play without leaving the page. The site does not force a platform choice before the music has had a chance to land.'
+  title: 'Listen where you already listen'
+  value: '5 streaming platforms'
+- after: '6 named formats'
+  before: 'A vague open invitation'
+  description: 'The about section names six collaboration formats, so a booker, producer or fellow artist can see immediately whether there is a fit and what shape it could take. That clarity replaces the usual vague invitation to get in touch about anything.'
+  title: 'Ways to work together, spelled out'
+  value: '6 collaboration formats'
+- after: 'Contact and newsletter separated'
+  before: 'One form for every intent'
+  description: 'Collaboration inquiries and newsletter signups use two separate forms with different jobs. A fan who wants release news is not asked for a project brief, and a collaborator is not quietly added to a mailing list, so both lists stay clean and intentional.'
+  title: 'Contact and newsletter, kept apart'
+  value: '2 separate forms'
 results:
-  - metric: 'Artist Entry'
-    before: 'Generic landing'
-    after: 'Album-poster style homepage'
-    improvement: 'More distinctive'
-  - metric: 'Music Discovery'
-    before: 'External links only'
-    after: 'Release widget + platform links'
-    improvement: 'Clearer'
-  - metric: 'Storytelling'
-    before: 'Flat biography'
-    after: 'Story, process, and available formats'
-    improvement: 'Stronger'
-  - metric: 'Conversion Paths'
-    before: 'Mixed intent'
-    after: 'Contact and newsletter separated'
-    improvement: 'Cleaner'
+- metric: 'Artist Entry'
+  before: 'Generic landing'
+  after: 'Album-poster style homepage'
+  improvement: 'More distinctive'
+- metric: 'Music Discovery'
+  before: 'External links only'
+  after: 'Release widget + platform links'
+  improvement: 'Clearer'
+- metric: 'Storytelling'
+  before: 'Flat biography'
+  after: 'Story, process, and available formats'
+  improvement: 'Stronger'
+- metric: 'Conversion Paths'
+  before: 'Mixed intent'
+  after: 'Contact and newsletter separated'
+  improvement: 'Cleaner'
 services:
-  - 'Next.js Development'
-  - 'Artist Website Design'
-  - 'Music Release Landing Page'
-  - 'Responsive Frontend'
-  - 'Vercel Deployment'
-  - 'Newsletter Capture'
-
+- 'Next.js development'
+- 'Single-page artist site design'
+- 'Release catalogue presentation'
+- 'Streaming platform linking'
+- 'SoundCloud embed'
+- 'Contact and newsletter forms'
 he:
   cta:
     title: 'צריכים אתר אמן שהופך זהות לבית דיגיטלי מוכן לריליס?'
     description: 'אפשר לחבר מוזיקה, סיפור, יצירת קשר ואיסוף קהל לחוויה אחת ממוקדת סביב האמן.'
   title: 'אתר האמן של Atlas Irwin'
-  summary: 'אתר אמן ב-Next.js עבור Atlas Irwin, שמחבר מיתוג מוזיקלי חזק, ניווט סביב ריליס, לינקים לפלטפורמות, יצירת קשר והרשמה לעדכונים לחוויה מהירה על Vercel.'
+  summary: 'Atlas Irwin הוא פרויקט המוזיקה האישי והעצמאי של יותם, לא עבודת לקוח. האתר הזה, עמוד אחד ב-Next.js על Vercel, מציג חמישה ריליסים ושישה עשר טרקים, מוביל עם הטרק הנבחר Meet Me At The Dancefloor, מקשר לחמש פלטפורמות סטרימינג ולנגן SoundCloud מוטמע, ושומר על יצירת קשר לשיתופי פעולה ועל הרשמה לניוזלטר בשני טפסים נפרדים.'
   industry: 'מוזיקה ומיתוג אמן'
   hero:
-    alt: 'דף הבית של Atlas Irwin עם טיפוגרפיית אמן גדולה, ארט קוסמי וקריאה לפעולה סביב Funk'
-    supportingCopy: 'אתר אמן קולנועי עבור Atlas Irwin שהופך מוזיקה, סיפור, יצירת קשר, לינקים לפלטפורמות ואיסוף קהל לזהות דיגיטלית אחת ממוקדת.'
+    alt: 'דף הבית של Atlas Irwin עם שם האמן בגדול, דיוקן מאויר וקריאה להאזנה'
+    supportingCopy: 'עמוד אחד, אמן אחד, בלי עיקופים. האתר נפתח על השם Atlas Irwin ועל הטרק הנבחר Meet Me At The Dancefloor, ואז מוביל את המבקר דרך הקטלוג, הסיפור והדרכים לעבוד יחד, בסדר הזה.'
+    image: '/images/case-studies/atlas-irwin-music-identity/hero.jpg?v=20261214'
   overview:
-    title: 'להפוך זהות אמן לבית דיגיטלי מוכן לריליס'
-    summary: 'Atlas Irwin היה צריך אתר שמרגיש פחות כמו אוסף לינקים גנרי ויותר כמו סביבת האזנה ממותגת. החוויה שמה במרכז את שם האמן, העולם הוויזואלי, מומנטום הריליס ונתיבים ברורים למוזיקה, סיפור, יצירת קשר ואיסוף קהל.'
+    title: 'פרויקט מוזיקה אישי עם דלת כניסה ראויה'
+    summary: 'Atlas Irwin הוא פרויקט המוזיקה העצמאי של יותם עצמו, שהוא בונה ומנהל ולא עבור לקוח, והאתר כן לגבי זה מהגלילה הראשונה. במקום רשימת לינקים בביו, זה עמוד אחד שמחזיק את כל הקטלוג: חמישה ריליסים, שישה עשר טרקים, כשהטרק Meet Me At The Dancefloor נבחר ומוצג בראש, וה-EP בשם Funkable יושב בקטלוג במקום שלו. נתיבי האזנה מובילים לחמש פלטפורמות סטרימינג ולנגן SoundCloud מוטמע, אזור האודות מסביר את הפרויקט ואת העמדה הפתוחה שלו לגבי AI בתהליך היצירה, ושישה פורמטים לשיתוף פעולה הופכים סקרנות לשיחה קונקרטית דרך טופס יצירת קשר שנשאר נפרד מההרשמה לניוזלטר.'
   deliverables:
-    - title: 'זהות אימרסיבית בדף הבית'
-      description: 'בנינו את המסך הראשון סביב טיפוגרפיית אמן גדולה, ארט קוסמי, CTA ישיר למוזיקה וקצב ויזואלי חזק כדי שהמותג ינחת מיד.'
-    - title: 'הצגת מוזיקה סביב ריליס'
-      description: 'ארגנו את Funkable סביב רשימת טרקים, נגן, מטא-דאטה של הריליס ולינקים לפלטפורמות כדי להעביר מבקרים מגילוי להאזנה בלי חיכוך.'
-    - title: 'סיפור אמן ותהליך יצירה'
-      description: 'בנינו את אזור האודות סביב סיפור, עקרונות יצירתיים ופורמטים לשיתוף פעולה, במקום להשאיר אותו כביוגרפיה פשוטה.'
-    - title: 'יצירת קשר ואיסוף קהל'
-      description: 'הוספנו נתיבי קשר ברורים לשיתופי פעולה ואזור ניוזלטר כך שלהזמנות, עבודות מוזמנות ועדכוני קהל יש לכל אחד צעד הבא ברור.'
-    - title: 'Frontend מהיר על Vercel'
-      description: 'מסרנו את החוויה כאתר Next.js רספונסיבי עם נתיב פריסה פשוט וליטוש ויזואלי שמותאם למותג מוזיקלי.'
+  - title: 'אתר אמן בעמוד אחד'
+    description: 'עמוד Next.js ממוקד על Vercel שנושא זהות, קטלוג, סיפור ויצירת קשר בגלילה רציפה אחת, מתוכנן לפרויקט אישי שצריך נוכחות בלי תקורה של סוכנות.'
+  - title: 'קטלוג ריליסים עם טרק נבחר'
+    description: 'חמישה ריליסים ושישה עשר טרקים מאורגנים כקטלוג, בראשם הטרק הנבחר Meet Me At The Dancefloor, כשה-EP בשם Funkable מוצג כחלק מגוף העבודה ולא ככותרת הראשית.'
+  - title: 'נתיבי האזנה'
+    description: 'קישורים לחמש פלטפורמות סטרימינג לצד נגן SoundCloud מוטמע, כך שמבקרים יכולים להאזין במקום או להמשיך באפליקציה שהם כבר משתמשים בה.'
+  - title: 'אזור אודות עם מסגור פתוח של AI'
+    description: 'טקסט סיפור ותהליך שמצהיר במפורש איך AI משתלב בתהליך היצירה, ומתייחס לשקיפות כחלק מזהות Atlas Irwin במקום כהערת שוליים שמסתירים.'
+  - title: 'תהליכי שיתוף פעולה וניוזלטר'
+    description: 'שישה פורמטים נקובים לשיתוף פעולה שמזינים טופס יצירת קשר ייעודי, מופרד לחלוטין מההרשמה לניוזלטר כך שפניות מקצועיות ועדכוני מעריצים לעולם לא מתערבבים.'
   gallery:
-    - image: '/images/case-studies/atlas-irwin-music-identity/hero.jpg'
-      alt: 'הירו של Atlas Irwin עם שם אמן גדול, ארט קוסמי וקריאה לפעולה'
-      caption: 'דף הבית נפתח כמו פוסטר אלבום דיגיטלי, עם זהות האמן, כיוון הסאונד והפעולה הראשית למוזיקה באמירה ויזואלית אחת.'
-    - image: '/images/case-studies/atlas-irwin-music-identity/gallery-01.jpg'
-      alt: 'אזור הריליס של Atlas Irwin עם רשימת טרקים, נגן ולינקים לפלטפורמות'
-      caption: 'אזור הריליס מחבר את ארט ה-EP Funkable, רשימת הטרקים, פעולה לנגן ויעדי הפלטפורמות למסלול האזנה ממוקד.'
-    - image: '/images/case-studies/atlas-irwin-music-identity/gallery-02.jpg'
-      alt: 'אזור האודות של Atlas Irwin עם סיפור האמן וכרטיסי תהליך יצירה'
-      caption: 'אזור האודות מציג את האמן דרך סיפור, תהליך ושפת שיתופי פעולה במקום בלוק פרופיל שטוח.'
-    - image: '/images/case-studies/atlas-irwin-music-identity/gallery-03.jpg'
-      alt: 'אזור יצירת קשר וניוזלטר של Atlas Irwin עם טופס והרשמת קהל'
-      caption: 'אזור הסיום מפריד בין יצירת קשר מקצועית לבין עדכוני קהל, ושומר על שני מסלולי ההמרה ברורים וקלים לפעולה.'
+  - image: '/images/case-studies/atlas-irwin-music-identity/gallery-01.jpg'
+    alt: 'אזור הריליסים של Atlas Irwin עם הטרק הנבחר Meet Me At The Dancefloor והקטלוג הרחב'
+    caption: 'אזור הריליסים מוביל עם הטרק הנבחר Meet Me At The Dancefloor, ואז נפתח לקטלוג המלא של חמישה ריליסים ושישה עשר טרקים, עם קישורי האזנה לחמש פלטפורמות סטרימינג.'
+  - image: '/images/case-studies/atlas-irwin-music-identity/gallery-02.jpg'
+    alt: 'אזור האודות של Atlas Irwin עם סיפור הפרויקט, הערות תהליך ופורמטים לשיתוף פעולה'
+    caption: 'אודות ופורמטים: הסיפור של פרויקט אישי ועצמאי, תיאור פתוח של AI בתהליך, ושש דרכים נקובות לשיתוף פעולה, הכול באותו עמוד אחד.'
+  - image: '/images/case-studies/atlas-irwin-music-identity/gallery-03.jpg'
+    alt: 'טופס יצירת הקשר וההרשמה לניוזלטר של Atlas Irwin מוצגים כשני בלוקים נפרדים'
+    caption: 'יצירת קשר וניוזלטר יושבים זה לצד זה אבל נשארים נפרדים: טופס אחד לפניות שיתוף פעולה, אחר לעדכוני ריליס, כך שאף קהל לא צריך לעבור דרך השאלות של האחר.'
   evidence:
-    - title: 'דף הבית מבסס את זהות האמן מיד'
-      value: 'הירו מונחה מותג'
-      description: 'המסך הראשון מציג את Atlas Irwin כמוצר המרכזי, עם שם, ארט, טאגליין ו-CTA באמירה אחת שלא מתפספסת.'
-      before: 'כניסה גנרית לאמן'
-      after: 'דף בית מונחה זהות ויזואלית'
-      tone: 'qualitative'
-    - title: 'מסע הריליס מאורגן סביב המוזיקה'
-      value: 'מרכז ריליס'
-      description: 'אזור Funkable מחבר מטא-דאטה, טרקים, השמעה ולינקים לפלטפורמות כך שמאזינים לא צריכים לחפש בין קישורים מנותקים.'
-      before: 'לינקים מוזיקליים מפוזרים'
-      after: 'מסלול ריליס ממוקד'
-      tone: 'qualitative'
-    - title: 'סיפור האמן תומך בהחלטות שיתוף פעולה'
-      value: 'סיפור + שירותים'
-      description: 'האתר מסביר את העולם היצירתי ואת הפורמטים הזמינים, כך שבוקרים, יוצרים ולקוחות מבינים איזה סוג עבודה Atlas Irwin מציע.'
-      before: 'מסגור ביוגרפי בלבד'
-      after: 'נרטיב מוכן לשיתופי פעולה'
-      tone: 'qualitative'
-    - title: 'פעולות קהל ופעולות עסקיות מופרדות בבירור'
-      value: 'שני מסלולי המרה'
-      description: 'אזורי יצירת קשר וניוזלטר משרתים כוונות שונות של מבקרים, בלי לדחוס הכול לטופס אחד עמוס.'
-      before: 'צעד הבא עמום'
-      after: 'יצירת קשר ואיסוף קהל'
-      tone: 'qualitative'
+  - after: 'קטלוג אחד, הטרק הנבחר ראשון'
+    before: 'טרקים מפוזרים בין פלטפורמות'
+    description: 'חמישה ריליסים ושישה עשר טרקים מוצגים כקטלוג אחד בעמוד יחיד, כשהטרק Meet Me At The Dancefloor נבחר ומופיע ראשון וה-EP בשם Funkable כלול בין הריליסים. מאזין חדש מקבל את המוקד הנוכחי ואת הקטלוג האחורי באותה גלילה, בלי לחפש בפרופילים בפלטפורמות.'
+    title: 'כל הקטלוג בעמוד אחד'
+    value: '5 ריליסים, 16 טרקים'
+  - after: '5 פלטפורמות וגם SoundCloud מוטמע'
+    before: 'לינק אחד, פלטפורמה אחת'
+    description: 'כל נתיב ריליס מוביל החוצה לחמש פלטפורמות סטרימינג, ונגן SoundCloud מוטמע מאפשר למבקרים ללחוץ פליי בלי לעזוב את העמוד. האתר לא כופה בחירת פלטפורמה לפני שהמוזיקה קיבלה הזדמנות לנחות.'
+    title: 'להאזין איפה שכבר מאזינים'
+    value: '5 פלטפורמות סטרימינג'
+  - after: '6 פורמטים נקובים בשם'
+    before: 'הזמנה פתוחה ומעורפלת'
+    description: 'אזור האודות נקב בשישה פורמטים לשיתוף פעולה, כך שבוקר, מפיק או אמן עמית יכולים לראות מיד אם יש התאמה ואיזו צורה היא יכולה לקבל. הבהירות הזו מחליפה את ההזמנה המעורפלת הרגילה ליצור קשר לגבי כל דבר.'
+    title: 'דרכים לעבוד יחד, כתובות במפורש'
+    value: '6 פורמטים לשיתוף פעולה'
+  - after: 'יצירת קשר וניוזלטר מופרדים'
+    before: 'טופס אחד לכל כוונה'
+    description: 'פניות לשיתוף פעולה והרשמות לניוזלטר משתמשות בשני טפסים נפרדים עם תפקידים שונים. מעריץ שרוצה חדשות על ריליסים לא מתבקש לבריף פרויקט, ושותף פוטנציאלי לא נוסף בשקט לרשימת תפוצה, כך ששתי הרשימות נשארות נקיות ומכוונות.'
+    title: 'יצירת קשר וניוזלטר, מופרדים'
+    value: '2 טפסים נפרדים'
   results:
-    - metric: 'כניסת אמן'
-      before: 'לנדינג גנרי'
-      after: 'דף בית בסגנון פוסטר אלבום'
-      improvement: 'ייחודי יותר'
-    - metric: 'גילוי מוזיקה'
-      before: 'לינקים חיצוניים בלבד'
-      after: 'ווידג׳ט ריליס + לינקים לפלטפורמות'
-      improvement: 'ברור יותר'
-    - metric: 'סטוריטלינג'
-      before: 'ביוגרפיה שטוחה'
-      after: 'סיפור, תהליך ופורמטים זמינים'
-      improvement: 'חזק יותר'
-    - metric: 'מסלולי המרה'
-      before: 'כוונות מעורבבות'
-      after: 'יצירת קשר וניוזלטר מופרדים'
-      improvement: 'נקי יותר'
+  - metric: 'כניסת אמן'
+    before: 'לנדינג גנרי'
+    after: 'דף בית בסגנון פוסטר אלבום'
+    improvement: 'ייחודי יותר'
+  - metric: 'גילוי מוזיקה'
+    before: 'לינקים חיצוניים בלבד'
+    after: 'ווידג׳ט ריליס + לינקים לפלטפורמות'
+    improvement: 'ברור יותר'
+  - metric: 'סטוריטלינג'
+    before: 'ביוגרפיה שטוחה'
+    after: 'סיפור, תהליך ופורמטים זמינים'
+    improvement: 'חזק יותר'
+  - metric: 'מסלולי המרה'
+    before: 'כוונות מעורבבות'
+    after: 'יצירת קשר וניוזלטר מופרדים'
+    improvement: 'נקי יותר'
   services:
-    - 'פיתוח Next.js'
-    - 'עיצוב אתר אמן'
-    - 'עמוד ריליס מוזיקלי'
-    - 'Frontend רספונסיבי'
-    - 'פריסה על Vercel'
-    - 'איסוף קהל לניוזלטר'
+  - 'פיתוח Next.js'
+  - 'עיצוב אתר אמן בעמוד אחד'
+  - 'הצגת קטלוג ריליסים'
+  - 'קישור לפלטפורמות סטרימינג'
+  - 'הטמעת SoundCloud'
+  - 'טפסי יצירת קשר וניוזלטר'
+  attribution: 'Atlas Irwin הוא פרויקט המוזיקה העצמאי של יותם פרג׳י עצמו, שנבנה ומנוהל על ידו ולא עבור לקוח.'
 de:
   title: Atlas Irwin-Künstler-Website
-  summary: Eine Next.js-Künstler-Website für Atlas Irwin, die auffälliges Musik-Branding, veröffentlichungsgesteuerte Navigation, Plattform-Links, Kontaktpfade und Newsletter-Erfassung in einem schnellen, von Vercel gehosteten Erlebnis vereint.
+  summary: 'Atlas Irwin ist Yotams eigenes, persönliches und unabhängiges Musikprojekt, keine Kundenarbeit. Diese einseitige Next.js-Website auf Vercel präsentiert fünf Releases und sechzehn Tracks, führt mit dem ausgewählten Track Meet Me At The Dancefloor, verlinkt auf fünf Streaming-Plattformen und einen eingebetteten SoundCloud-Player und hält Kontakt für Kooperationen und Newsletter-Anmeldung in zwei getrennten Formularen.'
   industry: Musik- und Künstler-Branding
   cta:
     title: Brauchen Sie eine Künstlerseite, die Ihre Identität in ein veröffentlichungsbereites digitales Zuhause verwandelt?
     description: Wir können Musik, Geschichte, Kontakt und Publikumseinbindung in einem fokussierten Erlebnis verbinden, das sich rund um den Künstler dreht.
   hero:
-    image: /images/case-studies/atlas-irwin-music-identity/hero.jpg
-    alt: Atlas Irwin-Homepage mit auffälliger Künstlertypografie, kosmischen Kunstwerken und einem funkorientierten Call-to-Action
-    supportingCopy: Eine Filmkünstler-Website für Atlas Irwin, die Musik, Story, Kontakt, Plattform-Links und Fan-Erfassung in einer fokussierten digitalen Identität vereint.
+    image: '/images/case-studies/atlas-irwin-music-identity/hero.jpg?v=20261214'
+    alt: 'Atlas-Irwin-Startseite mit großem Künstlernamen, illustriertem Porträt und Hör-Aufruf'
+    supportingCopy: 'Eine Seite, ein Künstler, keine Umwege. Die Website öffnet mit dem Namen Atlas Irwin und dem ausgewählten Track Meet Me At The Dancefloor und führt Besucher dann durch den Katalog, die Geschichte und die Möglichkeiten der Zusammenarbeit, in dieser Reihenfolge.'
   overview:
-    title: Eine Künstleridentität in ein veröffentlichungsbereites digitales Zuhause verwandeln
-    summary: Atlas Irwin brauchte eine Website, die sich weniger wie ein allgemeiner Link-Hub, sondern eher wie eine Marken-Hörumgebung anfühlte. Im Mittelpunkt des Erlebnisses stehen der Name des Künstlers, die visuelle Welt, die Veröffentlichungsdynamik und klare Wege zu Musik, Geschichte, Kontakt und Fankonvertierung.
+    title: 'Ein persönliches Musikprojekt mit einer ordentlichen Eingangstür'
+    summary: 'Atlas Irwin ist Yotams eigenes unabhängiges Musikprojekt, von ihm selbst gebaut und betrieben statt für einen Kunden, und die Website ist damit ab dem ersten Scrollen offen. Statt einer Link-in-Bio-Liste ist sie eine einzige Seite, die den ganzen Katalog hält: fünf Releases, sechzehn Tracks, mit Meet Me At The Dancefloor als ausgewähltem Track vorne und der Funkable EP im Katalog an ihrem Platz. Hörwege führen zu fünf Streaming-Plattformen und einem eingebetteten SoundCloud-Player, der About-Bereich erklärt das Projekt und seine offene Haltung zu KI im kreativen Prozess, und sechs Kooperationsformate verwandeln Neugier in ein konkretes Gespräch über ein Kontaktformular, das von der Newsletter-Anmeldung getrennt bleibt.'
   deliverables:
-  - title: Immersive Homepage-Identität
-    description: Das erste Viewport wurde rund um große Künstlertypografie, kosmische Kunstwerke, einen direkten Musik-CTA und einen starken visuellen Rhythmus aufgebaut, damit die Marke sofort ankommt.
-  - title: Von der Veröffentlichung geleitete Musikpräsentation
-    description: Die Funkable-Veröffentlichung wurde nach Titellisten, Player-Steuerelementen, Veröffentlichungsmetadaten und Plattformlinks strukturiert, damit Besucher ohne Reibungsverluste von der Entdeckung zum Hören übergehen können.
-  - title: Abschnitt über Künstlergeschichte und -prozess
-    description: Organisierte den About-Bereich rund um die Geschichte, kreative Prinzipien und verfügbare Formate für die Zusammenarbeit, anstatt die Seite als einfache Biografie zu belassen.
-  - title: Kontakt- und Lüftererfassungsfluss
-    description: Es wurden klare Kontaktpfade für die Zusammenarbeit und ein Newsletter-Bereich hinzugefügt, sodass Buchungen, Provisionen und Fan-Updates jeweils einen offensichtlichen nächsten Schritt haben.
-  - title: Schnelles, von Vercel gehostetes Frontend
-    description: Bereitstellung des Erlebnisses als responsive Next.js-Site mit einem fokussierten Bereitstellungspfad und visuellem Feinschliff, abgestimmt auf eine Musik-First-Marke.
+  - title: 'Künstler-Website auf einer Seite'
+    description: 'Eine fokussierte Next.js-Seite auf Vercel, die Identität, Katalog, Geschichte und Kontakt in einem durchgehenden Scrollen trägt, gestaltet für ein persönliches Projekt, das Präsenz ohne Agentur-Overhead braucht.'
+  - title: 'Release-Katalog mit ausgewähltem Track'
+    description: 'Fünf Releases und sechzehn Tracks als Katalog organisiert, angeführt vom ausgewählten Track Meet Me At The Dancefloor, mit der Funkable EP als Teil des Gesamtwerks statt als Schlagzeile.'
+  - title: 'Hörwege'
+    description: 'Links zu fünf Streaming-Plattformen neben einem eingebetteten SoundCloud-Player, sodass Besucher entweder an Ort und Stelle hören oder in der App weitermachen können, die sie schon nutzen.'
+  - title: 'About-Bereich mit offener KI-Einordnung'
+    description: 'Story- und Prozesstext, der offen sagt, wie KI im kreativen Prozess vorkommt, und Transparenz als Teil der Identität von Atlas Irwin behandelt statt als Fußnote, die man versteckt.'
+  - title: 'Kooperations- und Newsletter-Abläufe'
+    description: 'Sechs benannte Kooperationsformate, die in ein eigenes Kontaktformular führen, vollständig getrennt von der Newsletter-Anmeldung, sodass berufliche Anfragen und Fan-Updates sich nie vermischen.'
   gallery:
-  - image: /images/case-studies/atlas-irwin-music-identity/hero.jpg
-    alt: Atlas Irwin-Homepage-Held mit großem Künstlernamen, kosmischen Kunstwerken und Handlungsaufforderung
-    caption: Die Homepage öffnet sich wie ein digitales Albumposter und vereint die Identität des Künstlers, die Klangrichtung und die primäre Musikaktion in einer visuellen Aussage.
-  - image: /images/case-studies/atlas-irwin-music-identity/gallery-01.jpg
-    alt: Atlas Irwin-Veröffentlichungs-Widget mit Titelliste, Player-Steuerelementen und Links zur Streaming-Plattform
-    caption: Der Veröffentlichungsbereich vereint das Funkable EP-Artwork, die Titelliste, die Spieleraktionen und die Plattformziele in einem fokussierten Hörpfad.
-  - image: /images/case-studies/atlas-irwin-music-identity/gallery-02.jpg
-    alt: Atlas Irwin-Abschnitt mit Künstlergeschichte und kreativen Prozesskarten
-    caption: Der About-Abschnitt umrahmt den Künstler durch die Geschichte, den Prozess und die Sprache der Zusammenarbeit, anstatt sich auf einen flachen Profilblock zu verlassen.
-  - image: /images/case-studies/atlas-irwin-music-identity/gallery-03.jpg
-    alt: Kontakt- und Newsletterbereich von Atlas Irwin mit Buchungsformular und Fan-Anmeldung
-    caption: Der abschließende Abschnitt trennt den Kooperationskontakt von den Fan-Updates, sodass beide Konvertierungspfade klar und einfach zu handhaben sind.
+  - image: '/images/case-studies/atlas-irwin-music-identity/gallery-01.jpg'
+    alt: 'Release-Bereich von Atlas Irwin mit dem ausgewählten Track Meet Me At The Dancefloor und dem weiteren Katalog'
+    caption: 'Der Release-Bereich führt mit dem ausgewählten Track Meet Me At The Dancefloor und öffnet sich dann in den vollständigen Katalog aus fünf Releases und sechzehn Tracks, mit Hörlinks zu fünf Streaming-Plattformen.'
+  - image: '/images/case-studies/atlas-irwin-music-identity/gallery-02.jpg'
+    alt: 'About-Bereich von Atlas Irwin mit Projektgeschichte, Prozessnotizen und Kooperationsformaten'
+    caption: 'About und Formate: die Geschichte eines persönlichen, unabhängigen Projekts, eine offene Darstellung von KI im Prozess und sechs benannte Wege zur Zusammenarbeit, alles auf derselben einen Seite.'
+  - image: '/images/case-studies/atlas-irwin-music-identity/gallery-03.jpg'
+    alt: 'Kontaktformular und Newsletter-Anmeldung von Atlas Irwin als zwei getrennte Blöcke'
+    caption: 'Kontakt und Newsletter sitzen nebeneinander, bleiben aber getrennt: ein Formular für Kooperationsanfragen, ein anderes für Release-Updates, sodass kein Publikum sich durch die Fragen des anderen arbeiten muss.'
   evidence:
-  - title: Die Homepage stellt die Identität des Künstlers sofort fest
-    value: Marken-erster Held
-    description: Das erste Ansichtsfenster zeigt Atlas Irwin als Hauptprodukt und vereint Name, Bildmaterial, Slogan und CTA in einer unverwechselbaren Aussage.
-    before: Allgemeiner Künstlereintrag
-    after: Von der visuellen Identität geprägte Homepage
-    tone: qualitative
-  - title: Die Veröffentlichungsreise ist rund um die Musik organisiert
-    value: Release-Hub
-    description: Der Funkable-Bereich vereint Veröffentlichungsmetadaten, Titel, Wiedergabe und Plattformlinks, sodass Hörer nicht gezwungen sind, nach getrennten Links zu suchen.
-    before: Verstreute Musiklinks
-    after: Fokussierter Release-Pfad
-    tone: qualitative
-  - title: Die Künstlergeschichte unterstützt Entscheidungen zur Zusammenarbeit
-    value: Geschichte + Dienstleistungen
-    description: Die Website erklärt die kreative Welt und die verfügbaren Formate und hilft Buchern, Mitarbeitern und Auftraggebern zu verstehen, welche Art von Arbeit Atlas Irwin anbietet.
-    before: Nur-Bio-Rahmen
-    after: Eine für die Zusammenarbeit geeignete Erzählung
-    tone: qualitative
-  - title: Fan- und Business-Aktionen werden klar getrennt
-    value: Zwei Konvertierungspfade
-    description: Die Abschnitte „Kontakt“ und „Newsletter“ bedienen unterschiedliche Besucherabsichten und vermeiden ein überladenes einzelnes Formular, während die Seite dennoch fokussiert bleibt.
-    before: Ein vager nächster Schritt
-    after: Buchung plus Fan-Erfassung
-    tone: qualitative
+  - after: 'Ein Katalog, ausgewählter Track zuerst'
+    before: 'Tracks über Plattformen verstreut'
+    description: 'Fünf Releases und sechzehn Tracks werden als ein Katalog auf einer einzigen Seite präsentiert, mit Meet Me At The Dancefloor als ausgewähltem Track zuerst und der Funkable EP unter den Releases. Neue Hörerinnen und Hörer bekommen den aktuellen Fokus und den Backkatalog im selben Scrollen, ohne sich durch Plattform-Profile zu suchen.'
+    title: 'Der ganze Katalog auf einer Seite'
+    value: '5 Releases, 16 Tracks'
+  - after: '5 Plattformen plus eingebettetes SoundCloud'
+    before: 'Ein Link, eine Plattform'
+    description: 'Jeder Release-Weg führt hinaus zu fünf Streaming-Plattformen, und ein eingebetteter SoundCloud-Player lässt Besucher Play drücken, ohne die Seite zu verlassen. Die Website erzwingt keine Plattformwahl, bevor die Musik eine Chance hatte anzukommen.'
+    title: 'Hören, wo man schon hört'
+    value: '5 Streaming-Plattformen'
+  - after: '6 benannte Formate'
+    before: 'Eine vage offene Einladung'
+    description: 'Der About-Bereich benennt sechs Kooperationsformate, sodass Booker, Produzenten oder andere Künstlerinnen und Künstler sofort sehen, ob es eine Passung gibt und welche Form sie annehmen könnte. Diese Klarheit ersetzt die übliche vage Einladung, sich wegen irgendetwas zu melden.'
+    title: 'Wege zur Zusammenarbeit, klar benannt'
+    value: '6 Kooperationsformate'
+  - after: 'Kontakt und Newsletter getrennt'
+    before: 'Ein Formular für jede Absicht'
+    description: 'Kooperationsanfragen und Newsletter-Anmeldungen nutzen zwei getrennte Formulare mit unterschiedlichen Aufgaben. Fans, die Release-News wollen, werden nicht nach einem Projekt-Briefing gefragt, und Kooperationspartner landen nicht still auf einer Mailingliste, sodass beide Listen sauber und gewollt bleiben.'
+    title: 'Kontakt und Newsletter, getrennt gehalten'
+    value: '2 getrennte Formulare'
   results:
   - metric: Künstlereintrag
     before: Generische Landung
@@ -262,11 +242,13 @@ de:
     after: Kontakt und Newsletter getrennt
     improvement: Sauberer
   services:
-  - Next.js-Entwicklung
-  - Künstler-Website-Design
-  - Landingpage für Musikveröffentlichungen
-  - Responsives Frontend
-  - Vercel-Bereitstellung
-  - Newsletter-Erfassung
+  - 'Next.js-Entwicklung'
+  - 'Design einer Künstler-Website auf einer Seite'
+  - 'Präsentation des Release-Katalogs'
+  - 'Verlinkung von Streaming-Plattformen'
+  - 'SoundCloud-Einbettung'
+  - 'Kontakt- und Newsletter-Formulare'
   content: ''
+  attribution: 'Atlas Irwin ist Yotam Faraggis eigenes, unabhängiges Musikprojekt, von ihm selbst aufgebaut und betrieben, nicht für einen Kunden.'
+attribution: 'Atlas Irwin is Yotam Faraggi''s own independent music project, built and run by him rather than for a client.'
 ---

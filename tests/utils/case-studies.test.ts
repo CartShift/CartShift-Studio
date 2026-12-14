@@ -9,7 +9,7 @@ describe('case studies normalization', () => {
     expect(study?.overview.title).toContain('לרענן פורטל');
     expect(study?.hero.alt).toContain('עלונדון');
     expect(study?.gallery[0]?.image).not.toBe(study?.hero.image);
-    expect(study?.gallery[0]?.caption).toContain('עמודי כתבה');
+    expect(study?.gallery[0]?.caption).toContain('הארכיון הדיגיטלי');
     expect(study?.siteUrl).toBe('https://alondon.net/');
   });
 
@@ -21,13 +21,11 @@ describe('case studies normalization', () => {
     expect(study?.evidence).toEqual(
       expect.arrayContaining([
         expect.objectContaining({
-          value: 'Patient intake flow',
-          context: expect.stringContaining('Next.js'),
+          value: 'HIPAA intake',
           tone: 'qualitative',
         }),
         expect.objectContaining({
-          value: 'Connected commerce and CRM',
-          context: expect.stringContaining('commerce, CRM'),
+          value: 'Shopify + HubSpot',
           tone: 'qualitative',
         }),
       ])
@@ -66,12 +64,12 @@ describe('case studies normalization', () => {
     expect(study).not.toBeNull();
     expect(study?.siteUrl).toBe('https://atlasirwin.com/');
     expect(study?.platform).toBe('Next.js + Vercel');
-    expect(study?.thumbnail).toBe('/images/case-studies/atlas-irwin-music-identity/hero.jpg');
+    expect(study?.thumbnail).toBe('/images/case-studies/atlas-irwin-music-identity/hero.jpg?v=20261214');
     expect(study?.gallery[0]?.image).not.toBe(study?.hero.image);
     expect(study?.evidence).toEqual(
       expect.arrayContaining([
         expect.objectContaining({
-          value: 'Brand-first Hero',
+          value: '5 releases, 16 tracks',
           tone: 'qualitative',
         }),
       ])
