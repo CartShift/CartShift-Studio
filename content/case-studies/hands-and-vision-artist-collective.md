@@ -39,16 +39,16 @@ deliverables:
 gallery:
   - image: '/images/case-studies/hands-and-vision-artist-collective/hero.jpg?v=20261214'
     alt: 'Hands & Vision homepage with the collective wordmark, bilingual navigation, and primary calls to action'
-    caption: 'The homepage opens with the collective identity, bilingual navigation, and two direct paths into artist discovery and project inquiries.'
+    caption: 'The collective''s identity.'
   - image: '/images/case-studies/hands-and-vision-artist-collective/gallery-01.jpg?v=20261214'
     alt: 'Hands & Vision live art service page with a collage hero and works-by-artist filter'
-    caption: 'Service pages turn a broad creative practice into a clear professional offer, then show the works behind each service grouped by artist.'
+    caption: 'Start with a service.'
   - image: '/images/case-studies/hands-and-vision-artist-collective/gallery-02.jpg?v=20261214'
     alt: 'Hands & Vision art gallery page with a collage hero and works-by-artist filter'
-    caption: 'The gallery groups 70 works by artist with filtering, so visitors can browse the whole collective or follow one artist at a time.'
+    caption: '70 works, by artist.'
   - image: '/images/case-studies/hands-and-vision-artist-collective/gallery-03.jpg?v=20261214'
     alt: 'Hands & Vision artists index with circular portraits of the seven collective artists'
-    caption: 'The artists index puts faces to the collective: seven profiles, each linking onward to the services that artist offers.'
+    caption: 'The seven artists.'
 evidence:
   - title: 'The offer is organized without losing its creative range'
     value: '8 Service Areas'
@@ -128,16 +128,16 @@ he:
   gallery:
     - image: '/images/case-studies/hands-and-vision-artist-collective/hero.jpg?v=20261214'
       alt: 'דף הבית של Hands & Vision עם לוגו הקולקטיב, ניווט דו-לשוני וקריאות לפעולה'
-      caption: 'דף הבית נפתח בזהות הקולקטיב, ניווט דו-לשוני ושני מסלולים ישירים לגילוי אמנים ולפניות פרויקט.'
+      caption: 'הזהות של הקולקטיב.'
     - image: '/images/case-studies/hands-and-vision-artist-collective/gallery-01.jpg?v=20261214'
       alt: 'עמוד שירות האמנות לייב של Hands & Vision עם קולאז׳ ראשי וסינון עבודות לפי אמן'
-      caption: 'עמודי השירות הופכים פרקטיקה יצירתית רחבה להצעה מקצועית וברורה, ואז מציגים את העבודות מאחורי כל שירות מקובצות לפי אמן.'
+      caption: 'מתחילים משירות.'
     - image: '/images/case-studies/hands-and-vision-artist-collective/gallery-02.jpg?v=20261214'
       alt: 'עמוד גלריית האמנות של Hands & Vision עם קולאז׳ ראשי וסינון עבודות לפי אמן'
-      caption: 'הגלריה מקבצת 70 עבודות לפי אמן עם סינון, כך שאפשר לגלוש בכל הקולקטיב או לעקוב אחרי אמן אחד בכל פעם.'
+      caption: '70 עבודות, לפי אמן.'
     - image: '/images/case-studies/hands-and-vision-artist-collective/gallery-03.jpg?v=20261214'
       alt: 'אינדקס האמנים של Hands & Vision עם דיוקנאות עגולים של שבעת אמני הקולקטיב'
-      caption: 'אינדקס האמנים נותן פנים לקולקטיב: שבעה פרופילים, וכל אחד מהם ממשיך לשירותים שאותו אמן מציע.'
+      caption: 'שבעת האמנים.'
   evidence:
     - title: 'ההצעה מאורגנת בלי לאבד את המגוון היצירתי'
       value: '8 תחומי שירות'
@@ -233,16 +233,16 @@ de:
   gallery:
   - image: /images/case-studies/hands-and-vision-artist-collective/hero.jpg?v=20261214
     alt: Hands & Vision-Homepage mit der gemeinsamen Wortmarke, zweisprachiger Navigation und primären Handlungsaufforderungen
-    caption: Die Homepage öffnet sich mit der kollektiven Identität, zweisprachiger Navigation und zwei direkten Wegen zur Künstlersuche und Projektanfragen.
+    caption: Die Identität des Kollektivs.
   - image: /images/case-studies/hands-and-vision-artist-collective/gallery-01.jpg?v=20261214
     alt: Hands & Vision-Serviceseite für Live-Art mit Collage-Hero und Filter für Arbeiten nach Künstler
-    caption: Serviceseiten verwandeln eine breite kreative Praxis in ein klares professionelles Angebot und zeigen dann die Arbeiten hinter jedem Service, gruppiert nach Künstler.
+    caption: Mit einem Service beginnen.
   - image: /images/case-studies/hands-and-vision-artist-collective/gallery-02.jpg?v=20261214
     alt: Hands & Vision-Kunstgalerie mit Collage-Hero und Filter für Arbeiten nach Künstler
-    caption: Die Galerie gruppiert 70 Arbeiten nach Künstler mit Filter, sodass Besucher das ganze Kollektiv durchstöbern oder einem Künstler folgen können.
+    caption: 70 Arbeiten, nach Künstler.
   - image: /images/case-studies/hands-and-vision-artist-collective/gallery-03.jpg?v=20261214
     alt: Hands & Vision-Künstlerindex mit runden Porträts der sieben Kollektivkünstler
-    caption: 'Der Künstlerindex gibt dem Kollektiv Gesichter: sieben Profile, jedes mit Links zu den Services des jeweiligen Künstlers.'
+    caption: 'Die sieben Künstler.'
   evidence:
   - title: Das Angebot ist organisiert, ohne seine kreative Bandbreite einzubüßen
     value: 8 Servicebereiche

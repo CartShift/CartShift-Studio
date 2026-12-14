@@ -6,7 +6,6 @@
       "visit": "Visit website",
       "zoom": "Enlarge screen",
       "close": "Close",
-      "more": "Behind the build",
       "result": "What changed",
       "next": "Next project",
       "role": "In-house at CuraLife",
@@ -14,103 +13,111 @@
       "contact": "Talk to us",
       "projects": {
         "stiletto-piercing-disposable-jewelry-supply": {
-          "title": "Ordering like a studio, not a shopper",
-          "deck": "How a Hebrew wholesale catalog for piercing professionals got gauge-first navigation, embedded technical guidance and a bulk-order dialog that respects how restocking really happens.",
+          "title": "A store for studios, not shoppers",
+          "deck": "Stiletto sells equipment to piercers. They do not come to browse and hesitate. They come to reorder what they already know, in an exact size. So we built the store around reordering, not discovery.",
+          "middle": "A piercer thinks in gauge. So navigation starts there, not with generic categories. Every variant of a product can be ordered in one window, without jumping between pages. Prices show before VAT, as a business expects, and only to verified accounts.",
           "chapters": [
-            "The buyer is a professional with a list",
-            "Gauge first, millimeters alongside",
-            "One dialog for the whole variant list",
-            "Knowledge where the decision happens"
+            "A whole order in one window",
+            "Start with the size",
+            "Every option in one place",
+            "A short explanation next to the product"
           ],
-          "outcome": "Stiletto's redesigned Shopify store is live in Hebrew, selling to verified business accounts with prices before VAT and free shipping from ₪700. Studios navigate 16 collections by gauge and millimeter, read specifications on cards, consult embedded guides and manufacturer documents, and assemble multi-variant orders in a single dialog with saved lists and an estimated total. The case rests on observable product behavior, not on invented performance claims."
+          "outcome": "The result: a Hebrew store that feels like a work tool, not a consumer shop with a B2B logo on it."
         },
         "i-love-my-honeypot-eco-ecommerce": {
-          "title": "Guidance for a category that needs explaining",
-          "deck": "How a new theme and five quiz pages, still in client review, build on a Hebrew store that already had depth: 73 products, 47 content pages and 81 articles.",
+          "title": "A product that needs explaining, not just a shelf",
+          "deck": "Honeypot sells reusable hygiene products. Most customers do not know the category yet, so a regular store is not enough. You have to explain before you sell.",
+          "middle": "We built a new Hebrew theme and five short quizzes that point each customer to the right product, instead of leaving her alone with a whole catalog.",
           "chapters": [
-            "Start from what already worked",
-            "A new theme, shown as a preview",
-            "Five quizzes, waiting for their cue"
+            "The new store, before launch",
+            "A short quiz instead of guessing",
+            "The right product, without digging"
           ],
-          "outcome": "The deliverable today is a complete preview: a redesigned Hebrew theme and five new quiz pages in client review, layered over a live catalog of 73 products, 203 variants, bundles and gift cards, with 47 content pages and 81 articles reorganized around the buying path. Launch remains the client's call. The case study claims the design and build work, and nothing about performance that has not happened yet."
+          "outcome": "The new version is ready and waiting for the client's go-ahead to launch."
         },
         "curalife-metabolic-wellness-platform": {
-          "title": "Inside CuraLife for four years",
-          "deck": "This is work history, not an agency case. I was CuraLife's in-house Full Stack Developer and R&D Lead from July 2021 to November 2025, leading development across the Shopify storefront, the dietitian funnel and the systems behind both.",
+          "title": "Four years inside CuraLife",
+          "deck": "This is not a client project. I worked inside CuraLife as R&D Lead from 2021 to 2025, building the systems behind the store.",
+          "middle": "The store, the dietitian service and customer intake worked as one system, not three separate tools. Content and research sat next to the products, where customers actually need them.",
           "chapters": [
-            "From dietitian page to secure intake",
-            "Seven products, explained properly",
-            "Clinical research next to the checkout"
+            "Store and advice in one place",
+            "Products with an explanation, not just a price",
+            "Research next to the checkout",
+            "Orderly customer intake"
           ],
-          "outcome": "Supplements, an insurance-covered dietitian service and a HIPAA intake flow ran as one connected platform, with Shopify and HubSpot sharing customer context for follow-up."
+          "outcome": "One platform connecting product, advice and content, without the customer feeling the seams."
         },
         "alondon-community-portal": {
-          "title": "Thirty years of print, one Hebrew homepage",
-          "deck": "How a community magazine published since 1994, online since 2001 and still printed twice a year was reframed as a readable digital publication, without pretending its density away.",
+          "title": "A magazine since 1994, one home online",
+          "deck": "Alondon has been in print since 1994. Online, it was scattered and hard to read.",
+          "middle": "We organized the articles, guides and community into one Hebrew homepage you can actually read, without erasing thirty years of richness.",
           "chapters": [
-            "A magazine that predates its website",
-            "Designing for honest density",
-            "Participation alongside publishing"
+            "A homepage you can read",
+            "Articles without the noise",
+            "Thirty years, organized"
           ],
-          "outcome": "Alondon now reads as one coherent Hebrew publication: a homepage that can hold a ticker, current stories, guides and community pathways at once, category pages that organise genuine density instead of hiding it, and article pages with the calm hierarchy of a magazine. The breadth stayed. The confusion around it did not have to."
+          "outcome": "A veteran publication that looks like a magazine, not an archive."
         },
         "carmel-faraggi-independent-design-studio": {
-          "title": "Two audiences, one unmistakable studio",
-          "deck": "How a London design practice got a portfolio that argues for brand work and music work at the same time, without splitting into two websites or diluting either offer.",
+          "title": "One studio, two audiences",
+          "deck": "Carmel designs for brands and for musicians. Two very different audiences, one website.",
+          "middle": "Instead of splitting, we built two clear entrances. Brands see projects, musicians see covers. Each understands in seconds whether this is for them.",
           "chapters": [
-            "The problem with a polite portfolio",
-            "One system, two entrances",
-            "From looking to asking"
+            "Looks like Carmel from the first screen",
+            "Work for brands",
+            "Covers for musicians"
           ],
-          "outcome": "The finished site feels like Carmel Faraggi from the first screen and stays practical all the way to the form. Brands can place their brief inside a visible range of eight projects, musicians can judge twenty-one covers before reading a service list, and every inquiry arrives already sorted by type. Identity and utility stop competing and start doing the same job."
+          "outcome": "A site that looks like Carmel from the first screen, and inquiries that arrive already sorted."
         },
         "hands-and-vision-artist-collective": {
           "title": "Finding the artist behind the work",
-          "deck": "Some visitors arrive with a mural in mind, others with an artist name. Eight service areas, seven artist profiles and 70 gallery works are connected in both directions, in Hebrew and English.",
+          "deck": "Some visitors arrive with a mural in mind. Others arrive with an artist's name. The site has to work for both.",
+          "middle": "Eight services and seven artists are connected in both directions. Start with a service and reach an artist, or the other way round, in one step.",
           "chapters": [
-            "Choose a service",
-            "Filter 70 works by artist",
-            "Meet the seven artists"
+            "The collective's identity",
+            "Start with a service",
+            "70 works, by artist",
+            "The seven artists"
           ],
-          "outcome": "Visitors can start from a service or an artist and reach the other in one step, then inquire by form, WhatsApp or quote request."
+          "outcome": "70 works, seven artists, and one clear way to get in touch. In Hebrew and English."
         },
         "colbotekk-label-collective-platform": {
-          "title": "A label archive, shown as built",
-          "deck": "We built Colbo-Tekk a WordPress and WooCommerce platform for its artists, releases, events, radio and community. The domain has since moved on to an unrelated site, so the completed build is shown through development screenshots.",
+          "title": "A whole label, on one site",
+          "deck": "Colbo-Tekk needed a home for its artists, releases and events. We built it.",
+          "middle": "Ten artists, fifteen releases and seven events lived in one archive, with a shop and forms for the community.",
           "chapters": [
-            "Fifteen releases in one grid",
-            "Seven nights, all in the archive",
-            "One radio set, kept honest"
+            "The label's home",
+            "The releases in one place",
+            "Events stay in the archive",
+            "A community, not just a catalog"
           ],
-          "outcome": "The finished build holds 10 artists, 15 releases, 7 past events, 1 radio set, a 14-item gallery and 3 merch products, with helpers and send-tunes forms and Hebrew, English and Arabic accessibility."
+          "outcome": "The site was completed. The domain has since changed hands, so the project is shown here in screenshots from the build."
         },
         "atlas-irwin-music-identity": {
-          "title": "Not a client. A front door for my own music",
-          "deck": "Atlas Irwin is Yotam's personal, independent music project. The site treats it with the same seriousness as client work, while saying openly that it is his own and that AI is part of how the music gets made.",
+          "title": "My music, to the same standard",
+          "deck": "Atlas Irwin is my personal music project. Not a client, but I built it a site like a client's.",
+          "middle": "Five releases, sixteen tracks, and one place to listen, read and suggest a collaboration.",
           "chapters": [
-            "Why a personal project still needs a site",
-            "Featured first, catalogue intact",
-            "Open about process, specific about collaboration"
+            "The music at the center",
+            "Every release in one place",
+            "Listen, and suggest a collaboration"
           ],
-          "outcome": "Atlas Irwin now has one address that shows the whole picture: a featured track up front, five releases and sixteen tracks behind it, five ways to listen plus SoundCloud in place, six ways to collaborate, and two clean forms for two different intents. It is Yotam's own project, presented honestly and built to the same standard as the client work around it."
+          "outcome": "One address for the music, with no apology for it being personal."
         },
         "pedro-music-digital-release-store": {
-          "title": "One album, six singles, no filler",
-          "deck": "A single-artist tech house catalogue of eight products does not need marketplace machinery. It needs prices that explain themselves, product pages that answer a DJ in seconds, and an album offer whose value is simple arithmetic: five tracks at $2 each, or all five for $5.",
+          "title": "One album. No noise.",
+          "deck": "Pedro has one album and six singles. He does not need a marketplace. He needs a small, clear store.",
+          "middle": "Every track has a simple price. A single for $2, or the whole album for $5. A DJ understands in seconds what he is buying.",
           "chapters": [
-            "Scan the whole catalogue",
-            "Check format, genre and BPM",
-            "Take the album for $5"
+            "The whole catalog on one screen",
+            "One track, one price",
+            "The whole album for $5"
           ],
-          "outcome": "Visitors can see the entire Pedro Music catalogue at once, judge each track from its product page, and choose between a $2 single and the five-track album in a WAV and MP3 ZIP."
+          "outcome": "A complete catalog on one screen, and buying without friction."
         }
       },
       "reviewOffer": "Share your store and tell us what is holding it back. We’ll review it and recommend what to fix first. If you need a development partner, we can help you implement the fixes.",
-      "contactOffer": "Tell us what you’re building and where you need help. We’ll work out what a first phase could look like.",
-      "proof": "The proof",
-      "challenge": "The challenge",
-      "built": "What we built",
-      "scope": "Scope of work"
+      "contactOffer": "Tell us what you’re building and where you need help. We’ll work out what a first phase could look like."
     }
   }
 }
