@@ -265,7 +265,10 @@ export function normalizeCaseStudyRecord(
     supportingCopy: summary,
   };
   const resolvedGallery = normalizeGalleryWithHero(gallery, resolvedHero, summary);
-  const resolvedEvidence = evidence.length > 0 ? evidence : normalizeLegacyEvidence(results);
+  const resolvedEvidence =
+    evidence.length > 0
+      ? evidence.map(item => ({ ...item, tone: item.tone ?? ('qualitative' as const) }))
+      : normalizeLegacyEvidence(results);
 
   return {
     slug,

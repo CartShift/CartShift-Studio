@@ -25,7 +25,9 @@ describe('case study locale handling', () => {
     expect(study?.testimonial).toBeUndefined();
     for (const media of [study?.hero, ...(study?.gallery ?? [])]) {
       expect(media?.alt).toBeTruthy();
-      expect(existsSync(join(process.cwd(), 'public', media?.image ?? ''))).toBe(true);
+      expect(
+        existsSync(join(process.cwd(), 'public', (media?.image ?? '').split('?')[0]))
+      ).toBe(true);
     }
   });
 
