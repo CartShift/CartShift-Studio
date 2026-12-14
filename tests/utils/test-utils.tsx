@@ -385,7 +385,7 @@ export function renderWithProviders(
   function Wrapper({ children }: { children: React.ReactNode }) {
     return (
       <NextIntlClientProvider messages={messages} locale={locale}>
-        {children}
+        <div dir={locale === 'he' ? 'rtl' : 'ltr'}>{children}</div>
       </NextIntlClientProvider>
     );
   }

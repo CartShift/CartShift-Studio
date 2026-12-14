@@ -33,6 +33,7 @@ export function useWork() {
   const t = useTranslations();
   return t.raw('work' as never) as {
     stories: Labels;
+    platformLabels: Record<'shopify' | 'wordpress' | 'webApp', string>;
     hero: { badge: string };
     filters: Record<string, string>;
     caseStudy: { backToWork: string };
@@ -54,11 +55,18 @@ export function palette(p: CaseStudyMeta) {
   return { '--ink': p.brand.primary } as CSSProperties;
 }
 export function Context({ p }: { p: CaseStudyMeta }) {
-  const { stories: l } = useWork();
+  const { stories: l, platformLabels } = useWork();
   const status = p.attribution ? l.role : p.slug.startsWith('atlas-') ? l.personal : p.projectStage;
+  const platform = p.platform.includes('Shopify')
+    ? platformLabels.shopify
+    : p.platform.includes('WordPress')
+      ? platformLabels.wordpress
+      : p.platform.includes('Next.js')
+        ? platformLabels.webApp
+        : p.platform;
   return (
     <div className={s.context}>
-      <bdi>{p.platform}</bdi>
+      <bdi>{platform}</bdi>
       {status && <span>{status}</span>}
     </div>
   );
