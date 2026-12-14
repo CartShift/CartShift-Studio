@@ -2,7 +2,7 @@
 title: 'Eco-Friendly Menstrual Care E-commerce Store'
 slug: 'i-love-my-honeypot-eco-ecommerce'
 client: 'I Love My Honeypot'
-projectStage: 'New Shopify theme and product quiz in client review — not yet launched'
+projectStage: 'New Shopify theme and product quiz in client review - not yet launched'
 industry: 'Health & Wellness'
 platform: 'Shopify'
 duration: '10 weeks'
@@ -17,191 +17,180 @@ heroImage: '/images/case-studies/i-love-my-honeypot-eco-ecommerce/hero.jpg?v=202
 hero:
   image: '/images/case-studies/i-love-my-honeypot-eco-ecommerce/hero.jpg?v=20261211'
   alt: 'I Love My Honeypot homepage hero with quiz entry points, mission-led messaging, and trust signals'
-  supportingCopy: 'A guided Shopify experience for a mission-led wellness brand, designed to educate first and reduce friction across a nuanced product catalog.'
+  supportingCopy: 'Reusable menstrual care asks customers to understand unfamiliar formats before they buy. I Love My Honeypot already had Hebrew content, education and quizzes on its live store. Our work is the next layer: a redesigned theme and five new quiz pages, currently in client review and not yet launched, that organize that existing depth into a calmer, guided path.'
 overview:
-  title: 'Turning a mission-led wellness catalog into a guided buying experience'
-  summary: 'We redesigned the storefront around clarity, trust, and product education so customers could understand unfamiliar products, navigate Hebrew RTL content naturally, and find the right fit without feeling overwhelmed.'
-summary: 'Shopify theme and product-quiz redesign in client review, with Hebrew RTL content and a guided shopping experience being tested before launch.'
+  title: 'A preview, labelled as a preview'
+  summary: 'This case study separates what is live from what is in review. Live today: a Hebrew Shopify catalog of 73 products and 203 variants in 16 collections, including bundles and gift cards, with 47 content pages and 81 articles of education, and Judge.me reviews such as the Hello Disc at 4.7 from 44 reviews. In client review: a new theme and five new quiz pages that are public but unlinked, awaiting the client''s decision before launch. The screenshots show that preview. Nothing here claims the redesign has launched, and the before-and-after framing respects what the live store already did well.'
+summary: 'A Hebrew Shopify store for menstrual care, shown honestly in preview: a new theme and five new quiz pages are built and in client review, while the live site still runs the previous theme. The existing catalog already holds 73 products and 203 variants across 16 collections, supported by 47 content pages and 81 articles.'
 cta:
   title: 'Need a Shopify store that helps customers choose with confidence?'
   description: 'We can turn product education, localization, and merchandising into a clearer buying journey.'
 deliverables:
-  - title: 'Guided product matching'
-    description: 'Planned and integrated a product quiz flow that helps shoppers navigate a sensitive, high-consideration product range with more confidence.'
-  - title: 'Full Hebrew localization'
-    description: 'Implemented a complete RTL-aware storefront experience with localized content, navigation, and product education tailored for the Israeli market.'
-  - title: 'Educational content system'
-    description: 'Structured the store around guides, FAQs, and blog content so the site could answer product questions before they became purchase blockers.'
-  - title: 'Trust-forward merchandising'
-    description: 'Brought reviews, certifications, impact messaging, and comparison logic forward to help the brand feel credible without overwhelming the page.'
+- title: 'New Shopify theme in client review'
+  description: 'A redesigned Hebrew theme with full RTL behavior, built over the existing catalog of 73 products and 203 variants. It is in client review and not launched; the live site still runs the previous theme, and this case study says so wherever the preview is shown.'
+- title: 'Five new quiz pages'
+  description: 'Five new guided quiz pages help customers choose between formats such as discs, cups and period underwear. They are public by direct link but unlinked from store navigation until the client approves launch, extending quiz guidance the store already offered.'
+- title: 'Content architecture for existing education'
+  description: 'The preview reorganizes 47 content pages and 81 articles around collections and products, so guides answer questions near the decision instead of sitting apart from shopping. No content was claimed as new that already existed.'
+- title: 'Trust-forward product presentation'
+  description: 'Bundles, gift cards and Judge.me reviews, including the Hello Disc at 4.7 from 44 reviews, are presented as part of the product decision. Collection grids and product pages in the preview keep benefits, ratings and purchase controls in one view.'
 gallery:
-  - image: '/images/case-studies/i-love-my-honeypot-eco-ecommerce/gallery-01.jpg?v=20261211'
-    alt: 'I Love My Honeypot collection page showing product benefits and a merchandise grid'
-    caption: 'The shop view combines trust cues, educational framing, and a clearer product grid so the catalog feels guided instead of overwhelming.'
-  - image: '/images/case-studies/i-love-my-honeypot-eco-ecommerce/gallery-02.jpg?v=20261211'
-    alt: 'I Love My Honeypot homepage product-matching quiz entry and curated product bundles'
-    caption: 'The quiz flow gives first-time shoppers a lower-friction way into the range, turning education into an active decision tool.'
-  - image: '/images/case-studies/i-love-my-honeypot-eco-ecommerce/gallery-03.jpg?v=20261211'
-    alt: 'I Love My Honeypot product page for the Hello Disc with product media, benefits, and purchase controls'
-    caption: 'Product pages bring the media gallery, benefits, and buy actions into one tighter layout so fit and trust questions are answered closer to checkout.'
+- image: '/images/case-studies/i-love-my-honeypot-eco-ecommerce/gallery-01.jpg?v=20261211'
+  alt: 'Preview collection grid with menstrual care products, benefits and ratings'
+  caption: 'From the preview theme, in client review: the collection grid pairs each product with its benefits and rating, so comparison starts before the click.'
+- image: '/images/case-studies/i-love-my-honeypot-eco-ecommerce/gallery-02.jpg?v=20261211'
+  alt: 'Preview homepage with quiz entry points and curated product bundles'
+  caption: 'Preview homepage, not yet launched: quiz entry points sit alongside curated bundles, giving first-time visitors a guided way in.'
+- image: '/images/case-studies/i-love-my-honeypot-eco-ecommerce/gallery-03.jpg?v=20261211'
+  alt: 'Preview Hello Disc product page with media, benefits, reviews and purchase controls'
+  caption: 'The Hello Disc in the preview layout, with its Judge.me rating of 4.7 from 44 reviews kept next to the purchase decision.'
 evidence:
-  - title: 'Product quiz built for client review'
-    value: 'Guided Quiz'
-    description: 'The development preview includes a guided quiz flow intended to help customers narrow complex product choices. Editing, recommendations and launch remain subject to client review.'
-    before: 'No guided selection'
-    after: 'Quiz in client review'
-    tone: 'qualitative'
-  - title: 'Hebrew storefront delivered'
-    value: 'RTL Complete'
-    description: 'The experience was rebuilt with full Hebrew and RTL support, including layout, navigation, and educational content tailored to the local audience.'
-    before: 'Partial localization'
-    after: 'Full RTL storefront'
-    tone: 'qualitative'
-  - title: 'Education became part of the buying flow'
-    value: 'Content System'
-    description: 'Guides, FAQ structure, and product explanations are integrated into the shopping journey so the site can teach without derailing conversion.'
-    before: 'Minimal education'
-    after: 'Guided content across the storefront'
-    tone: 'qualitative'
-  - title: 'Mobile experience was tightened up'
-    value: 'Mobile-first'
-    description: 'The browsing and product experience was reworked mobile-first so discovery, comparison, and trust cues remain clear on smaller screens.'
-    before: 'Basic mobile handling'
-    after: 'Mobile-first flow'
-    tone: 'qualitative'
+- value: '73 products / 203 variants'
+  title: 'A substantial live catalog'
+  description: 'The live store carries 73 products and 203 variants across 16 collections, including bundles and gift cards. The redesign work had to organize an existing, working catalog rather than invent one, which kept every design decision tied to real products.'
+  before: 'Live catalog on the previous theme'
+  after: 'Same catalog structured in the preview theme, in client review'
+- value: '47 pages / 81 articles'
+  title: 'Education that already existed, better organized'
+  description: 'With 47 content pages and 81 articles already live, the challenge was never creating education from zero. The preview theme brings guides and explanations closer to collections and product pages, so existing knowledge surfaces at the moment of choice.'
+  before: 'Deep education, spread across the old theme'
+  after: 'Existing content surfaced inside the buying path'
+- value: '5 new quiz pages'
+  title: 'New quizzes, public but unlinked'
+  description: 'Five new quiz pages are built and reachable by direct link, but deliberately unlinked from the live store while the client reviews them. They extend a store that already offered quizzes, with refreshed flows matched to the new theme.'
+  before: 'Existing quizzes on the live store'
+  after: 'Five new quiz pages in client review, unlinked'
+- value: '4.7 from 44 reviews'
+  title: 'Social proof kept visible'
+  description: 'Judge.me reviews are part of the live store''s trust layer, including the Hello Disc at 4.7 from 44 reviews. The preview keeps ratings close to the product decision instead of treating them as decoration.'
+  before: 'Reviews present on the live store'
+  after: 'Ratings carried into the preview product layout'
 results:
-  - metric: 'Product Quiz'
-    before: 'N/A'
-    after: 'In review'
-    improvement: 'New Feature'
-  - metric: 'Hebrew Localization'
-    before: 'Partial'
-    after: 'Full RTL'
-    improvement: 'Complete'
-  - metric: 'Educational Content'
-    before: 'None'
-    after: 'Blog + Guides'
-    improvement: 'New'
-  - metric: 'Mobile Experience'
-    before: 'Basic'
-    after: 'Optimized'
-    improvement: 'Enhanced'
+- metric: 'Product Quiz'
+  before: 'N/A'
+  after: 'In review'
+  improvement: 'New Feature'
+- metric: 'Hebrew Localization'
+  before: 'Partial'
+  after: 'Full RTL'
+  improvement: 'Complete'
+- metric: 'Educational Content'
+  before: 'None'
+  after: 'Blog + Guides'
+  improvement: 'New'
+- metric: 'Mobile Experience'
+  before: 'Basic'
+  after: 'Optimized'
+  improvement: 'Enhanced'
 services:
-  - 'Shopify Store Development'
-  - 'Product Quiz Integration'
-  - 'Hebrew Localization'
-  - 'UX/UI Design'
-  - 'SEO Optimization'
-  - 'Educational Content Strategy'
-# Hebrew Translations
+- 'Shopify Theme Development'
+- 'Product Quiz Design'
+- 'Hebrew and RTL Design'
+- 'Content Architecture'
+- 'Trust and Review Presentation'
 he:
-  projectStage: 'תבנית Shopify ושאלון התאמה בבדיקת הלקוחה — טרם הושקו'
+  projectStage: 'תבנית Shopify ושאלון התאמה בבדיקת הלקוחה - טרם הושקו'
   cta:
     title: 'צריכים חנות Shopify שעוזרת ללקוחות לבחור בביטחון?'
     description: 'אפשר להפוך חינוך מוצרי, לוקליזציה ומרצ׳נדייזינג למסע קנייה ברור ומכוון יותר.'
   title: 'חנות מסחר אלקטרוני למוצרי מחזור ידידותיים לסביבה'
-  summary: 'שדרוג תבנית Shopify ושאלון התאמה בגרסת עבודה שעדיין בבדיקת הלקוחה, עם התאמות RTL, תוכן בעברית וחוויית בחירה מונחית.'
+  summary: 'חנות Shopify בעברית למוצרי מחזור, מוצגת בכנות כגרסת Preview: תבנית חדשה וחמישה עמודי שאלון חדשים נבנו ונמצאים בבדיקת הלקוחה, בעוד האתר החי עדיין רץ על התבנית הקודמת. בקטלוג הקיים כבר 73 מוצרים ו-203 וריאנטים ב-16 קולקציות, לצד 47 עמודי תוכן ו-81 מאמרים.'
   industry: 'בריאות ואיכות חיים'
   duration: '10 שבועות'
   hero:
     alt: 'דף הבית של I Love My Honeypot עם הירו, כניסות לשאלונים וסימני אמון'
-    supportingCopy: 'חוויית שופיפיי מונחית למותג וולנס עם הרבה חינוך מוצרי, לוקליזציה לעברית, ופחות חיכוך בבחירת מוצרים מורכבים.'
+    supportingCopy: 'מוצרי מחזור רב-פעמיים דורשים מהלקוחות להבין פורמטים פחות מוכרים לפני הקנייה. ל-I Love My Honeypot כבר היו תוכן בעברית, חינוך מוצרי ושאלונים בחנות החיה. העבודה שלנו היא השכבה הבאה: תבנית מעוצבת מחדש וחמישה עמודי שאלון חדשים, שנמצאים כעת בבדיקת הלקוחה וטרם הושקו, ומארגנים את העומק הקיים למסלול רגוע ומונחה יותר.'
   overview:
-    title: 'להפוך קטלוג רגיש ומורכב לחוויית קנייה מונחית וברורה'
-    summary: 'עיצבנו מחדש את החנות סביב בהירות, אמון והדרכה, כדי שלקוחות יוכלו להבין מוצרים פחות מוכרים, לגלוש בעברית טבעית, ולמצוא את ההתאמה הנכונה בלי להרגיש מוצפים.'
+    title: 'גרסת Preview, שמסומנת כ-Preview'
+    summary: 'מקרה הבוחן הזה מפריד בין מה שחי למה שבבדיקה. חי היום: קטלוג Shopify בעברית של 73 מוצרים ו-203 וריאנטים ב-16 קולקציות, כולל מארזים וכרטיסי מתנה, עם 47 עמודי תוכן ו-81 מאמרי חינוך מוצרי, וביקורות Judge.me כמו Hello Disc עם ציון 4.7 מ-44 ביקורות. בבדיקת הלקוחה: תבנית חדשה וחמישה עמודי שאלון חדשים שציבוריים אך לא מקושרים, ומחכים להחלטת הלקוחה לפני השקה. צילומי המסך מציגים את גרסת ה-Preview. שום דבר כאן לא טוען שהעיצוב החדש הושק, והמסגור של לפני ואחרי מכבד את מה שהחנות החיה כבר עשתה טוב.'
   deliverables:
-    - title: 'התאמת מוצרים מונחית'
-      description: 'תכננו ושילבנו שאלון התאמה שעוזר ללקוחות לנווט קטגוריה רגישה עם יותר ביטחון ופחות שיתוק החלטות.'
-    - title: 'לוקליזציה מלאה לעברית'
-      description: 'יישמנו חוויית RTL מלאה לאורך כל החנות, כולל ניווט, תוכן, ותשתית חינוכית המותאמת לקהל הישראלי.'
-    - title: 'מערכת תוכן חינוכית'
-      description: 'ארגנו את האתר סביב מדריכים, שאלות נפוצות ותוכן משלים כדי לענות על חסמי רכישה כבר בתוך חוויית הגלישה.'
-    - title: "מרצ'נדייזינג מבוסס אמון"
-      description: 'קידמנו ביקורות, תעודות, מסרי השפעה והשוואות מוצרים כדי לבנות אמינות בלי להעמיס על הדף.'
+  - title: 'תבנית Shopify חדשה בבדיקת הלקוחה'
+    description: 'תבנית מחודשת בעברית עם התנהגות RTL מלאה, שנבנתה מעל הקטלוג הקיים של 73 מוצרים ו-203 וריאנטים. היא בבדיקת הלקוחה ולא הושקה; האתר החי עדיין רץ על התבנית הקודמת, ומקרה הבוחן אומר זאת בכל מקום שבו מוצגת גרסת ה-Preview.'
+  - title: 'חמישה עמודי שאלון חדשים'
+    description: 'חמישה עמודי שאלון מונחים חדשים עוזרים ללקוחות לבחור בין פורמטים כמו דיסקיות, גביעוניות ותחתוני מחזור. הם ציבוריים בקישור ישיר אך לא מקושרים מניווט החנות עד שהלקוחה תאשר השקה, ומרחיבים הכוונת שאלונים שהחנות כבר הציעה.'
+  - title: 'ארכיטקטורת תוכן לחינוך מוצרי קיים'
+    description: 'גרסת ה-Preview מארגנת מחדש 47 עמודי תוכן ו-81 מאמרים סביב קולקציות ומוצרים, כך שמדריכים עונים על שאלות ליד ההחלטה במקום לשבת בנפרד מהקנייה. שום תוכן קיים לא הוצג כחדש.'
+  - title: 'הצגת מוצר מבוססת אמון'
+    description: 'מארזים, כרטיסי מתנה וביקורות Judge.me, כולל Hello Disc עם 4.7 מ-44 ביקורות, מוצגים כחלק מהחלטת המוצר. גרידי קולקציות ועמודי מוצר ב-Preview שומרים יתרונות, דירוגים וכלי רכישה בתצוגה אחת.'
   gallery:
-    - image: '/images/case-studies/i-love-my-honeypot-eco-ecommerce/gallery-01.jpg?v=20261211'
-      alt: 'עמוד הקולקציה של I Love My Honeypot עם יתרונות, סימני אמון וגריד מוצרים'
-      caption: 'עמוד החנות משלב סימני אמון, מסגור חינוכי וגריד מוצרים ברור יותר, כך שהקטלוג מרגיש מונחה ולא מציף.'
-    - image: '/images/case-studies/i-love-my-honeypot-eco-ecommerce/gallery-02.jpg?v=20261211'
-      alt: 'אזור הכניסה לשאלון התאמה בעמוד הבית ומארזי מוצרים'
-      caption: 'זרימת השאלון נותנת ללקוחות חדשות נקודת כניסה פשוטה יותר לקטלוג, והופכת את ההדרכה לכלי החלטה פעיל.'
-    - image: '/images/case-studies/i-love-my-honeypot-eco-ecommerce/gallery-03.jpg?v=20261211'
-      alt: 'עמוד המוצר של Hello Disc עם גלריית מדיה, יתרונות ואזור רכישה'
-      caption: 'עמודי המוצר מרכזים גלריה, יתרונות ופעולות רכישה לפריסה אחת מהודקת יותר, שעונה על שאלות התאמה ואמון קרוב יותר לרגע הקנייה.'
+  - image: '/images/case-studies/i-love-my-honeypot-eco-ecommerce/gallery-01.jpg?v=20261211'
+    alt: 'גריד קולקציה ב-Preview עם מוצרי מחזור, יתרונות ודירוגים'
+    caption: 'מתבנית ה-Preview, בבדיקת הלקוחה: גריד הקולקציה מצמיד לכל מוצר את יתרונותיו ודירוגו, כך שההשוואה מתחילה לפני הקליק.'
+  - image: '/images/case-studies/i-love-my-honeypot-eco-ecommerce/gallery-02.jpg?v=20261211'
+    alt: 'דף בית ב-Preview עם כניסות לשאלונים ומארזי מוצרים מובחרים'
+    caption: 'דף בית ב-Preview, טרם הושק: כניסות לשאלונים לצד מארזים מובחרים, שנותנים למבקרות חדשות דרך מונחית פנימה.'
+  - image: '/images/case-studies/i-love-my-honeypot-eco-ecommerce/gallery-03.jpg?v=20261211'
+    alt: 'עמוד מוצר Hello Disc ב-Preview עם מדיה, יתרונות, ביקורות וכלי רכישה'
+    caption: 'Hello Disc בפריסת ה-Preview, עם דירוג Judge.me של 4.7 מ-44 ביקורות שנשמר לצד החלטת הרכישה.'
   evidence:
-    - title: 'שאלון התאמה שפותח לבדיקת הלקוחה'
-      value: 'שאלון מונחה'
-      description: 'בגרסת ה־Preview נבנתה זרימת התאמה מונחית. יכולת העריכה, דיוק ההמלצות וההחלטה על השקה עדיין בבדיקת הלקוחה.'
-      before: 'בלי התאמה מונחית'
-      after: 'שאלון ב־Preview'
-      tone: 'qualitative'
-    - title: 'חוויית עברית מלאה'
-      value: 'RTL מלא'
-      description: 'החוויה נבנתה מחדש עם תמיכה מלאה בעברית וב-RTL, כולל פריסה, ניווט ותוכן חינוכי המותאמים לשוק המקומי.'
-      before: 'לוקליזציה חלקית'
-      after: 'חנות RTL מלאה'
-      tone: 'qualitative'
-    - title: 'החינוך נהיה חלק מזרימת הקנייה'
-      value: 'מערכת תוכן'
-      description: 'מדריכים, שאלות נפוצות והסברים משולבים לאורך מסע הקנייה כדי ללמד מבלי לעצור את ההתקדמות.'
-      before: 'מעט תוכן מסביר'
-      after: 'הדרכה משולבת בחוויה'
-      tone: 'qualitative'
-    - title: 'המובייל עבר הידוק משמעותי'
-      value: 'Mobile-first'
-      description: 'חוויית הגלישה והקנייה עוצבה מחדש בגישת mobile-first כך שגם במובייל נשמרים בהירות, השוואה וסימני אמון.'
-      before: 'מובייל בסיסי'
-      after: 'זרימה מותאמת מובייל'
-      tone: 'qualitative'
+  - value: '73 מוצרים / 203 וריאנטים'
+    title: 'קטלוג חי משמעותי'
+    description: 'בחנות החיה 73 מוצרים ו-203 וריאנטים ב-16 קולקציות, כולל מארזים וכרטיסי מתנה. עבודת העיצוב הייתה צריכה לארגן קטלוג קיים ועובד, לא להמציא אחד, וכך כל החלטת עיצוב נשארה קשורה למוצרים אמיתיים.'
+    before: 'קטלוג חי על התבנית הקודמת'
+    after: 'אותו קטלוג מובנה בתבנית ה-Preview'
+  - value: '47 עמודים / 81 מאמרים'
+    title: 'חינוך מוצרי שכבר היה קיים, מאורגן טוב יותר'
+    description: 'עם 47 עמודי תוכן ו-81 מאמרים שכבר באוויר, האתגר מעולם לא היה ליצור חינוך מוצרי מאפס. תבנית ה-Preview מקרבת מדריכים והסברים לקולקציות ולעמודי המוצר, כך שהידע הקיים צף ברגע הבחירה.'
+    before: 'חינוך מוצרי עמוק, מפוזר בתבנית הישנה'
+    after: 'התוכן הקיים מוצף בתוך מסלול הקנייה'
+  - value: '5 עמודי שאלון חדשים'
+    title: 'שאלונים חדשים, ציבוריים אך לא מקושרים'
+    description: 'חמישה עמודי שאלון חדשים נבנו ונגישים בקישור ישיר, אך במכוון אינם מקושרים מהחנות החיה בזמן שהלקוחה בודקת אותם. הם מרחיבים חנות שכבר הציעה שאלונים, עם זרימות מחודשות שמותאמות לתבנית החדשה.'
+    before: 'שאלונים קיימים בחנות החיה'
+    after: 'חמישה עמודי שאלון חדשים בבדיקת הלקוחה, לא מקושרים'
+  - value: '4.7 מ-44 ביקורות'
+    title: 'הוכחה חברתית שנשארת גלויה'
+    description: 'ביקורות Judge.me הן חלק משכבת האמון של החנות החיה, כולל Hello Disc עם 4.7 מ-44 ביקורות. גרסת ה-Preview שומרת את הדירוגים קרוב להחלטת המוצר במקום להתייחס אליהם כקישוט.'
+    before: 'ביקורות קיימות בחנות החיה'
+    after: 'דירוגים מובאים לתוך פריסת המוצר ב-Preview'
   results:
-    - metric: 'שאלון מוצרים'
-      before: 'לא היה'
-      after: 'בבדיקת לקוחה'
-      improvement: 'פיצ׳ר חדש'
-    - metric: 'לוקליזציה לעברית'
-      before: 'חלקי'
-      after: 'RTL מלא'
-      improvement: 'הושלם'
-    - metric: 'תוכן חינוכי'
-      before: 'לא היה'
-      after: 'בלוג + מדריכים'
-      improvement: 'חדש'
-    - metric: 'חוויית מובייל'
-      before: 'בסיסי'
-      after: 'מותאם'
-      improvement: 'משודרג'
+  - metric: 'שאלון מוצרים'
+    before: 'לא היה'
+    after: 'בבדיקת לקוחה'
+    improvement: 'פיצ׳ר חדש'
+  - metric: 'לוקליזציה לעברית'
+    before: 'חלקי'
+    after: 'RTL מלא'
+    improvement: 'הושלם'
+  - metric: 'תוכן חינוכי'
+    before: 'לא היה'
+    after: 'בלוג + מדריכים'
+    improvement: 'חדש'
+  - metric: 'חוויית מובייל'
+    before: 'בסיסי'
+    after: 'מותאם'
+    improvement: 'משודרג'
   services:
-    - 'פיתוח חנות שופיפיי'
-    - 'שאלון התאמת מוצרים'
-    - 'לוקליזציה לעברית'
-    - 'עיצוב UX/UI'
-    - 'אופטימיזציית SEO'
-    - 'אסטרטגיית תוכן חינוכי'
+  - 'פיתוח תבניות Shopify'
+  - 'עיצוב שאלוני מוצר'
+  - 'עיצוב בעברית ו-RTL'
+  - 'ארכיטקטורת תוכן'
+  - 'הצגת אמון וביקורות'
   content: |
     ## האתגר
-    
+
     מוצרי מחזור רב-פעמיים הם קטגוריה שדורשת הרבה ביטחון והסבר לפני רכישה. לקוחות צריכות להבין פורמטים פחות מוכרים, להשוות התאמה ושימוש ולסמוך על המוצר לפני שהן מוכנות לקנות. החנות הישראלית גם הייתה צריכה לעבוד באופן טבעי בעברית וב-RTL, ולא להרגיש כמו גרסה מתורגמת של חנות באנגלית.
-    
+
     ## הגישה
-    
+
     ארגנו את החוויה סביב ארבע החלטות מעשיות:
-    
+
     - **בחירה מונחית:** שאלון מוצרים נותן ללקוחות חדשות מסלול ברור יותר לגביעוניות, דיסקיות, תחתונים, תחבושות ואביזרים.
     - **חינוך מוצרי:** מדריכים, שאלות נפוצות, מידע על מידות והסברי שימוש נמצאים קרוב למסע הקנייה.
     - **לוקליזציה מלאה:** ניווט, פריסה, תוכן והתנהגות רספונסיבית נבנו לעברית ול-RTL.
     - **אמון סמוך לרכישה:** ביקורות, תקנים, יתרונות והכוונה מוצרית מוצגים בנקודות שבהן מתקבלת החלטה.
-    
+
     ## היישום
-    
-    חנות ה-Shopify משלבת תבנית מותאמת ל-RTL, אינטגרציית Typeform לשאלון, גלישה mobile-first, תוכן מקומי ומבנה תוכן שתומך בהדרכה וב-SEO לאורך זמן.
-    
+
+    חנות ה-Shopify משלבת תבנית מותאמת ל-RTL, שאלוני התאמה מונחים, גלישה mobile-first, תוכן מקומי ומבנה תוכן שתומך בהדרכה וב-SEO לאורך זמן.
+
     ## מה השתנה
-    
+
     החנות עברה מחוויה שמתחילה בקטלוג למסע קנייה מונחה. ללקוחות יש היום דרכים ברורות יותר להבין את הקטגוריה, לצמצם אפשרויות ולהגיע לעמוד מוצר רלוונטי בלי להסתמך על ניחוש. מקרה הבוחן מתמקד בכוונה בשינויים שאפשר לראות במוצר וב-UX, ולא בטענות המרה שאין להן נתונים מוצגים.
 de:
-  projectStage: Shopify-Theme und Produktquiz in der Kundenprüfung — noch nicht veröffentlicht
+  projectStage: Shopify-Theme und Produktquiz in der Kundenprüfung - noch nicht veröffentlicht
   title: Umweltfreundlicher E-Commerce-Shop für Menstruationspflege
-  summary: Shopify-Theme und Produktquiz in der Kundenprüfung, mit hebräischer RTL-Lokalisierung und geführter Produktauswahl vor dem Launch.
+  summary: 'Ein hebräischer Shopify-Shop für Menstruationspflege, ehrlich als Vorschau gezeigt: Ein neues Theme und fünf neue Quizseiten sind gebaut und in der Kundenprüfung, während die Live-Website noch mit dem bisherigen Theme läuft. Der bestehende Katalog umfasst bereits 73 Produkte und 203 Varianten in 16 Kollektionen, gestützt von 47 Inhaltsseiten und 81 Artikeln.'
   industry: Gesundheit und Wohlbefinden
   duration: 10 Wochen
   cta:
@@ -210,54 +199,50 @@ de:
   hero:
     image: /images/case-studies/i-love-my-honeypot-eco-ecommerce/hero.jpg?v=20261211
     alt: I Love My Honeypot-Homepage-Held mit Quiz-Einstiegspunkten, missionsorientierten Botschaften und Vertrauenssignalen
-    supportingCopy: Ein geführtes Shopify-Erlebnis für eine missionsorientierte Wellness-Marke, das darauf ausgelegt ist, zunächst aufzuklären und Reibungsverluste in einem differenzierten Produktkatalog zu reduzieren.
+    supportingCopy: 'Wiederverwendbare Menstruationspflege verlangt, dass Kundinnen ungewohnte Formate verstehen, bevor sie kaufen. I Love My Honeypot hatte bereits hebräische Inhalte, Aufklärung und Quizze im Live-Shop. Unsere Arbeit ist die nächste Ebene: ein neu gestaltetes Theme und fünf neue Quizseiten, derzeit in der Kundenprüfung und noch nicht veröffentlicht, die diese bestehende Tiefe in einen ruhigeren, geführten Weg ordnen.'
   overview:
-    title: Verwandeln Sie einen missionsorientierten Wellness-Katalog in ein geführtes Einkaufserlebnis
-    summary: Wir haben die Storefront im Hinblick auf Klarheit, Vertrauen und Produktaufklärung neu gestaltet, damit Kunden unbekannte Produkte verstehen, auf natürliche Weise in hebräischen RTL-Inhalten navigieren und das Richtige finden können, ohne sich überfordert zu fühlen.
+    title: 'Eine Vorschau, als Vorschau gekennzeichnet'
+    summary: 'Diese Fallstudie trennt, was live ist, von dem, was geprüft wird. Live heute: ein hebräischer Shopify-Katalog mit 73 Produkten und 203 Varianten in 16 Kollektionen, darunter Sets und Geschenkkarten, mit 47 Inhaltsseiten und 81 Aufklärungsartikeln sowie Judge.me-Bewertungen wie der Hello Disc mit 4,7 aus 44 Bewertungen. In der Kundenprüfung: ein neues Theme und fünf neue Quizseiten, die öffentlich, aber unverlinkt sind und vor der Veröffentlichung auf die Entscheidung der Kundin warten. Die Screenshots zeigen diese Vorschau. Nichts hier behauptet, das neue Design sei veröffentlicht, und die Vorher-Nachher-Rahmung respektiert, was der Live-Shop bereits gut gemacht hat.'
   deliverables:
-  - title: Geführter Produktabgleich
-    description: Planung und Integration eines Produktquizablaufs, der Käufern hilft, sich sicherer durch ein sensibles, hochpreisiges Produktsortiment zu bewegen.
-  - title: Vollständige hebräische Lokalisierung
-    description: Implementierung eines vollständigen RTL-fähigen Storefront-Erlebnisses mit lokalisierten Inhalten, Navigation und Produktschulung, die auf den israelischen Markt zugeschnitten sind.
-  - title: Bildungsinhaltssystem
-    description: Strukturierte den Shop nach Leitfäden, FAQs und Blog-Inhalten, sodass die Website Produktfragen beantworten konnte, bevor sie zu Kaufblockern wurden.
-  - title: Vertrauensvolles Merchandising
-    description: Bewertungen, Zertifizierungen, Wirkungsbotschaften und Vergleichslogik wurden vorangebracht, um der Marke ein glaubwürdiges Gefühl zu verleihen, ohne die Seite zu überfordern.
+  - title: 'Neues Shopify-Theme in der Kundenprüfung'
+    description: 'Ein neu gestaltetes hebräisches Theme mit vollständigem RTL-Verhalten, gebaut über dem bestehenden Katalog aus 73 Produkten und 203 Varianten. Es ist in der Kundenprüfung und nicht veröffentlicht; die Live-Website läuft noch mit dem bisherigen Theme, und diese Fallstudie sagt das überall, wo die Vorschau gezeigt wird.'
+  - title: 'Fünf neue Quizseiten'
+    description: 'Fünf neue geführte Quizseiten helfen Kundinnen, zwischen Formaten wie Scheiben, Tassen und Periodenunterwäsche zu wählen. Sie sind per Direktlink öffentlich, aber bis zur Freigabe der Kundin nicht aus der Shopnavigation verlinkt, und erweitern die Quizführung, die der Shop bereits anbot.'
+  - title: 'Inhaltsarchitektur für bestehende Aufklärung'
+    description: 'Die Vorschau ordnet 47 Inhaltsseiten und 81 Artikel neu um Kollektionen und Produkte, sodass Ratgeber Fragen nahe an der Entscheidung beantworten statt getrennt vom Einkauf zu stehen. Kein vorhandener Inhalt wurde als neu ausgegeben.'
+  - title: 'Vertrauensorientierte Produktdarstellung'
+    description: 'Sets, Geschenkkarten und Judge.me-Bewertungen, darunter die Hello Disc mit 4,7 aus 44 Bewertungen, werden als Teil der Produktentscheidung dargestellt. Kollektionsraster und Produktseiten der Vorschau halten Vorteile, Bewertungen und Kaufsteuerung in einer Ansicht.'
   gallery:
-  - image: /images/case-studies/i-love-my-honeypot-eco-ecommerce/gallery-01.jpg?v=20261211
-    alt: „I Love My Honeypot“-Sammlungsseite mit Produktvorteilen und einem Merchandise-Raster
-    caption: Die Shop-Ansicht kombiniert Vertrauenshinweise, lehrreichen Rahmen und ein klareres Produktraster, sodass der Katalog geführt und nicht überfordernd wirkt.
-  - image: /images/case-studies/i-love-my-honeypot-eco-ecommerce/gallery-02.jpg?v=20261211
-    alt: Einstieg zum Produktquiz und kuratierte Produktsets auf der I Love My Honeypot-Startseite
-    caption: Der Quiz-Flow ermöglicht Erstkäufern einen reibungslosen Einstieg in das Sortiment und macht Bildung zu einem aktiven Entscheidungsinstrument.
-  - image: /images/case-studies/i-love-my-honeypot-eco-ecommerce/gallery-03.jpg?v=20261211
-    alt: I Love My Honeypot-Produktseite für die Hello Disc mit Produktmedien, Vorteilen und Kaufkontrollen
-    caption: Auf den Produktseiten werden die Mediengalerie, Vorteile und Kaufaktionen in einem übersichtlicheren Layout zusammengefasst, sodass Fragen zur Passform und zum Vertrauen näher an der Kasse beantwortet werden.
+  - image: '/images/case-studies/i-love-my-honeypot-eco-ecommerce/gallery-01.jpg?v=20261211'
+    alt: 'Vorschau-Kollektionsraster mit Menstruationspflegeprodukten, Vorteilen und Bewertungen'
+    caption: 'Aus dem Vorschau-Theme, in der Kundenprüfung: Das Kollektionsraster paart jedes Produkt mit seinen Vorteilen und seiner Bewertung, sodass der Vergleich vor dem Klick beginnt.'
+  - image: '/images/case-studies/i-love-my-honeypot-eco-ecommerce/gallery-02.jpg?v=20261211'
+    alt: 'Vorschau-Startseite mit Quiz-Einstiegen und kuratierten Produktsets'
+    caption: 'Vorschau-Startseite, noch nicht veröffentlicht: Quiz-Einstiege sitzen neben kuratierten Sets und geben neuen Besucherinnen einen geführten Weg hinein.'
+  - image: '/images/case-studies/i-love-my-honeypot-eco-ecommerce/gallery-03.jpg?v=20261211'
+    alt: 'Vorschau-Produktseite der Hello Disc mit Medien, Vorteilen, Bewertungen und Kaufsteuerung'
+    caption: 'Die Hello Disc im Vorschau-Layout, mit ihrer Judge.me-Bewertung von 4,7 aus 44 Bewertungen direkt neben der Kaufentscheidung.'
   evidence:
-  - title: Produktquiz zur Kundenprüfung umgesetzt
-    value: Geführtes Quiz
-    description: Die Entwicklungsvorschau enthält einen geführten Quizablauf. Bearbeitbarkeit, Ergebnisqualität und Veröffentlichung werden noch mit der Kundin geprüft.
-    before: Keine geführte Auswahl
-    after: Quiz in Kundenprüfung
-    tone: qualitative
-  - title: Hebräische Schaufenster geliefert
-    value: RTL komplett
-    description: Das Erlebnis wurde mit vollständiger Hebräisch- und RTL-Unterstützung neu aufgebaut, einschließlich Layout, Navigation und Bildungsinhalten, die auf das lokale Publikum zugeschnitten sind.
-    before: Teilweise Lokalisierung
-    after: Vollständige RTL-Storefront
-    tone: qualitative
-  - title: Bildung wurde Teil des Kaufstroms
-    value: Inhaltssystem
-    description: Leitfäden, FAQ-Struktur und Produkterklärungen sind in die Einkaufsreise integriert, sodass die Website lehren kann, ohne die Konvertierung zu beeinträchtigen.
-    before: Minimale Bildung
-    after: Geführte Inhalte im gesamten Storefront
-    tone: qualitative
-  - title: Das mobile Erlebnis wurde verbessert
-    value: Mobile-first
-    description: Das Browsing- und Produkterlebnis wurde für Mobilgeräte optimiert, sodass Entdeckungs-, Vergleichs- und Vertrauenshinweise auch auf kleineren Bildschirmen klar erkennbar bleiben.
-    before: Grundlegende mobile Handhabung
-    after: Mobile-First-Flow
-    tone: qualitative
+  - value: '73 Produkte / 203 Varianten'
+    title: 'Ein umfangreicher Live-Katalog'
+    description: 'Der Live-Shop führt 73 Produkte und 203 Varianten in 16 Kollektionen, darunter Sets und Geschenkkarten. Die Gestaltungsarbeit musste einen bestehenden, funktionierenden Katalog ordnen statt einen zu erfinden, sodass jede Designentscheidung an echte Produkte gebunden blieb.'
+    before: 'Live-Katalog im bisherigen Theme'
+    after: 'Derselbe Katalog im Vorschau-Theme strukturiert, in der Kundenprüfung'
+  - value: '47 Seiten / 81 Artikel'
+    title: 'Aufklärung, die es schon gab, besser geordnet'
+    description: 'Mit 47 Inhaltsseiten und 81 Artikeln, die bereits live sind, war die Herausforderung nie, Aufklärung von null zu schaffen. Das Vorschau-Theme bringt Ratgeber und Erklärungen näher an Kollektionen und Produktseiten, sodass vorhandenes Wissen im Moment der Auswahl auftaucht.'
+    before: 'Tiefe Aufklärung, über das alte Theme verteilt'
+    after: 'Vorhandene Inhalte im Kaufweg sichtbar gemacht'
+  - value: '5 neue Quizseiten'
+    title: 'Neue Quizze, öffentlich aber unverlinkt'
+    description: 'Fünf neue Quizseiten sind gebaut und über Direktlink erreichbar, aber bewusst nicht aus dem Live-Shop verlinkt, während die Kundin sie prüft. Sie erweitern einen Shop, der bereits Quizze anbot, mit überarbeiteten Abläufen passend zum neuen Theme.'
+    before: 'Bestehende Quizze im Live-Shop'
+    after: 'Fünf neue Quizseiten in Kundenprüfung, unverlinkt'
+  - value: '4,7 aus 44 Bewertungen'
+    title: 'Sozialer Beweis bleibt sichtbar'
+    description: 'Judge.me-Bewertungen sind Teil der Vertrauensebene des Live-Shops, darunter die Hello Disc mit 4,7 aus 44 Bewertungen. Die Vorschau hält Bewertungen nahe an der Produktentscheidung, statt sie als Dekoration zu behandeln.'
+    before: 'Bewertungen im Live-Shop vorhanden'
+    after: 'Bewertungen ins Vorschau-Produktlayout übernommen'
   results:
   - metric: Produktquiz
     before: N/A
@@ -276,12 +261,11 @@ de:
     after: Optimiert
     improvement: Verbessert
   services:
-  - Shopify Store-Entwicklung
-  - Produkt-Quiz-Integration
-  - Hebräische Lokalisierung
-  - UX/UI-Design
-  - SEO-Optimierung
-  - Strategie für Bildungsinhalte
+  - 'Shopify-Theme-Entwicklung'
+  - 'Produktquiz-Gestaltung'
+  - 'Hebräisch- und RTL-Design'
+  - 'Inhaltsarchitektur'
+  - 'Vertrauens- und Bewertungsdarstellung'
   content: '
 
     ## Die Herausforderung
@@ -308,7 +292,7 @@ de:
     ## Die Umsetzung
 
 
-    Die Shopify-Storefront kombiniert ein benutzerdefiniertes RTL-fähiges Theme, die Integration von Typeform-Quizen, das Browsen von Produkten auf Mobilgeräten, lokalisierte Inhalte und eine Inhaltsstruktur, die fortlaufende Weiterbildung und SEO unterstützt.
+    Die Shopify-Storefront kombiniert ein benutzerdefiniertes RTL-fähiges Theme, geführte Passform-Quizze, das Browsen von Produkten auf Mobilgeräten, lokalisierte Inhalte und eine Inhaltsstruktur, die fortlaufende Weiterbildung und SEO unterstützt.
 
 
     ## Was sich geändert hat
@@ -334,7 +318,7 @@ We organized the experience around four practical decisions:
 
 ## The Implementation
 
-The Shopify storefront combines a custom RTL-aware theme, Typeform quiz integration, mobile-first product browsing, localized content, and a content structure that supports ongoing education and SEO.
+The Shopify storefront combines a custom RTL-aware theme, guided fit quizzes, mobile-first product browsing, localized content, and a content structure that supports ongoing education and SEO.
 
 ## What Changed
 

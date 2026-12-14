@@ -11,6 +11,7 @@
       "he/portal/accountType.json",
       "he/portal/activity.json",
       "he/portal/agency.json",
+      "he/portal/agencyHome.json",
       "he/portal/analytics.json",
       "he/portal/auth.json",
       "he/portal/breadcrumbs.json",
@@ -22,6 +23,7 @@
       "he/portal/emptyState.json",
       "he/portal/errorState.json",
       "he/portal/files.json",
+      "he/portal/globalSearch.json",
       "he/portal/googleCalendar.json",
       "he/portal/header.json",
       "he/portal/help.json",
@@ -36,6 +38,10 @@
       "he/portal/organization.json",
       "he/portal/pricing.json",
       "he/portal/profitSplits.json",
+      "he/portal/projects.json",
+      "he/portal/proposalBuilder.json",
+      "he/portal/proposalRequirements.json",
+      "he/portal/prospects.json",
       "he/portal/quickActions.json",
       "he/portal/requests.json",
       "he/portal/roles.json",
@@ -47,8 +53,10 @@
       "he/portal/toast.json",
       "he/portal/workboard.json",
       "he/proposal.json",
+      "he/store-review.json",
       "he/website.json",
-      "store-review.json"
+      "he/wordpress-security.json",
+      "he/work-stories.json"
     ]
   },
   "nav": {
@@ -93,7 +101,8 @@
       "message": "אנו משתמשים בקובצי Cookie כדי לשפר את חוויית הגלישה ולנתח את השימוש באתר.",
       "accept": "אישור",
       "decline": "דחייה",
-      "learnMore": "למידע נוסף"
+      "learnMore": "למידע נוסף",
+      "settings": "הגדרות קובצי Cookie"
     }
   },
   "navigation": {
@@ -287,7 +296,7 @@
       "packages": [
         {
           "name": "בדיקת SEO",
-          "price": "החל מ-€390 חד-פעמי",
+          "price": "היקף מותאם אישית",
           "description": "אבחון ממוקד ותוכנית מתועדפת לצוותים שצריכים בהירות לפני היישום.",
           "includes": [
             "סקירה טכנית ובדיקת אינדוקס",
@@ -300,7 +309,7 @@
         },
         {
           "name": "תשתית SEO",
-          "price": "החל מ-€790 חד-פעמי",
+          "price": "היקף מותאם אישית",
           "description": "בדיקה, הקמה ויישום מעשי של גל ראשון ומוסכם של שיפורים בעדיפות גבוהה.",
           "includes": [
             "כל מה שכלול בבדיקת SEO",
@@ -314,7 +323,7 @@
         },
         {
           "name": "צמיחת SEO",
-          "price": "החל מ-€590 לחודש",
+          "price": "היקף מותאם אישית",
           "description": "מחזור שיפור קבוע לעסקים שמוכנים למדוד, ללמוד ולצבור התקדמות אורגנית לאורך זמן.",
           "includes": [
             "שיפורים טכניים ושיפורי עמודים באופן שוטף",
@@ -328,11 +337,12 @@
       ],
       "notesTitle": "הערות תמחור",
       "notes": [
-        "המחירים הם נקודות פתיחה; המחיר הסופי תלוי בגודל האתר ובהיקף העבודה.",
+        "תמחור ותוצרים נקבעים בהצעה מסודרת בהתאם לגודל האתר, לצרכים ולהיקף העבודה.",
         "מע״מ יתווסף במקרים הרלוונטיים.",
         "צמיחת SEO עובדת בצורה הטובה ביותר אחרי בדיקה או תהליך גילוי מקביל.",
         "פרסום ממומן ורכישת קישורים אינם כלולים אלא אם תומחרו בנפרד.",
-        "הפקת תוכן בהיקף גדול אינה כלולה אלא אם תומחרה בנפרד."
+        "הפקת תוכן בהיקף גדול אינה כלולה אלא אם תומחרה בנפרד.",
+        "הסקירה החינמית עוסקת בחוויית החנות ומציגה הזדמנויות ראשונות; בדיקת SEO בתשלום היא אבחון נפרד ומעמיק של נראות בחיפוש."
       ]
     },
     "process": {
@@ -458,10 +468,10 @@
   "cv": {
     "title": "יותם פרג'י - קורות חיים Senior Product Engineer",
     "name": "יותם פרג'י",
-    "subtitle": "Senior Product Engineer | Full-Stack Web Products",
+    "subtitle": "Senior Product Engineer | Full-Stack, Commerce & Integrations",
     "location": "ברלין, גרמניה",
     "workAuthorization": "אזרח האיחוד האירופי · מורשה לעבוד בגרמניה",
-    "phone": "+972503591552",
+    "phone": "+4915776211298",
     "email": "yotamon@gmail.com",
     "linkedin": "לינקדאין",
     "github": "GitHub",
@@ -490,17 +500,17 @@
       "education": "השכלה"
     },
     "portfolio": {
-      "intro": "פרויקטי מוצר ו-Web נבחרים שמציגים עבודה מעשית במסחר, כלי עבודה, אתרי אמנים ואפליקציות עתירות מסמכים.",
+      "intro": "עבודות נבחרות שמציגות ownership מקצה לקצה במוצרים עצמאיים, מסחר, מערכות עתירות אינטגרציות ואפליקציות Full-Stack מודרניות.",
       "liveLabel": "פרויקט חי",
-      "featuredLabel": "בהובלת מייסד",
+      "featuredLabel": "עצמאי",
       "visitProject": "לצפייה בפרויקט",
       "projects": {
         "cartshift": {
           "eyebrow": "CartShift Studio",
-          "description": "אתר סטודיו ציבורי ופורטל לקוחות לעבודת e-commerce ופיתוח Web, סביב גילוי שירותים, קליטת פרויקטים ושיתוף פעולה עם לקוחות.",
+          "description": "סטודיו עצמאי למוצר, e-commerce ופיתוח Web המשלב מסירת פרויקטים ללקוחות עם בנייה מעשית של מוצרי Full-Stack, אינטגרציות ואוטומציה.",
           "signals": [
-            "אפליקציית Next.js",
-            "פורטל לקוחות ואתר ציבורי"
+            "E-commerce ו-Shopify",
+            "אפליקציית Next.js"
           ]
         },
         "atlasIrwin": {
@@ -530,27 +540,27 @@
       },
       "clients": {
         "kicker": "עבודות לקוחות",
-        "title": "פרויקטי פרילנס ולקוחות",
-        "description": "עמוד העבודות כולל פרויקטים ללקוחות, רידיזיינים ובניות e-commerce שבוצעו במסגרת פרילנס וסטודיו.",
+        "title": "מסירת פרויקטי E-commerce ו-Full Stack",
+        "description": "עמוד העבודות כולל בניות Shopify ו-e-commerce, רידיזיינים, אינטגרציות, שיפורי ביצועים ואפליקציות Web מותאמות שנמסרו במסגרת פרילנס והסטודיו.",
         "cta": "לצפייה בעבודות לקוחות"
       }
     },
     "summary": {
-      "text": "מפתח Full Stack בכיר עם יותר מ-10 שנות ניסיון בבניית מוצרי Web ומערכות פנימיות בתחומי e-commerce, בריאות, פינטק ותוכנה ארגונית. הניסיון כולל Frontend, Backend, אינטגרציות ותשתיות, עם דגש על הפיכת צרכים מוצריים מעשיים לתוכנה אמינה. העבודה האחרונה כללה זרימות טלרפואה ו-e-commerce ללקוחות, אינטגרציות Shopify ו-HubSpot, אפליקציות React ו-Next.js מודרניות וכלי עבודה בסיוע AI.",
-      "metaDescription": "Senior Product Engineer ומפתח Full Stack בברלין הבונה מוצרי Web, אינטגרציות, מערכות e-commerce וכלי עבודה בסיוע AI."
+      "text": "Senior Product Engineer בברלין עם יותר מ-10 שנות ניסיון בבניית תוכנה לפרודקשן במוצרי Full-Stack, e-commerce, APIs, אינטגרציות ומערכות cloud. ניסיון חזק ב-React, Next.js, TypeScript, Node.js ו-PostgreSQL, עם ownership מקצה לקצה מהגדרת מוצר וארכיטקטורה דרך מימוש, deployment ואיטרציה. העבודה העצמאית העדכנית כוללת גם מוצרי AI-assisted ואוטומציית workflows.",
+      "metaDescription": "Senior Product Engineer בברלין עם יותר מ-10 שנות ניסיון בהנדסת תוכנה, מוצרי Full-Stack, e-commerce, APIs, אינטגרציות, מערכות ענן ועבודה עדכנית במוצרים בסיוע AI."
     },
     "experience": {
       "cartshift": {
         "company": "CartShift Studio",
-        "title": "מייסד ו-Product Engineer",
+        "title": "Independent Full-Stack Product Engineer",
         "duration": "November 2025 - Present",
         "durationYears": "Current",
         "location": "Berlin, Germany",
-        "description": "סטודיו עצמאי לפיתוח מוצרי Web המתמקד ב-e-commerce, פלטפורמות Web ואוטומציית תהליכי עבודה ללקוחות בינלאומיים.",
+        "description": "עבודת product engineering עצמאית במוצרי Full-Stack, מערכות e-commerce ו-workflows בסיוע AI, לצד מסירת מערכות ללקוחות.",
         "highlights": [
-          "בניית חנויות Shopify וחוויות e-commerce headless עם Next.js, React, TypeScript וכלי Web מודרניים.",
-          "פיתוח כלי עבודה בסיוע AI וכלים פנימיים למשימות תפעוליות.",
-          "ניהול פרויקטים משלב דרישות ותכנון טכני דרך מימוש, פריסה ושיפורים שוטפים."
+          "בנייה והשקה של מוצרי Full Stack ומערכות ללקוחות עם Next.js, React, TypeScript, Node.js, APIs, PostgreSQL וכלי ענן מודרניים.",
+          "מסירת עבודת e-commerce ו-Shopify הכוללת פיתוח Storefront, אינטגרציות, אופטימיזציית ביצועים, שיפורים ממוקדי Conversion ואוטומציית תהליכים.",
+          "יצירת מוצרים ובהם StarLinker ו-RightFlow, עם אחריות על הגדרת המוצר, ארכיטקטורה, מימוש, פריסה ואיטרציה."
         ]
       },
       "curalife": {
@@ -559,12 +569,12 @@
         "duration": "July 2021 - November 2025",
         "durationYears": "4 years 5 months",
         "location": "Tel Aviv, Israel",
-        "description": "עבודה על מערכות טלרפואה ו-e-commerce ללקוחות, אינטגרציות, מודרניזציית Frontend ותשתיות ענן.",
+        "description": "אחריות על מוצרי telemedicine ו-e-commerce ללקוחות, משלב הגדרת המוצר והארכיטקטורה דרך Frontend, Backend, אינטגרציות, תשתיות cloud ותפעול production.",
         "highlights": [
-          "בנייה ותחזוקה של Funnel טלרפואה תואם HIPAA באמצעות Next.js, React, TypeScript ו-Google Cloud Platform.",
-          "עבודה על אינטגרציות Shopify ו-HubSpot שתמכו בזרימות לקוח ותפעול.",
-          "הובלת עבודת מעבר לסטאק Frontend מודרני ושיפור זרימות מרכזיות ללקוחות.",
-          "בנייה ופריסה של תשתיות ענן עם דגש על פרטיות, אמינות ותחזוקה."
+          "הגדרה, ארכיטקטורה ובנייה מקצה לקצה של מוצר רכישה לטלרפואה תואם HIPAA, כולל חוויית המטופל, לוגיקת Backend, אינטגרציות, כלי תפעול ותשתיות GCP.",
+          "תכנון שכבת אינטגרציה לבדיקת זכאות ביטוחית מול APIs מורכבים, כולל נרמול תשובות דינמיות, טיפול בכשלים והגנה על מידע רפואי רגיש.",
+          "המוצר הפך ל-Funnel משמעותי לגיוס לקוחות והוביל גם למודרניזציה של מערכות Shopify ו-HubSpot.",
+          "הובלת מודרניזציית Frontend במסלולי commerce ו-acquisition מרכזיים, עם דגש על תחזוקתיות ותהליכי production."
         ]
       },
       "paragonex": {
@@ -586,8 +596,8 @@
         "duration": "April 2018 - July 2019",
         "durationYears": "1 year 4 months",
         "highlights": [
-          "בנייה והפעלה של ניסויי e-commerce ישירים לצרכן, כולל הקמת Storefront, תפעול, תשלומים, Fulfillment, אנליטיקה ועבודת Conversion.",
-          "צבירת ניסיון מעשי עם Shopify, WordPress, גיוס לקוחות ותפעול מסחר יומיומי."
+          "בנייה והפעלה של מערכות e-commerce ישירות לצרכן, כולל Storefronts, תשלומים, Fulfillment, אנליטיקה, אינטגרציות ותפעול יומיומי.",
+          "צבירת ניסיון מעשי ומסחרי ב-Shopify, WordPress, גיוס לקוחות, Conversion ותפעול e-commerce."
         ]
       },
       "hot": {
@@ -597,7 +607,8 @@
         "durationYears": "1 year 2 months",
         "location": "Israel",
         "highlights": [
-          "בניית אינטגרציות ארגוניות ושירותי Web בעלי תפוקה גבוהה באמצעות Oracle OSB, WebLogic, IBM DataPower ו-JMS queues."
+          "בניית אינטגרציות ארגוניות ושירותי Web בעלי תפוקה גבוהה באמצעות Oracle OSB, WebLogic, IBM DataPower ו-JMS queues.",
+          "שימוש בהודעות אסינכרוניות לחיבור בין שירותי פרודקשן למערכות תפעוליות, עם דגש על אמינות."
         ]
       },
       "leumi": {
@@ -607,7 +618,8 @@
         "durationYears": "10 months",
         "location": "Lod, Israel",
         "highlights": [
-          "פיתוח ותחזוקה של אינטגרציות בנקאיות ושירותים בזמינות גבוהה באמצעות IBM WebSphere ESB, IBM Integration Bus ו-DataPower."
+          "פיתוח ותחזוקה של אינטגרציות בנקאיות ושירותים בזמינות גבוהה באמצעות IBM WebSphere ESB, IBM Integration Bus ו-DataPower.",
+          "עבודה על שירותי פרודקשן שחיברו בין מערכות בנקאיות, עם דגש על אמינות והמשכיות תפעולית."
         ]
       },
       "entrepreneurship": {
@@ -629,12 +641,12 @@
         ]
       },
       "airforce": {
-        "company": "חיל האוויר הישראלי / ממרם (שירות צבאי)",
+        "company": "IDF / Mamram",
         "title": "מתכנת תוכנה",
         "duration": "March 2011 - September 2014",
         "durationYears": "3 years 7 months",
         "highlights": [
-          "עבודה על מערכות אינטגרציה שחיברו בין מטוסים לתשתיות בקרה קרקעית, כולל מודרניזציה של שירותים Legacy."
+          "עבודה על מערכות אינטגרציה שחיברו בין תשתיות מוטסות ובקרת קרקע, כולל מודרניזציה של שירותי Legacy."
         ]
       }
     },
@@ -645,10 +657,10 @@
           "Technical scoping",
           "System design",
           "API design",
-          "Performance optimization",
-          "Reliability",
+          "Product ownership",
           "Web application architecture",
-          "Customer-facing product development"
+          "Reliability",
+          "Performance optimization"
         ]
       },
       "frontendFullStack": {
@@ -664,15 +676,17 @@
         ]
       },
       "commerceIntegrations": {
-        "category": "איקומרס ואינטגרציות",
+        "category": "E-commerce, Shopify ואינטגרציות",
         "items": [
           "Shopify",
           "Shopify APIs",
+          "Shopify storefronts",
           "HubSpot",
           "Stripe",
-          "WordPress",
+          "REST APIs",
           "GraphQL",
-          "REST APIs"
+          "Webhooks",
+          "WordPress"
         ]
       },
       "aiAutomation": {
@@ -681,33 +695,31 @@
           "OpenAI API",
           "Claude API",
           "LangChain",
-          "Webhooks",
-          "Puppeteer",
-          "Playwright"
+          "LLM-assisted workflows",
+          "AI SDK",
+          "MCP"
         ]
       },
       "cloudData": {
         "category": "ענן ונתונים",
         "items": [
           "Google Cloud Platform",
+          "PostgreSQL",
           "Firebase",
           "Firestore",
-          "PostgreSQL",
-          "Vercel",
           "Docker",
+          "Vercel",
           "GitHub Actions"
         ]
       },
       "legacyEnterprise": {
-        "category": "מערכות ארגוניות Legacy",
+        "category": "Enterprise Integration",
         "items": [
-          "Oracle OSB",
-          "WebLogic",
-          "IBM WebSphere ESB",
           "IBM Integration Bus",
-          "IBM DataPower",
-          "JMS",
-          "C++"
+          "WebSphere",
+          "Oracle OSB",
+          "DataPower",
+          "JMS"
         ]
       }
     },
@@ -976,7 +988,10 @@
       "previewFile": "תצוגה מקדימה של קובץ",
       "downloadFile": "הורדת קובץ",
       "showVersionHistory": "הצג היסטוריית גרסאות",
-      "toggleMilestoneStatus": "החלפת סטטוס אבן דרך"
+      "toggleMilestoneStatus": "החלפת סטטוס אבן דרך",
+      "workingClient": "לקוח פעיל לעבודה",
+      "allClients": "כל הלקוחות · סביבת הסוכנות",
+      "workingClientHint": "בחירת לקוח לעבודה אינה מחליפה את המשתמש או את התפקיד שלך."
     },
     "accountType": {
       "client": "לקוח",
@@ -1415,6 +1430,40 @@
         }
       }
     },
+    "agencyHome": {
+      "title": "סקירת הסטודיו",
+      "subtitle": "מה דורש טיפול, מה מתקדם אצל הלקוחות ואילו הצעות מחכות להמשך.",
+      "newRequest": "קריאה חדשה",
+      "newProposal": "הצעת מחיר חדשה",
+      "attention": "דורש טיפול",
+      "activeProjects": "פרויקטים פעילים",
+      "waitingClient": "ממתין ללקוח",
+      "openProposals": "הצעות פתוחות",
+      "attentionTitle": "דורש את תשומת הלב שלך",
+      "attentionHint": "קריאות שצריך להתחיל, להשלים פרטים או לבדוק",
+      "viewAll": "לצפייה בכל",
+      "loading": "טוען עבודה עדכנית…",
+      "noAttention": "אין קריאות שדורשות טיפול כרגע.",
+      "noProjects": "אין עדיין פרויקטים פעילים.",
+      "noProposals": "אין כרגע הצעות פתוחות.",
+      "clientFallback": "לקוח",
+      "unassigned": "ללא אחראי",
+      "projectsTitle": "פרויקטים פעילים",
+      "proposalsTitle": "מעקב הצעות מחיר",
+      "nextStep": "הצעד הבא",
+      "blocked": "יש חסם שמצריך טיפול",
+      "blockersSummary": "{count, plural, one {בפרויקט אחד יש חסם פתוח} other {ב־# פרויקטים יש חסמים פתוחים}}",
+      "partialError": "חלק מהנתונים לא נטענו. אפשר לרענן ולנסות שוב.",
+      "workboard": "ללוח העבודה",
+      "clients": "לכל הלקוחות",
+      "sales": "סקירת מכירות",
+      "proposalState": {
+        "DRAFT": "טיוטה",
+        "QUOTED": "נשלחה",
+        "CHANGES_REQUESTED": "התבקשו שינויים",
+        "ACCEPTED": "אושרה"
+      }
+    },
     "analytics": {
       "totalRequests": "סה״כ בקשות",
       "activeRequests": "בקשות פעילות",
@@ -1733,7 +1782,13 @@
         "failedToComplete": "סימון הפגישה כהושלמה נכשל",
         "notFound": "פגישה לא נמצאה",
         "calendarConflict": "יש התנגשות בלוח השנה. האם אתם רוצים להמשיך בכל זאת?",
-        "cancelConfirm": "האם אתם בטוחים שברצונכם לבטל את הפגישה הזו?"
+        "cancelConfirm": "האם אתם בטוחים שברצונכם לבטל את הפגישה הזו?",
+        "calendarAvailabilityChecking": "בודקים זמינות ביומן Google…",
+        "calendarAvailabilityAvailable": "לא נמצאה התנגשות ביומן",
+        "calendarAvailabilityConflict": "נמצאה התנגשות ביומן שלך",
+        "calendarAvailabilityUnknown": "לא הצלחנו לבדוק את היומן. הזמינות של השעה שנבחרה אינה מאומתת.",
+        "calendarAvailabilityUnknownConfirm": "לא הצלחנו לבדוק את הזמינות ביומן Google. ייתכן שיש פגישה אחרת בשעה שבחרת. להמשיך בכל זאת?",
+        "calendarConnected": "יומן Google מחובר"
       }
     },
     "dashboard": {
@@ -1773,8 +1828,8 @@
         }
       },
       "secondaryPanel": {
-        "show": "הצג טיפים וסטטוס שירות",
-        "hide": "הסתר טיפים וסטטוס שירות"
+        "show": "הצגת טיפים ומצב עבודה",
+        "hide": "הסתרת טיפים ומצב עבודה"
       },
       "insight": {
         "title": "תובנה",
@@ -1957,6 +2012,19 @@
         "submit": "העלה קובץ"
       }
     },
+    "globalSearch": {
+      "search": "חיפוש לקוחות, פרויקטים וקריאות…",
+      "results": "תוצאות חיפוש",
+      "request": "קריאה",
+      "client": "לקוח",
+      "project": "פרויקט",
+      "proposal": "הצעת מחיר",
+      "loading": "מחפש בכל הסטודיו…",
+      "empty": "לא נמצאו תוצאות",
+      "hint": "יש להקליד לפחות 2 תווים לחיפוש בכל הסטודיו",
+      "recent": "חיפושים אחרונים",
+      "clear": "ניקוי"
+    },
     "googleCalendar": {
       "title": "לוח שנה של Google",
       "description": "סנכרן פגישות ייעוץ עם לוח השנה של Google וקבל קישורי Meet באופן אוטומטי.",
@@ -2117,7 +2185,14 @@
       "alreadyHasAccount": "כבר יש לכם חשבון? לחצו על \"התחבר\" למעלה",
       "accept": "קבל הזמנה",
       "accepting": "מקבל...",
-      "emailMismatch": "הזמנה זו נשלחה ל-{email}, אבל אתם מחוברים כ-{userEmail}. אנא התחברו עם כתובת האימייל הנכונה."
+      "emailMismatch": "הזמנה זו נשלחה ל-{email}, אבל אתם מחוברים כ-{userEmail}. אנא התחברו עם כתובת האימייל הנכונה.",
+      "verifyEmailTitle": "אמתו את כתובת האימייל כדי לקבל את ההזמנה",
+      "verifyEmailDescription": "כדי להגן על החשבון, צריך לאמת שכתובת האימייל {email} שייכת לכם לפני ההצטרפות.",
+      "sendVerificationEmail": "שליחת אימייל לאימות",
+      "checkVerification": "כבר אימתתי את האימייל",
+      "verificationSent": "פתחו את קישור האימות שנשלח אליכם (בדקו גם בספאם), ואז חזרו לכאן.",
+      "emailVerificationPending": "כתובת האימייל עדיין לא אומתה. פתחו קודם את הקישור שנשלח אליכם.",
+      "emailVerificationError": "לא הצלחנו לאמת את הכתובת כרגע. נסו שוב."
     },
     "invoices": {
       "downloaded": "מסמך התשלום הורד",
@@ -2428,6 +2503,13 @@
           "auth": "עליכם להיות מחוברים כדי ליצור ארגון",
           "generic": "יצירת הארגון נכשלה. אנא נסו שוב."
         }
+      },
+      "primaryContact": {
+        "title": "איש קשר ראשי (לצרכי CRM בלבד)",
+        "name": "שם",
+        "role": "תפקיד",
+        "email": "אימייל",
+        "phone": "טלפון"
       }
     },
     "pricing": {
@@ -2527,7 +2609,13 @@
           "fixed": "מחיר קבוע",
           "hourly": "לפי שעה",
           "estimate": "הערכה"
-        }
+        },
+        "queuedTitle": "הצעת המחיר הוכנסה לתור השליחה",
+        "queuedDescription": "גרסת ההצעה פורסמה והמייל הוכנס לתור השליחה. עדיין לא התקבל אישור מסירה.",
+        "savedDraftTitle": "הטיוטה נשמרה",
+        "savedDraftDescription": "טיוטת הצעת המחיר נשמרה ועדיין לא פורסמה ללקוח.",
+        "changesSavedTitle": "השינויים נשמרו",
+        "changesSavedDescription": "השינויים נשמרו ולא יוצגו ללקוח עד שתשלח גרסה מעודכנת."
       },
       "detail": {
         "breakdown": "פירוט המחיר",
@@ -2679,7 +2767,9 @@
       "valueProps": {
         "title": "למה לתמחר נכון",
         "description": "הערכות מדויקות בונות אמון ומפחיתות את זמן המשא ומתן. השתמשו במחשבון זה ליישור ציפיות מוקדם."
-      }
+      },
+      "newChangeOrder": "הצעת הרחבת היקף",
+      "sendSuccess": "מייל הצעת המחיר הוכנס לתור השליחה. המסירה טרם אושרה."
     },
     "profitSplits": {
       "title": "חלוקת רווחים",
@@ -2754,6 +2844,284 @@
         "deleted": "חלוקת הרווחים נמחקה",
         "responsibilitiesSaved": "הגדרות חלוקת רווחים נשמרו"
       }
+    },
+    "projects": {
+      "title": "פרויקטים",
+      "intro": "כל מה שקורה בפרויקט, האישורים, החסמים והמסירה במקום אחד.",
+      "newProject": "פרויקט חדש",
+      "projectName": "שם הפרויקט",
+      "client": "לקוח",
+      "selectClient": "בחירת לקוח",
+      "template": "תבנית עבודה",
+      "saving": "שומר…",
+      "create": "יצירת פרויקט",
+      "save": "שמירה",
+      "add": "הוספה",
+      "saved": "השינויים נשמרו",
+      "search": "חיפוש פרויקטים",
+      "allClients": "כל הלקוחות",
+      "loading": "טוען פרויקטים…",
+      "loadError": "לא ניתן לטעון את הפרויקט. כדאי לבדוק את ההרשאות ולנסות שוב.",
+      "saveError": "השמירה נכשלה. נסה שוב.",
+      "noProjects": "עדיין אין פרויקטים",
+      "emptyHint": "כאן אפשר לעקוב אחר העבודה מעבר לקריאות שירות בודדות.",
+      "noSummary": "עדיין אין סיכום פרויקט.",
+      "stagesProgress": "{done} מתוך {total} שלבים",
+      "blockersCount": "{count} חסמים פתוחים",
+      "backToProjects": "כל הפרויקטים",
+      "status": "סטטוס הפרויקט",
+      "progress": "שלבים שהושלמו",
+      "openBlockers": "חסמים פתוחים",
+      "pendingApprovals": "סקירות ממתינות",
+      "nextStep": "מה השלב הבא",
+      "nextStepEmpty": "השלב הבא עדיין לא הוגדר.",
+      "editOverview": "עריכת הסיכום",
+      "summary": "סיכום הפרויקט",
+      "milestones": "שלבי העבודה",
+      "pending": "ממתין",
+      "inProgress": "בעבודה",
+      "completed": "הושלם",
+      "newMilestone": "שלב עבודה חדש",
+      "blockers": "חסמים ותלויות",
+      "noBlockers": "אין חסמים מדווחים.",
+      "agency": "CartShift",
+      "vendor": "ספק חיצוני",
+      "responsibility": "אחריות",
+      "reopen": "פתיחה מחדש",
+      "resolve": "סימון כטופל",
+      "newBlocker": "תיאור החסם",
+      "reviewCenter": "בדיקות ואישורים",
+      "reviewHelp": "אפשר לאשר כל תוצר בנפרד או לבקש תיקון.",
+      "noDeliverables": "עדיין לא נשלחו תוצרים לבדיקה.",
+      "revision": "גרסה {number}",
+      "approved": "מאושר",
+      "changesRequested": "התבקשו שינויים",
+      "awaitingReview": "ממתין לבדיקה",
+      "reviewSaved": "המשוב נשמר",
+      "openPreview": "פתיחת תצוגה מקדימה",
+      "reviewComment": "הערות או שינויים נדרשים",
+      "approve": "אישור",
+      "requestChanges": "בקשת שינוי",
+      "newRevision": "פרסום גרסה חדשה",
+      "previewUrl": "קישור לתצוגה מקדימה (https://…)",
+      "newDeliverable": "שם התוצר",
+      "invalidUrl": "יש להזין כתובת http או https תקינה.",
+      "clientInputs": "חומרים והרשאות",
+      "noInputs": "אין חומרים ממתינים.",
+      "newInput": "הוספת חומר או הרשאה נדרשים",
+      "markReceived": "סימון כהתקבל",
+      "launchReadiness": "מוכנות לעלייה לאוויר",
+      "launchReady": "כל הבדיקות הנדרשות הושלמו",
+      "launchNotReady": "עדיין לא מוכן לעלייה לאוויר",
+      "launchExplanation": "כדי לעלות לאוויר יש לסגור חסמים, להשלים חומרים ובדיקות ולאשר את התוצרים העדכניים.",
+      "markPassed": "סימון כנבדק",
+      "newLaunchCheck": "בדיקה חדשה להשקה",
+      "scopeAndTime": "היקף עבודה ושעות",
+      "approvedBudget": "תקציב משוער לפני מע״מ",
+      "loggedHours": "שעות שדווחו",
+      "invalidScope": "נא לבדוק את נתוני השעות והתקציב.",
+      "minHours": "מינימום שעות משוער",
+      "maxHours": "מקסימום שעות משוער",
+      "hourlyRate": "תעריף לשעה",
+      "currency": "מטבע",
+      "saveScope": "שמירת מסגרת",
+      "invalidHours": "יש להזין מספר שעות תקין.",
+      "logWork": "דיווח שעות",
+      "hours": "שעות",
+      "workNote": "מה בוצע?",
+      "workEntry": "דיווח עבודה",
+      "changeRequests": "שינויים בהיקף",
+      "changeRequestsHint": "עבודה נוספת מוצעת בנפרד ודורשת אישור לפני ביצוע.",
+      "noChanges": "אין בקשות להרחבת העבודה.",
+      "proposed": "מוצע",
+      "declined": "נדחה",
+      "changeHours": "הערכת שעות נוספות",
+      "changeDescription": "תיאור התוספת",
+      "newChange": "שם בקשת השינוי",
+      "linkedRequests": "קריאות שירות קשורות",
+      "noLinkedRequests": "אין קריאות שירות מקושרות.",
+      "attachRequest": "בחירת קריאה לא משויכת",
+      "attach": "קישור",
+      "unlink": "ניתוק",
+      "clientUpdates": "עדכונים ללקוח",
+      "updatesHelp": "עדכונים ידידותיים ללקוח. אפשר להעתיק למייל, והמערכת לא שולחת הודעות אוטומטית.",
+      "newUpdate": "כתיבת עדכון התקדמות ללקוח…",
+      "publishUpdate": "פרסום עדכון",
+      "noUpdates": "עדיין אין עדכונים.",
+      "copyUpdate": "העתקת עדכון",
+      "copied": "הועתק",
+      "viewAll": "כל הפרויקטים",
+      "nextAction": "מה הפעולה הבאה",
+      "awaitingApproval": "ממתין לאישור הרחבת העבודה",
+      "approveScope": "אישור תוספת העבודה",
+      "prepareUpdateDraft": "הכנת טיוטת עדכון",
+      "proBono": "פרויקטי Pro Bono"
+    },
+    "proposalBuilder": {
+      "title": "תוכן והיקף ההצעה",
+      "template": "מלא מתבנית פרויקט Shopify",
+      "objective": "מטרת הפרויקט",
+      "objectiveHint": "מה אנחנו רוצים להשיג עבור הלקוח?",
+      "scope": "פירוט העבודה",
+      "addScope": "הוסף שלב עבודה",
+      "itemTitle": "שם השלב",
+      "itemDescription": "מה בדיוק מבצעים?",
+      "deliverable": "תוצר / תנאי מסירה",
+      "minHours": "מינימום שעות",
+      "maxHours": "מקסימום שעות",
+      "remove": "הסר",
+      "requirements": "מה צריך מהלקוח",
+      "addRequirement": "הוסף דרישה",
+      "requirementTitle": "שם החומר או הגישה",
+      "requirementDetails": "הסבר ללקוח",
+      "required": "חובה",
+      "assumptions": "הנחות עבודה",
+      "exclusions": "מה לא כלול",
+      "deliverables": "תוצרים",
+      "onePerLine": "פריט אחד בכל שורה",
+      "pricing": "מודל תמחור ותכנון",
+      "fixed": "מחיר קבוע",
+      "hourly_estimate": "הערכת שעות",
+      "hourly_capped": "חיוב שעתי עד לתקרה",
+      "hourlyRate": "תעריף לשעה (לפני מע״מ)",
+      "hoursMin": "הערכת שעות מינימלית",
+      "hoursMax": "הערכת שעות מקסימלית",
+      "depositPercent": "מקדמה (%)",
+      "estimatedRange": "טווח עלות מחושב לפני מע״מ",
+      "capInfo": "הסכום המחייב או התקרה מוגדרים בשורות התמחור הקיימות בהמשך.",
+      "schedule": "לוח זמנים",
+      "minBusinessDays": "ימי עסקים לפחות",
+      "maxBusinessDays": "ימי עסקים לכל היותר",
+      "startsAfter": "מתי מתחילים לספור?",
+      "paymentTerms": "תנאי תשלום נוספים",
+      "preview": "תוכן זה יוצג בהצעה הציבורית וישמר בגרסה שנשלחה."
+    },
+    "proposalRequirements": {
+      "title": "חומרים ואישורים לפני תחילת העבודה",
+      "subtitle": "מעקב אחרי הדרישות שהוגדרו בהצעה המאושרת",
+      "pending": "ממתין",
+      "received": "התקבל",
+      "approved": "אושר",
+      "required": "נדרש",
+      "ready": "כל תנאי ההתחלה הושלמו",
+      "waiting": "העבודה תוכל להתחיל אחרי אישור ההצעה, קבלת המקדמה והחומרים הנדרשים.",
+      "payment": "מקדמה",
+      "paymentPending": "המקדמה טרם נרשמה",
+      "paymentComplete": "מקדמה התקבלה",
+      "approval": "אישור הצעה",
+      "approvedOffer": "ההצעה אושרה",
+      "awaitingOffer": "ההצעה ממתינה לאישור",
+      "updateFailed": "לא ניתן לעדכן את מצב הדרישה.",
+      "paymentNotRequired": "מקדמה אינה נדרשת"
+    },
+    "prospects": {
+      "title": "לידים ממחקר חנויות",
+      "subtitle": "מחקר לידים פרטי מ-ChatGPT או מהזנה ידנית. הממצאים דורשים אימות, ולא נשלחת שום פנייה אוטומטית.",
+      "refresh": "רענון",
+      "add": "הוספת ליד",
+      "privacyNotice": "פרטי עסק שפורסמו אינם הסכמה לפרסום. חובה לאמת כל ממצא וערוץ פנייה מתאים לפני יצירת קשר.",
+      "newTitle": "הוספת חנות למחקר",
+      "storeUrl": "כתובת החנות",
+      "brandName": "שם המותג",
+      "optional": "לא חובה",
+      "sourceUrl": "קישור למקור המחקר (אם ריק נשתמש באתר החנות)",
+      "researchNote": "הערות מחקר (טרם אומתו)",
+      "save": "שמור מועמד",
+      "cancel": "ביטול",
+      "search": "חיפוש חנויות ושלבים",
+      "loading": "טוען לידים…",
+      "loadFailed": "לא הצלחנו לטעון את הלידים. בדקו הרשאות צוות.",
+      "empty": "עדיין אין לידים שנאספו במחקר.",
+      "needsReview": "ממתין לאימות",
+      "source": "מקור",
+      "noPermission": "אין אישור לפנייה",
+      "close": "סגירת פרטים",
+      "evidence": "הצגת ממצאים",
+      "noFindings": "עדיין אין ממצאים עם מקורות.",
+      "viewEvidence": "פתיחת מקור הממצא",
+      "unverified": "ממצא לא מאומת",
+      "truncated": "מוצגים הלידים האחרונים בלבד.",
+      "created": "הליד נשמר לבדיקה",
+      "duplicate": "הליד כבר קיים — הנתונים הקיימים נשמרו",
+      "saveFailed": "שמירת הליד נכשלה",
+      "contacts": "אנשי קשר עסקיים",
+      "noContacts": "לא נמצאו עדיין אנשי קשר עם מקור.",
+      "candidateContact": "איש קשר לא מאומת — לא אושרה פנייה",
+      "scanState": "מצב סריקה",
+      "nextAction": "משימת המשך",
+      "scanStore": "סרוק חנות",
+      "scanCompleted": "הסריקה הסתיימה: {findings} ממצאים ו-{contacts} אנשי קשר חדשים",
+      "scanFailed": "הסריקה נכשלה או הוגבלה. בדקו הרשאות, robots.txt ומגבלות זמן.",
+      "stage": "שלב מכירה",
+      "dueDate": "מועד לטיפול",
+      "saveSales": "שמור התקדמות",
+      "updated": "התקדמות הליד נשמרה",
+      "updateFailed": "לא ניתן לעדכן. ייתכן שנדרש אישור בעלים או בדיקת ערוץ פנייה.",
+      "approvalReminder": "העברת ליד לשיחה או להצעה מחייבת אישור ערוץ פנייה ואבחון טכני בהתאם לשלב.",
+      "assignedTo": "מנהל/ת לקוח",
+      "unassigned": "טרם הוקצה",
+      "founderReview": "אישור בעלים",
+      "contactEligibility": "האם מותר לפנות (חובה לתעד בסיס חוקי)",
+      "eligibilityEvidence": "קישור למקור המאמת את הרשאת הפנייה",
+      "reviewNote": "הערות החלטה ואבחון טכני (לפחות 15 תווים)",
+      "saveEligibility": "שמור החלטת פנייה",
+      "approveTechnical": "אשר סקירה טכנית",
+      "founderOnly": "אישור ערוץ או היקף טכני ניתן רק על ידי בעלים/מנהל. פעולה זו לא שולחת הודעה.",
+      "reviewSaved": "האישור נשמר",
+      "reviewFailed": "האישור נדחה. בדקו הרשאות, מסמכים וסטטוס חסימה.",
+      "findingReviewed": "הממצא נבדק והסטטוס נשמר",
+      "findingReviewNote": "הערת אימות או דחייה (לפחות 15 תווים)",
+      "verified": "ממצא אומת בבדיקה אנושית",
+      "rejected": "ממצא נדחה",
+      "verifyFinding": "אמת ממצא",
+      "rejectFinding": "דחה ממצא",
+      "import": "ייבוא חנויות",
+      "importTitle": "ייבוא מרוכז — תצוגה מקדימה לפני שמירה",
+      "importHint": "הדביקו עד 20 כתובות חנויות ציבוריות, כתובת בכל שורה. הייבוא לא שולח הודעות.",
+      "previewImport": "תצוגה מקדימה",
+      "confirmImport": "אשר ושמור לידים",
+      "importPreview": "{requested} כתובות הוזנו; {unique} עסקים ייחודיים",
+      "newProspect": "מועמד חדש",
+      "importDone": "נשמרו {created} לידים חדשים",
+      "importFailed": "הייבוא נכשל. בדקו כתובות HTTPS ציבוריות וכפילויות.",
+      "stageLabels": {
+        "needs_review": "ממתין לאימות",
+        "qualified": "ליד מתאים",
+        "contact_research": "איתור איש קשר",
+        "contact_ready": "ערוץ פנייה מאושר",
+        "in_conversation": "בשיחה",
+        "proposal": "הצעת מחיר",
+        "won": "נסגר",
+        "lost": "לא נסגר",
+        "suppressed": "אין לפנות"
+      },
+      "verifiedCount": "{count} ממצאים מאומתים",
+      "onlyVerified": "רק עם ממצאים מאומתים",
+      "myProspects": "הלידים שבאחריותי",
+      "showing": "מציג {shown} מתוך {total} לידים",
+      "removeContact": "הסר מועמד לאיש קשר",
+      "contactRemoved": "איש הקשר הוסר",
+      "removeContactFailed": "לא הצלחנו להסיר את איש הקשר",
+      "linkedProposal": "לצפייה בהצעת המחיר המקושרת",
+      "eligibility": {
+        "review_required": "דרושה בדיקת הרשאת פנייה",
+        "consent_recorded": "הסכמה מתועדת",
+        "existing_relationship": "קשר עסקי קיים",
+        "approved_partner_channel": "ערוץ שותפים מאושר",
+        "blocked": "אין לפנות"
+      },
+      "redactionTitle": "מחיקת מחקר וחסימת פנייה",
+      "redactionWarning": "פעולה בלתי הפיכה: תמחק את הממצאים, אנשי הקשר, ההערות והקישורים המסחריים של הליד, ותשמור רק חסימה כדי שלא ייאסף מחדש. לא תשנה הצעות מחיר או הזמנות קיימות.",
+      "redactionConfirmation": "כדי לאשר, הקלידו REDACT",
+      "redactProspect": "מחק נתוני ליד ושמור חסימה",
+      "redactionComplete": "נתוני המחקר נמחקו ונשמרה חסימת פנייה",
+      "redactionFailed": "מחיקת נתוני הליד נכשלה. החסימה נשמרה אם החלה המחיקה; אפשר לנסות שוב.",
+      "importTooMany": "ניתן לייבא עד 20 חנויות בכל פעולה. הרשימה לא נשמרה.",
+      "openResearchSource": "פתיחת מקור המחקר",
+      "platform": "זיהוי פלטפורמה",
+      "shopifyDetected": "זוהו סימני Shopify (דורש אימות)",
+      "platformUnknown": "טרם אומתה פלטפורמה",
+      "scanAwaitingLaunch": "הסריקה תופעל לאחר אישור בדיקות ההשקה"
     },
     "quickActions": {
       "title": "פעולות מהירות",
@@ -3078,6 +3446,14 @@
         "content": "תוכן",
         "design": "עיצוב",
         "other": "אחר"
+      },
+      "views": {
+        "attention": "דורש טיפול",
+        "working": "בעבודה",
+        "waiting": "ממתין ללקוח",
+        "done": "הושלם",
+        "specificStatus": "סטטוס מפורט",
+        "proposals": "הצעות מחיר"
       }
     },
     "roles": {
@@ -3458,6 +3834,7 @@
         "workboard": "לוח עבודה",
         "sales": "לוח מכירות",
         "marketing": "לידים שיווקיים",
+        "prospects": "לידים מסריקת חנויות",
         "emailPreviews": "תצוגות אימייל",
         "clients": "לקוחות",
         "settings": "הגדרות",
@@ -3688,117 +4065,6 @@
         "dragToMove": "גרור כרטיסים כדי להעביר אותם"
       },
       "invalidTransition": "לא ניתן לדלג על שלב האישור. יש לעדכן את סטטוס הקריאה בהתאם לתהליך העבודה."
-    },
-    "projects": {
-      "title": "פרויקטים",
-      "intro": "כל מה שקורה בפרויקט, האישורים, החסמים והמסירה במקום אחד.",
-      "newProject": "פרויקט חדש",
-      "projectName": "שם הפרויקט",
-      "client": "לקוח",
-      "selectClient": "בחירת לקוח",
-      "template": "תבנית עבודה",
-      "saving": "שומר…",
-      "create": "יצירת פרויקט",
-      "save": "שמירה",
-      "add": "הוספה",
-      "saved": "השינויים נשמרו",
-      "search": "חיפוש פרויקטים",
-      "allClients": "כל הלקוחות",
-      "loading": "טוען פרויקטים…",
-      "loadError": "לא ניתן לטעון את הפרויקט. כדאי לבדוק את ההרשאות ולנסות שוב.",
-      "saveError": "השמירה נכשלה. נסה שוב.",
-      "noProjects": "עדיין אין פרויקטים",
-      "emptyHint": "כאן אפשר לעקוב אחר העבודה מעבר לקריאות שירות בודדות.",
-      "noSummary": "עדיין אין סיכום פרויקט.",
-      "stagesProgress": "{done} מתוך {total} שלבים",
-      "blockersCount": "{count} חסמים פתוחים",
-      "backToProjects": "כל הפרויקטים",
-      "status": "סטטוס הפרויקט",
-      "progress": "שלבים שהושלמו",
-      "openBlockers": "חסמים פתוחים",
-      "pendingApprovals": "סקירות ממתינות",
-      "nextStep": "מה השלב הבא",
-      "nextStepEmpty": "השלב הבא עדיין לא הוגדר.",
-      "editOverview": "עריכת הסיכום",
-      "summary": "סיכום הפרויקט",
-      "milestones": "שלבי העבודה",
-      "pending": "ממתין",
-      "inProgress": "בעבודה",
-      "completed": "הושלם",
-      "newMilestone": "שלב עבודה חדש",
-      "blockers": "חסמים ותלויות",
-      "noBlockers": "אין חסמים מדווחים.",
-      "agency": "CartShift",
-      "vendor": "ספק חיצוני",
-      "responsibility": "אחריות",
-      "reopen": "פתיחה מחדש",
-      "resolve": "סימון כטופל",
-      "newBlocker": "תיאור החסם",
-      "reviewCenter": "בדיקות ואישורים",
-      "reviewHelp": "אפשר לאשר כל תוצר בנפרד או לבקש תיקון.",
-      "noDeliverables": "עדיין לא נשלחו תוצרים לבדיקה.",
-      "revision": "גרסה {number}",
-      "approved": "מאושר",
-      "changesRequested": "התבקשו שינויים",
-      "awaitingReview": "ממתין לבדיקה",
-      "reviewSaved": "המשוב נשמר",
-      "openPreview": "פתיחת תצוגה מקדימה",
-      "reviewComment": "הערות או שינויים נדרשים",
-      "approve": "אישור",
-      "requestChanges": "בקשת שינוי",
-      "newRevision": "פרסום גרסה חדשה",
-      "previewUrl": "קישור לתצוגה מקדימה (https://…)",
-      "newDeliverable": "שם התוצר",
-      "invalidUrl": "יש להזין כתובת http או https תקינה.",
-      "clientInputs": "חומרים והרשאות",
-      "noInputs": "אין חומרים ממתינים.",
-      "newInput": "הוספת חומר או הרשאה נדרשים",
-      "markReceived": "סימון כהתקבל",
-      "launchReadiness": "מוכנות לעלייה לאוויר",
-      "launchReady": "כל הבדיקות הנדרשות הושלמו",
-      "launchNotReady": "עדיין לא מוכן לעלייה לאוויר",
-      "launchExplanation": "כדי לעלות לאוויר יש לסגור חסמים, להשלים חומרים ובדיקות ולאשר את התוצרים העדכניים.",
-      "markPassed": "סימון כנבדק",
-      "newLaunchCheck": "בדיקה חדשה להשקה",
-      "scopeAndTime": "היקף עבודה ושעות",
-      "approvedBudget": "תקציב משוער לפני מע״מ",
-      "loggedHours": "שעות שדווחו",
-      "invalidScope": "נא לבדוק את נתוני השעות והתקציב.",
-      "minHours": "מינימום שעות משוער",
-      "maxHours": "מקסימום שעות משוער",
-      "hourlyRate": "תעריף לשעה",
-      "currency": "מטבע",
-      "saveScope": "שמירת מסגרת",
-      "invalidHours": "יש להזין מספר שעות תקין.",
-      "logWork": "דיווח שעות",
-      "hours": "שעות",
-      "workNote": "מה בוצע?",
-      "workEntry": "דיווח עבודה",
-      "changeRequests": "שינויים בהיקף",
-      "changeRequestsHint": "עבודה נוספת מוצעת בנפרד ודורשת אישור לפני ביצוע.",
-      "noChanges": "אין בקשות להרחבת העבודה.",
-      "proposed": "מוצע",
-      "declined": "נדחה",
-      "changeHours": "הערכת שעות נוספות",
-      "changeDescription": "תיאור התוספת",
-      "newChange": "שם בקשת השינוי",
-      "linkedRequests": "קריאות שירות קשורות",
-      "noLinkedRequests": "אין קריאות שירות מקושרות.",
-      "attachRequest": "בחירת קריאה לא משויכת",
-      "attach": "קישור",
-      "unlink": "ניתוק",
-      "clientUpdates": "עדכונים ללקוח",
-      "updatesHelp": "עדכונים ידידותיים ללקוח. אפשר להעתיק למייל, והמערכת לא שולחת הודעות אוטומטית.",
-      "newUpdate": "כתיבת עדכון התקדמות ללקוח…",
-      "publishUpdate": "פרסום עדכון",
-      "noUpdates": "עדיין אין עדכונים.",
-      "copyUpdate": "העתקת עדכון",
-      "copied": "הועתק",
-      "viewAll": "כל הפרויקטים",
-      "nextAction": "מה הפעולה הבאה",
-      "awaitingApproval": "ממתין לאישור הרחבת העבודה",
-      "approveScope": "אישור תוספת העבודה",
-      "prepareUpdateDraft": "הכנת טיוטת עדכון"
     }
   },
   "proposal": {
@@ -3839,6 +4105,183 @@
       "complete": "התשלום הושלם",
       "amount": "סכום לתשלום: {amount}",
       "unavailable": "התשלום המקוון אינו זמין כרגע. יש ליצור קשר עם הסוכנות לקבלת סיוע."
+    },
+    "details": {
+      "objective": "מטרת העבודה",
+      "deliverable": "תוצר",
+      "itemHours": "הערכת זמן לסעיף: {min}–{max} שעות",
+      "deliverables": "מה מקבלים בסיום",
+      "requirements": "מה נדרש מהלקוח",
+      "required": "נדרש לפני התחלה",
+      "estimate": "הערכת עלות לפי שעות, לפני מע״מ",
+      "hours": "{min}–{max} שעות עבודה",
+      "cap": "מסגרת החיוב המרבית שאושרה לפני מע״מ: {amount}",
+      "schedule": "לוח זמנים",
+      "businessDays": "{min}–{max} ימי עסקים",
+      "after": "הספירה מתחילה לאחר",
+      "conditions": "הנחות והחרגות",
+      "assumptions": "הנחות העבודה",
+      "exclusions": "מה לא כלול",
+      "paymentTerms": "תנאי תשלום",
+      "priceBreakdown": "פירוט התמחור",
+      "print": "הדפסה / שמירה כ-PDF",
+      "version": "גרסה {number}",
+      "feedback": "יש שאלה או בקשה לשינוי?",
+      "feedbackMessage": "מה תרצו לשנות או לשאול?",
+      "feedbackSubmit": "שליחת בקשה",
+      "feedbackSent": "בקשתכם התקבלה. נעדכן את ההצעה ונשלח גרסה חדשה.",
+      "feedbackName": "שם מלא",
+      "downloadPdf": "הורדת PDF"
+    }
+  },
+  "storeReview": {
+    "badge": "סקירה אישית לחנות",
+    "title": "החנות שלכם יכולה לעבוד טוב יותר.",
+    "titleHighlight": "בואו נגלה איך.",
+    "subtitle": "מומחה מצוות CartShift יבחן את החנות שלכם, יזהה הזדמנויות אמיתיות לשיפור ויעזור לכם להבין מה כדאי לעשות קודם. בלי ציון אוטומטי גנרי ובלי התחייבות.",
+    "formTitle": "בקשת סקירה מקצועית בחינם",
+    "formDescription": "ספרו לנו איפה כדאי להסתכל. אין צורך בחשבון או בגישה ל־Shopify.",
+    "name": "שם מלא",
+    "namePlaceholder": "איך קוראים לכם?",
+    "email": "כתובת אימייל",
+    "emailPlaceholder": "you@company.com",
+    "storeUrl": "כתובת החנות",
+    "storeUrlPlaceholder": "https://your-store.com",
+    "focusLabel": "מה הכי חשוב לכם לשפר?",
+    "focus": {
+      "conversion": "יותר מכירות",
+      "speed": "מהירות",
+      "seo": "SEO",
+      "trust": "אמון לקוחות",
+      "checkout": "עגלה ותשלום"
+    },
+    "notes": "יש משהו נוסף שחשוב שנדע? (לא חובה)",
+    "notesPlaceholder": "מה האתגר המרכזי של החנות כרגע?",
+    "optional": "לא חובה",
+    "marketing": "אשמח לקבל מדי פעם טיפים מ־CartShift. ההרשמה לא חובה.",
+    "privacy": "נשתמש בפרטים שלכם לצורך בחינת הבקשה ויצירת קשר לגביה בלבד. דיוור שיווקי הוא בחירה נפרדת. קראו את מדיניות הפרטיות שלנו.",
+    "privacyLink": "מדיניות הפרטיות",
+    "submit": "אני רוצה סקירה מקצועית בחינם",
+    "submitting": "שולחים את הבקשה…",
+    "successTitle": "הבקשה שלכם התקבלה!",
+    "successText": "קיבלנו את פרטי החנות. נבחן את הבקשה ונחזור אליכם במייל לגבי המשך התהליך. לא נוצר דוח אוטומטי ברגע זה.",
+    "successReference": "מספר בקשה",
+    "errorTitle": "לא הצלחנו לשלוח את הבקשה.",
+    "errors": {
+      "INVALID_INPUT": "בדקו את הפרטים שהזנתם ונסו שוב.",
+      "INVALID_STORE_URL": "צריך להזין כתובת חנות ציבורית, למשל https://your-store.com.",
+      "SECURITY_CHECK_FAILED": "אימות האבטחה נכשל. רעננו את הדף ונסו שוב.",
+      "INTAKE_PAUSED": "כרגע אנחנו לא מקבלים בקשות סקירה חדשות. כדאי לחזור ולבדוק בהמשך.",
+      "SERVICE_UNAVAILABLE": "השירות אינו זמין כרגע. נסו שוב מאוחר יותר.",
+      "SAVE_FAILED": "לא הצלחנו לשמור את הבקשה. נסו שוב.",
+      "ORIGIN_NOT_ALLOWED": "לא הצלחנו לאמת את הבקשה.",
+      "GENERIC": "משהו השתבש. נסו שוב.",
+      "RATE_LIMIT": "נשלחו יותר מדי בקשות מהחיבור הזה. נסו שוב מאוחר יותר."
+    },
+    "whatTitle": "מה נבדוק בחנות?",
+    "whatDescription": "סקירה ממוקדת של האזורים שמשפיעים על חוויית הקנייה והאמון באתר.",
+    "areas": {
+      "ux": "מובייל וחוויית משתמש",
+      "product": "דפי מוצר והצגת מוצרים",
+      "checkout": "תהליך קנייה ותשלום",
+      "seo": "SEO ונראות בחיפוש",
+      "trust": "אמון וביטחון בקנייה",
+      "performance": "סימני ביצועים ומהירות"
+    },
+    "deliverTitle": "סקירה שאפשר באמת לעבוד איתה",
+    "deliverDescription": "נתמקד בהזדמנויות החשובות ביותר, במקום להציף אתכם בציונים אוטומטיים.",
+    "deliverables": {
+      "findings": "3–5 ממצאים לפי סדר עדיפות",
+      "evidence": "דוגמאות אמיתיות מהחנות",
+      "roadmap": "המלצות מעשיות להמשך",
+      "proposal": "אפשרות להצעת עבודה מסודרת"
+    },
+    "howTitle": "פשוט, אישי ושקוף",
+    "steps": {
+      "request": {
+        "title": "מספרים לנו על החנות",
+        "description": "משאירים קישור לחנות ומתארים בקצרה מה תרצו לשפר."
+      },
+      "review": {
+        "title": "אנחנו בודקים בעצמנו",
+        "description": "מומחה של CartShift עובר על המסלולים הציבוריים בחנות ומוודא את הממצאים."
+      },
+      "next": {
+        "title": "מקבלים כיוון ברור",
+        "description": "נחזור אליכם עם תובנות לפי סדר עדיפות ואפשרות לעבוד איתנו על הפתרונות."
+      }
+    },
+    "finePrint": "הסקירה הראשונית הממוקדת היא בחינם. זו אינה בדיקת אבטחה, ייעוץ משפטי, אישור עמידה בתקני נגישות או סקירה ממצה של כל עמוד באתר. כל עבודה עמוקה יותר תסוכם בנפרד.",
+    "faqTitle": "שאלות נפוצות",
+    "faq": {
+      "one": {
+        "q": "הסקירה באמת בחינם?",
+        "a": "כן. הסקירה הראשונית והמסקנות המרכזיות ללא עלות וללא התחייבות לעבוד איתנו."
+      },
+      "two": {
+        "q": "צריך לתת לכם גישה לחנות?",
+        "a": "לא. נתחיל מעמודים ציבוריים. אם יהיה צורך בבדיקה נוספת, נסביר ונבקש אישור מראש."
+      },
+      "three": {
+        "q": "מתי תחזרו אליי?",
+        "a": "נחזור במייל לאחר שנבחן את הבקשה. הזמינות תלויה בעומס הסקירות, ולא נבטיח דוח לפני שהוכן ונשלח בפועל."
+      },
+      "four": {
+        "q": "אתם עובדים רק עם Shopify?",
+        "a": "Shopify היא ההתמחות המרכזית שלנו, אבל במקרים מתאימים נוכל לבדוק גם חנויות בפלטפורמות אחרות."
+      }
+    },
+    "ctaShort": "סקירה חינם",
+    "trustBadges": [
+      "בדיקה אנושית",
+      "ללא התחייבות",
+      "ללא עלות"
+    ],
+    "workLink": "לפרויקטים שלנו",
+    "scopeComparison": {
+      "title": "מה ההבדל בין סקירה חינמית לאודיט בתשלום?",
+      "intro": "הסקירה בחינם היא היכרות ממוקדת עם מסלול הקנייה הציבורי. אודיט בתשלום הוא עבודה מעמיקה ונפרדת, עם היקף ותוצרים שמוסכמים מראש.",
+      "free": {
+        "title": "סקירה ראשונית בחינם",
+        "description": "בדיקה ממוקדת של עמודי חנות ציבוריים, 3–5 ממצאים מתועדפים והמלצות לצעדים הבאים. ללא צורך בגישה לניהול החנות."
+      },
+      "storeAudit": {
+        "title": "אודיט חנות מקיף בתשלום",
+        "description": "בחינה רחבה יותר של החנות עם מפת פעולה מפורטת, בדיקות עומק ופגישת מעבר על הממצאים, בהתאם להצעה שתאושר."
+      },
+      "seoAudit": {
+        "title": "אודיט SEO בתשלום",
+        "description": "בדיקה ממוקדת בנראות אורגנית, אינדוקס ותשתית טכנית, עם ממצאים כתובים, נקודת מוצא ומפת דרכים ל־SEO."
+      },
+      "note": "בדיקות נוספות, יישום בפועל וגישה למידע שאינו ציבורי יתבצעו רק במסגרת היקף עבודה מוסכם.",
+      "seoLink": "לאפשרויות אודיט SEO"
+    },
+    "sample": {
+      "eyebrow": "כך נראה פלט הסקירה",
+      "title": "דוגמה לממצאים שאפשר לפעול לפיהם",
+      "description": "בסקירה אמיתית נציג בעיה שנצפתה בחנות שלכם, למה היא חשובה ומה מומלץ לעשות. אלה תרחישים לדוגמה בלבד, ולא תוצאות של חנות שנבדקה.",
+      "actionLabel": "מה כדאי לבדוק:",
+      "disclaimer": "להמחשה בלבד: אין כאן ממצא מאומת, הבטחת תוצאה או מדידה של חנות ספציפית.",
+      "findings": {
+        "product": {
+          "area": "דפי מוצר",
+          "title": "בחירת אפשרויות מוצר",
+          "observation": "לדוגמה: כשלקוח לא מבין איזו מידה או וריאציה נבחרה, הוא עלול לעצור לפני ההוספה לסל.",
+          "action": "לבדוק מצבי בחירה, זמינות והסבר ליד כפתור ההוספה לסל."
+        },
+        "mobile": {
+          "area": "מובייל",
+          "title": "נראות הפעולה המרכזית",
+          "observation": "לדוגמה: אם לקוח צריך לגלול רחוק כדי למצוא את הפעולה הבאה, מסלול הקנייה עלול להיות פחות ברור.",
+          "action": "לבחון את המסלול במסכים קטנים ולתעד היכן יש חיכוך."
+        },
+        "seo": {
+          "area": "SEO טכני",
+          "title": "בהירות וכיסוי של עמודים",
+          "observation": "לדוגמה: כותרות דומות מדי בעמודי מוצרים עשויות להקשות על הבנת ההבדל ביניהם בתוצאות החיפוש.",
+          "action": "לבדוק כותרות, כתובות קנוניות ואינדוקס על דוגמאות אמיתיות."
+        }
+      }
     }
   },
   "marketing": {
@@ -3864,17 +4307,17 @@
     }
   },
   "hero": {
-    "tag": "מומחי שופיפיי, וורדפרס ואפליקציות ווב שמביאים תוצאות",
-    "titleLine1": "אתרים וחנויות",
-    "titleLine2": "שמייצרים מכירות",
-    "description": "בלי כאבי ראש טכניים. אנחנו מעצבים ובונים חנויות שופיפיי, אתרי וורדפרס ואפליקציות ווב שמניעים מבקרים לפעולה: לקנות, להשאיר פרטים או ליצור קשר. וממשיכים לשפר גם אחרי ההשקה.",
-    "primaryCta": "קבלו ייעוץ חינם",
+    "tag": "פיתוח Shopify ושיפור חנויות פעילות",
+    "titleLine1": "חנות Shopify",
+    "titleLine2": "שעובדת טוב יותר",
+    "description": "דפי מוצר שלא ממירים? חנות איטית? תהליכי מלאי שדורשים טיפול ידני? אנחנו בודקים מה מעכב את החנות, מתעדפים פתרונות ומיישמים שיפורים ממוקדים — בלי עבודה מיותרת.",
+    "primaryCta": "קבעו שיחת היכרות",
     "secondaryCta": "לתיק העבודות",
-    "analyzerCta": "ניתוח חנות חינם",
+    "analyzerCta": "סקירה מקצועית בחינם",
     "scrollIndicator": "גללו למטה",
     "intro": {
-      "title": "השותף שלכם לפיתוח מסחר אלקטרוני",
-      "mission": "המשימה שלנו",
+      "title": "פיתוח Shopify מתוך הבנה עסקית",
+      "mission": "קודם מבינים, אחר כך מפתחים",
       "features": {
         "shopify": {
           "label": "מומחי שופיפיי",
@@ -3886,13 +4329,13 @@
         },
         "conversion": {
           "label": "מיקוד בהמרות",
-          "desc": "כל החלטה עיצובית מגובה בנתונים והתנהגות משתמשים."
+          "desc": "תעדוף המבוסס על מסלולי קנייה שנבדקו ועל נתונים זמינים."
         }
       },
       "paragraphs": [
-        "CartShift Studio היא סוכנות פיתוח מסחר אלקטרוני מתמחה שמשנה עסקים אונליין באמצעות פתרונות שופיפיי ווורדפרס מקצועיים. עם שנים של ניסיון בבניית חנויות ממירות ואתרי תוכן, אנחנו עוזרים לעסקים להשיק, לייעל ולשדרג את הנוכחות הדיגיטלית שלהם.",
-        "בין אם אתם משיקים את חנות השופיפיי הראשונה, עוברים מפלטפורמה אחרת, או צריכים אתר וורדפרס מותאם אישית, אנחנו משלבים מומחיות טכנית עם הבנה עמוקה של מה מניע המרות וצמיחה. הגישה שלנו פשוטה: אנחנו מקשיבים למטרות שלכם, בונים פתרונות שעובדים, ונשארים כדי לעזור לכם להשתפר.",
-        "אנחנו מתמחים בפיתוח שופיפיי לחנויות שצריכות פיצ׳רים מותאמים, אופטימיזציית ביצועים ותמיכה שוטפת. לעסקים ממוקדי תוכן, פלטפורמות חדשות ואתרים מותאמים אישית, אנחנו מנצלים את וורדפרס ליצירת אתרים מהירים, מאובטחים וקלים לניהול שמדורגים טוב בגוגל. כל פרויקט מותאם לצרכים שלכם, עם קוד נקי, עיצוב מחושב ומיקוד בתוצאות שחשובות לעסק."
+        "לא כל בעיה בחנות מצריכה עיצוב מחדש או עוד אפליקציה. לפעמים צריך לדייק דף מוצר; לפעמים לפתור אינטגרציה שמקשה על הצוות. מתחילים במצב הקיים ובמה שחשוב לעסק.",
+        "אנחנו בוחנים מסלולי קנייה, נתונים זמינים ותהליכים טכניים. מסבירים אפשרויות, מגבלות וסדר עדיפות לפני שסוגרים היקף עבודה.",
+        "ההתמחות שלנו היא Shopify: תבניות, חוויית קנייה, SEO טכני, B2B ואינטגרציות. כשזה מתאים, אנחנו מפתחים גם אתרי WordPress ופתרונות Web."
       ]
     },
     "platforms": {
@@ -3907,9 +4350,9 @@
   },
   "heroForm": {
     "title": "שיחת ייעוץ ללא עלות",
-    "subtitle": "מלאו כמה פרטים על הפרויקט ונחזור אליכם תוך 24 שעות.",
+    "subtitle": "ספרו לנו על הפרויקט ונחזור אליכם באופן אישי, בהתאם לזמינות.",
     "successTitle": "תודה!",
-    "successText": "נחזור אליכם תוך 24 שעות.",
+    "successText": "קיבלנו את הבקשה שלכם. נחזור אליכם בהתאם לזמינות.",
     "fields": {
       "name": "שם מלא",
       "namePlaceholder": "השם שלך",
@@ -3934,35 +4377,37 @@
   "about": {
     "hero": {
       "title": "אודות CartShift Studio",
-      "subtitle": "מומחיות טכנולוגית. חיבור אנושי.",
+      "subtitle": "חשיבה מוצרית. עומק טכני. עבודה אנושית.",
       "badge": "הסיפור שלנו"
     },
     "story": {
       "title": "הסיפור שלנו",
       "content": [
-        "זה התחיל מרעיון פשוט: לבנות אתרים שנראים פרימיום ומתפקדים כמו מכונה משומנת. אחד מאיתנו אובססיבי לקוד נקי. השני אובססיבי לחוויית לקוח. ביחד אנחנו מחברים את שני העולמות.",
-        "אנחנו משלבים עומק טכני עם תהליך עבודה שיתופי. התוצאה: פחות הפתעות, החלטות מהירות יותר, והשקה שכיף לעבור.",
-        "אין אצלנו תבניות ״אחד מתאים לכולם״. קודם מקשיבים, אחר כך בונים את מה שהעסק באמת צריך, וממשיכים לשפר ככל שאתם גדלים."
+        "CartShift Studio הוא סטודיו קטן למוצר, מסחר ופיתוח Web שנבנה סביב רעיון פשוט: העבודה הדיגיטלית הטובה ביותר נוצרת כשחשיבה עסקית, החלטות מוצר והביצוע הטכני נשארים קרובים זה לזה.",
+        "יותם מביא יותר מעשור של הנדסת תוכנה ומערכות פרודקשן. עדי מחברת פיתוח עם אסטרטגיה עסקית, ניהול לקוחות והבנה של קהל. יחד אנחנו לוקחים בעיה מהקשר עסקי ועד מוצר שעובד באמת.",
+        "אנחנו מקשיבים קודם, מגדירים את הבעיה האמיתית, ואז בונים את הדבר הנכון בצורה נקייה, שקופה וניתנת להמשך."
       ]
     },
     "team": {
       "title": "מי אנחנו",
-      "subtitle": "הכירו את הצוות מאחורי CartShift Studio",
-      "expertiseLabel": "תחומי התמחות:",
+      "subtitle": "האנשים שמאחורי CartShift Studio",
+      "expertiseLabel": "תחומי חוזקה",
       "members": [
-        {
-          "name": "עדי זלטר",
-          "role": "אסטרטגית עסקית ומפתחת אתרים",
-          "bio": "עם רקע בתעשיית המוזיקה וחיי הלילה, אני מביאה פרספקטיבה עסקית ייחודית לפיתוח אתרים. אני מתמקדת ביצירת אתרי וורדפרס מקצועיים שעוזרים לעסקים לצמוח ולהתבלט. אני מאמינה שאתר נהדר הוא יותר מסתם קוד - הוא כלי עסקי אסטרטגי. המעבר שלי מעולם חיי הלילה לפיתוח אתרים מקצועי העניק לי הבנה עמוקה של מעורבות קהל והחשיבות של חוויה דיגיטלית חלקה.",
-          "expertise": "אסטרטגיה עסקית, פיתוח וורדפרס, ניהול פרויקטים, קשרי לקוחות, צמיחה דיגיטלית"
-        },
         {
           "name": "יותם פרג'י",
           "role": "Co-Founder & Senior Product Engineer",
           "bio": "Senior Product Engineer בברלין עם יותר מ-10 שנות ניסיון בתוכנה לפרודקשן. אני עובד על מוצרים שבהם צריך לחבר החלטות מוצריות לעומק טכני, כולל Full-Stack, מסחר, APIs, אינטגרציות, דאטה, cloud ו-AI. ב-CartShift אני מביא את אותו סטנדרט של ownership מקצה לקצה גם לעבודה עם לקוחות וגם למוצרים שאנחנו בונים בעצמנו.",
           "expertise": "Product Engineering, Full-Stack, Shopify, APIs & Integrations, AI-assisted Products, Performance & Reliability"
+        },
+        {
+          "name": "עדי זלטר",
+          "role": "Co-Founder · Business Strategy & Web Development",
+          "bio": "עדי מחברת בין פיתוח לבין הצד העסקי של כל פרויקט. הרקע שלה במוזיקה ובחיי הלילה חידד אצלה הבנה של קהל, חוויה ותקשורת, והיום היא מביאה את זה לבניית אתרי WordPress, ניהול פרויקטים ועבודה ישירה עם לקוחות. היא דואגת שהמוצר לא רק יעבוד, אלא גם יהיה ברור, שימושי ומחובר למטרה העסקית שלו.",
+          "expertise": "Business Strategy, WordPress Development, Project Management, Client Relations, Audience Experience, Digital Growth"
         }
-      ]
+      ],
+      "portfolioLabel": "הפורטפוליו של יותם",
+      "cvLabel": "קורות החיים של יותם"
     },
     "values": {
       "title": "הערכים שלנו",
@@ -3996,17 +4441,17 @@
       ]
     },
     "cta": {
-      "title": "בואו נבנה משהו",
-      "titleSpan": "יוצא מן הכלל",
-      "description": "יש לכם רעיון (או ערימה של הערות)? נעזור להפוך את זה לאתר שמוכר.",
+      "title": "יש לכם משהו ששווה",
+      "titleSpan": "לבנות נכון?",
+      "description": "חנות, אתר, מערכת פנימית או רעיון שעדיין לא מסודר. נעזור להגדיר את הבעיה, לבחור את היקף העבודה הנכון ולהביא אותה לפרודקשן.",
       "button": "דברו איתנו"
     }
   },
   "shopify": {
     "hero": {
-      "title": "מומחי שופיפיי",
-      "subtitle": "למכור יותר. בפחות מאמץ.",
-      "description": "להשיק, לשדרג או לבצע אופטימיזציה לחנות שופיפיי עם שותף שממוקד בהמרות וביצועים.",
+      "title": "פיתוח ושיפור חנויות Shopify",
+      "subtitle": "פותרים את החיכוך בקנייה ובתפעול",
+      "description": "דפי מוצר, SEO טכני, מלאי, B2B ואינטגרציות. קודם מאבחנים, אחר כך משפרים.",
       "badge": "שותפים לצמיחה בשופיפיי"
     },
     "services": {
@@ -4076,7 +4521,7 @@
         },
         {
           "title": "עיצוב ופיתוח",
-          "description": "הצוות בונה את החנות עם מיקוד באופטימיזציית המרות וביצועים. יוצרים תבניות מותאמות או מתאימים קיימות למותג, מיישמים את כל הפיצ׳רים הנדרשים, משלבים שערי תשלום ופתרונות משלוחים, ומוודאים התאמה למובייל. לאורך הפיתוח תראו דמואים קבועים ותוכלו לספק משוב."
+          "description": "אנחנו בונים את החנות עם מיקוד באופטימיזציית המרות וביצועים. יוצרים תבניות מותאמות או מתאימים קיימות למותג, מיישמים את כל הפיצ׳רים הנדרשים, משלבים שערי תשלום ופתרונות משלוחים, ומוודאים התאמה למובייל. לאורך הפיתוח תראו דמואים קבועים ותוכלו לספק משוב."
         },
         {
           "title": "בדיקה ואופטימיזציה",
@@ -4104,7 +4549,7 @@
         },
         {
           "question": "כמה זמן לוקח להקים חנות שופיפיי?",
-          "answer": "הזמן תלוי במורכבות הדרישות. הקמה בסיסית לוקחת בדרך כלל 1-2 שבועות, בעוד חנות מותאמת עם פיצ׳רים מתקדמים יכולה לקחת 4-8 שבועות. נספק לוח זמנים מפורט בייעוץ הראשוני בהתאם לצרכים הספציפיים."
+          "answer": "משך העבודה תלוי במצב החנות, במורכבות הפיתוח, בגישות הנדרשות ובתהליכי הבדיקה והאישור. אחרי שיחת היכרות והבנת הצרכים נספק אומדן ושלבי עבודה מסודרים."
         },
         {
           "question": "אפשר להעביר את החנות הקיימת שלי לשופיפיי?",
@@ -4112,11 +4557,11 @@
         },
         {
           "question": "אתם מספקים תמיכה שוטפת אחרי שהחנות עולה לאוויר?",
-          "answer": "בהחלט. אנחנו מציעים חבילות תמיכה ותחזוקה כדי להבטיח שהחנות ממשיכה לבצע בצורה אופטימלית. זה כולל עדכונים שוטפים, ניטור אבטחה, אופטימיזציית ביצועים, תיקוני באגים והוספת פיצ׳רים ככל שהעסק גדל."
+          "answer": "אפשר לסכם תחזוקה ושיפורים שוטפים לפי הצורך: תיקונים, פיצ׳רים, ביצועים ואינטגרציות. היקף השירות וזמני המענה יוגדרו בהסכם העבודה."
         },
         {
           "question": "כמה עולה פיתוח שופיפיי?",
-          "answer": "המחיר משתנה בהתאם להיקף הפרויקט והדרישות. אנחנו מספקים הצעות מחיר מותאמות לצרכים הספציפיים ולא חבילות קבועות. בייעוץ החינמי נדון במטרות ונספק הצעת מחיר שקופה שמביאה ROI מקסימלי להשקעה."
+          "answer": "העלות תלויה בהיקף, במצב הקוד, במספר האינטגרציות ובבדיקות הנדרשות. לאחר הבנת הדרישות נציג הצעת עבודה שמפרידה בין מה שחייבים לתקן לבין שיפורים אופציונליים."
         },
         {
           "question": "אפשר להתאים תבניות שופיפיי?",
@@ -4128,24 +4573,51 @@
         },
         {
           "question": "אילו שערי תשלום אפשר לשלב?",
-          "answer": "אנחנו יכולים לשלב את כל שערי התשלום העיקריים הנתמכים בשופיפיי: Shopify Payments, PayPal, Stripe, Authorize.net ועוד. נעזור לבחור את פתרון התשלום הטוב ביותר ונטפל באינטגרציה המלאה."
+          "answer": "נבחן אילו פתרונות תשלום זמינים ונתמכים בחנות ובמדינת הפעילות שלכם. בהתאם למגבלות Shopify והספק נוכל לסייע בהגדרה ובבדיקות."
         },
         {
           "question": "אפשר לבנות אפליקציות שופיפיי מותאמות?",
-          "answer": "כן, אנחנו מפתחים אפליקציות שופיפיי מותאמות להוספת פונקציונליות ייחודית. בין אם צריך פיצ׳רי checkout מותאמים, כלי ניהול מלאי, או אינטגרציות עם שירותי צד שלישי, אנחנו בונים פתרונות שעונים על הצרכים העסקיים הספציפיים."
+          "answer": "כאשר תכונה אינה ניתנת למימוש נכון בתבנית או באפליקציה קיימת, נוכל לאפיין פתרון מותאם, כולל אפליקציות ואינטגרציות לפי היכולות וההגבלות של Shopify והתוכנית שלכם."
         },
         {
           "question": "איך מתחילים עם שירותי פיתוח השופיפיי?",
           "answer": "להתחיל זה קל! פשוט צרו קשר דרך הטופס או קבעו ייעוץ חינמי. נדון בדרישות הפרויקט, נענה על כל שאלה, ונספק הצעה מפורטת. אין התחייבות ואנחנו כאן לעזור לכם להצליח."
         }
       ]
+    },
+    "editorial": {
+      "seoFocusAreas": [
+        {
+          "title": "אודיט Shopify SEO ממוקד",
+          "description": "בודקים אינדוקס, קנוניקל, היררכיית תוכן, כוונת חיפוש וקישורים פנימיים כדי לזהות חסמים והזדמנויות."
+        },
+        {
+          "title": "מהירות ו־Core Web Vitals",
+          "description": "מאבחנים LCP, CLS, JavaScript מיותר, מדיה כבדה והשפעות של אפליקציות, ומתעדפים תיקונים שמועילים לחוויית הקנייה."
+        },
+        {
+          "title": "מיגרציה וצמיחה בתכנון זהיר",
+          "description": "ממפים נכסי SEO, כתובות וקישורים חשובים לפני מעבר פלטפורמה או מבנה אתר כדי לצמצם סיכוני ירידה בחשיפה."
+        }
+      ],
+      "partnerReasons": [
+        "כלים אוטומטיים נותנים כיוונים. אנחנו מחברים בין SEO, חוויית משתמש, ביצועים ומטרות העסק לפי מה שאפשר לבדוק בחנות.",
+        "במקום רשימת תיקונים אינסופית, בונים סדר עדיפויות לפי השפעה צפויה, מאמץ וסיכון — ואז בודקים את התוצאה.",
+        "הצוות שבודק יכול גם לתכנן וליישם. אין צורך להעביר המלצות בין יועץ למפתח בלי הקשר."
+      ],
+      "localTrust": {
+        "title": "עובדים בעברית ובאנגלית",
+        "description": "מכירים חנויות ישראליות ופעילות גלובלית, ויכולים להתאים מסרים, תוכן ותהליכי עבודה לשוק הרלוונטי.",
+        "primary": "שיחת ייעוץ על Shopify",
+        "secondary": "סקירת חנות ראשונית בחינם"
+      }
     }
   },
   "wordpress": {
     "hero": {
-      "title": "וורדפרס בקלות",
-      "subtitle": "אתרים מהירים, מאובטחים וקלים לניהול",
-      "description": "אנחנו מעצבים ומפתחים אתרי וורדפרס שנטענים מהר, מדורגים טוב בגוגל, ונשארים קלים לעדכון.",
+      "title": "WordPress שמתאים לעסק",
+      "subtitle": "אתרי תוכן, אתרים עסקיים ופורטלים",
+      "description": "אתרי WordPress שקל לערוך ולתחזק, עם התאמות תוכן, ביצועים ו־SEO טכני. לפיתוח חנויות אונליין אנחנו מתמקדים ב־Shopify.",
       "badge": "מומחי פיתוח אתרים"
     },
     "services": {
@@ -4166,7 +4638,7 @@
         },
         {
           "title": "ניהול תוכן",
-          "description": "מערכות ניהול תוכן מותאמות, פלטפורמות חדשות, ותהליכי עריכה המותאמים לצרכים שלכם."
+          "description": "סוגי תוכן, אתרי חדשות ותהליכי עריכה שמתאימים לצוות שלכם."
         },
         {
           "title": "מהירות ואבטחה",
@@ -4210,7 +4682,7 @@
         },
         {
           "title": "עיצוב ופיתוח",
-          "description": "הצוות יוצר תבניות וורדפרס מותאמות למותג, או מתאים קיימות לחזון שלכם. מפתחים סוגי פוסטים מותאמים, טקסונומיות, וזרימות ניהול תוכן שמקלות על הצוות לפרסם ולנהל תוכן. מיישמים את כל הפיצ׳רים הנדרשים, מוודאים עיצוב רספונסיבי, ומייעלים לביצועים ו-SEO מהיסוד."
+          "description": "אנחנו יוצרים תבניות וורדפרס מותאמות למותג, או מתאים קיימות לחזון שלכם. מפתחים סוגי פוסטים מותאמים, טקסונומיות, וזרימות ניהול תוכן שמקלות על הצוות לפרסם ולנהל תוכן. מיישמים את כל הפיצ׳רים הנדרשים, מוודאים עיצוב רספונסיבי, ומייעלים לביצועים ו-SEO מהיסוד."
         },
         {
           "title": "העברת תוכן והגדרה",
@@ -4241,19 +4713,19 @@
       "items": [
         {
           "question": "אילו שירותי פיתוח וורדפרס אתם מציעים?",
-          "answer": "אנחנו מציעים שירותי פיתוח וורדפרס מקיפים לאתרי תוכן, פלטפורמות חדשות ואתרים מותאמים אישית: פיתוח תבניות מותאמות, התאמת תוספים, אופטימיזציית ביצועים, הקמת מערכות ניהול תוכן, שירותי העברה, אבטחת אתרים, ותחזוקה ותמיכה שוטפת."
+          "answer": "אנחנו מפתחים אתרי תוכן, אתרים עסקיים ופורטלים ב־WordPress, כולל התאמות תבניות ותוספים, SEO טכני, ביצועים ותחזוקה."
         },
         {
           "question": "אתם בונים אתרי מסחר אלקטרוני עם וורדפרס?",
-          "answer": "לא, אנחנו מתמחים בשופיפיי לחנויות מסחר אלקטרוני. וורדפרס אידיאלית לאתרי תוכן: פלטפורמות חדשות, בלוגים, אתרי תאגידים ומערכות ניהול תוכן מותאמות. לחנויות אונליין ממליצים על שופיפיי שמציעה פיצ׳רים טובים יותר למסחר אלקטרוני ואמינות."
+          "answer": "שירותי ה־WordPress שלנו מתמקדים באתרי תוכן, פורטלים ואתרים עסקיים. אנחנו לא מציעים כרגע פיתוח חנויות WooCommerce; עבור חנויות אונליין ההתמחות שלנו היא Shopify."
         },
         {
           "question": "כמה זמן לוקח לפתח אתר וורדפרס?",
-          "answer": "הזמן משתנה לפי מורכבות הפרויקט. אתר תוכן בסיסי לוקח בדרך כלל 2-3 שבועות, בעוד אתר מותאם עם פיצ׳רים מתקדמים יכול לקחת 6-10 שבועות. נספק לוח זמנים מפורט בייעוץ."
+          "answer": "משך הפיתוח תלוי בכמות התוכן, במורכבות התבניות והאינטגרציות ובתהליך האישורים. לאחר אפיון קצר נגדיר שלבים ולוח זמנים ריאלי."
         },
         {
           "question": "אפשר להעביר את האתר הקיים לוורדפרס?",
-          "answer": "כן, אנחנו מטפלים בהעברות וורדפרס מספקי אחסון שונים ויכולים לעזור באופטימיזציה של האתר במהלך ההעברה. מבטיחים שכל התוכן, המדיה וההגדרות מועברים בבטחה לסביבה החדשה."
+          "answer": "כן. אפשר לתכנן מעבר של אתר WordPress בין שרתים או לשדרג מבנה קיים. נבצע גיבוי, נבדוק תוכן, מדיה וכתובות, ונאמת את המעבר לפני מסירה."
         },
         {
           "question": "אתם מספקים אחסון ותחזוקה לוורדפרס?",
@@ -4261,7 +4733,7 @@
         },
         {
           "question": "כמה עולה פיתוח וורדפרס?",
-          "answer": "המחיר תלוי בדרישות הפרויקט. אנחנו מספקים הצעות מחיר מותאמות לצרכים הספציפיים ולא חבילות קבועות. בייעוץ החינמי נדון במטרות ונספק מחיר שקוף שמביא ערך מקסימלי."
+          "answer": "העלות משתנה לפי מספר העמודים, מורכבות התוכן, התבניות והאינטגרציות. נבחן את הדרישות ונציג הצעת מחיר והיקף עבודה לפני שמתחילים."
         },
         {
           "question": "אפשר להתאים תבניות וורדפרס?",
@@ -4269,11 +4741,11 @@
         },
         {
           "question": "אתם עוזרים עם אבטחת וורדפרס?",
-          "answer": "כן, אבטחה היא עדיפות עליונה. מיישמים שיטות עבודה מומלצות: תעודות SSL, תוספי אבטחה, עדכונים שוטפים, סריקת תוכנות זדוניות והמלצות אחסון מאובטח להגנה מפני איומים."
+          "answer": "אנחנו עוזרים בבדיקות תחזוקה ואבטחה: עדכוני WordPress ותוספים, בדיקות גיבוי, סקירת הגדרות והמלצות לאחסון. טיפול בפריצה פעילה או בדיקת חדירה מלאה דורשים שירות ייעודי נפרד."
         },
         {
           "question": "אילו סוגי אתרים הכי מתאימים לוורדפרס?",
-          "answer": "וורדפרס אידיאלית לאתרי תוכן: פלטפורמות חדשות, בלוגים, אתרי תאגידים, פורטפוליו, אתרי מנויים ומערכות ניהול תוכן מותאמות. לחנויות מסחר אלקטרוני ממליצים על שופיפיי לביצועים ופיצ׳רים טובים יותר."
+          "answer": "WordPress מתאימה במיוחד לאתרי תוכן, חדשות, אתרים עסקיים, תיקי עבודות ומערכות תוכן מותאמות. לפיתוח חנות אונליין אנחנו מציעים שירותי Shopify."
         },
         {
           "question": "איך מתחילים עם שירותי פיתוח הוורדפרס?",
@@ -4291,6 +4763,8 @@
     "content": {
       "featuredPosts": "מאמרים מובלטים",
       "searchPlaceholder": "חיפוש מאמרים...",
+      "searchLabel": "חיפוש מאמרים",
+      "sortLabel": "מיון מאמרים",
       "allCategories": "הכל",
       "articles": "מאמרים",
       "articles_singular": "מאמר",
@@ -4388,7 +4862,7 @@
       "request1": "עיצוב מחדש של דף הבית",
       "request2": "הוספת פילטרים למוצרים",
       "request3": "אופטימיזציית מהירות",
-      "liveUpdates": "עדכונים חיים"
+      "liveUpdates": "הדמיית ממשק לדוגמה"
     }
   },
   "storeAnalyzerTeaser": {
@@ -4418,49 +4892,49 @@
   },
   "blogPost": {
     "cta": {
-      "title": "צריכים עזרה עם ",
-      "titleSpan": "החנות שלכם?",
-      "description": "מאסטרטגיה דרך פיתוח ועד אופטימיזציה, אנחנו כאן. דברו איתנו לייעוץ חינם.",
-      "button": "דברו איתנו"
+      "title": "זה נשמע כמו בעיה ",
+      "titleSpan": "בחנות שלכם?",
+      "description": "סקירה מקצועית ממוקדת תעזור להבין את החיכוך ולבחור מה לשפר קודם.",
+      "button": "בקשו סקירה מקצועית"
     },
     "storeAnalyzerCta": {
-      "badge": "כלי חינמי",
-      "title": "רוצים לדעת איך החנות שלכם ",
-      "titleSpan": "מתפקדת?",
-      "description": "קבלו ניתוח חינמי מבוסס AI לחנות השופיפיי או האיקומרס שלכם. גלו בעיות נסתרות, צווארי בקבוק בביצועים וטיפים לשיפור ההמרות.",
-      "button": "נתחו את החנות שלי בחינם",
+      "badge": "סקירה אישית בחינם",
+      "title": "רוצים לדעת מה",
+      "titleSpan": "לשפר קודם בחנות?",
+      "description": "מומחה של CartShift יבחן את הבקשה ואת המסלולים הציבוריים בחנות ויחזור עם ממצאים מתועדפים. זו אינה בדיקה אוטומטית מיידית.",
+      "button": "סקירה מקצועית בחינם",
       "stats": {
-        "analyzed": "1,200+",
-        "analyzedLabel": "חנויות נותחו",
-        "avgTime": "< 2 דק׳",
-        "avgTimeLabel": "זמן ניתוח"
+        "analyzed": "3–5",
+        "analyzedLabel": "ממצאים מתועדפים",
+        "avgTime": "אישי",
+        "avgTimeLabel": "מענה בהתאם לזמינות"
       }
     },
     "contextualAnalyzer": {
       "speed": {
         "title": "האם טעינה איטית עולה לחנות בלקוחות?",
-        "description": "הריצו בדיקת מהירות ממוקדת אחרי יישום הרעיונות מהמאמר.",
-        "button": "בדיקת מהירות בחינם"
+        "description": "נבדוק סימני איטיות וחיכוך במובייל, ונמליץ במה כדאי להתמקד לפני שמשקיעים בעוד שיפור נקודתי.",
+        "button": "בקשו סקירה מקצועית"
       },
       "seo": {
         "title": "רוצים למצוא פערי SEO טכניים בחנות?",
-        "description": "בדקו חיפוש, מטא-דאטה, סכמה ותוכן בפחות משתי דקות.",
-        "button": "בדיקת SEO ממוקדת"
+        "description": "נבחן בעיות אפשריות באינדוקס, במבנה האתר ובתוכן של מוצרים וקולקציות — על בסיס מה שנגיש לציבור.",
+        "button": "בקשו סקירה מקצועית"
       },
       "conversion": {
         "title": "לא ברור מה חוסם עוד מכירות?",
-        "description": "מצאו את הזדמנויות ההמרה החזקות ביותר לפני שמשנים את כל החנות.",
-        "button": "מציאת פערי המרה"
+        "description": "נעבור על דפי מוצר ומסלולי רכישה כדי לזהות היכן לקוחות עלולים להיתקע לפני ההזמנה.",
+        "button": "בקשו סקירה מקצועית"
       },
       "trust": {
         "title": "האם הקונים רואים מספיק סיבות לסמוך על החנות?",
-        "description": "בדקו הוכחה, מדיניות, אבטחה וביטחון ברכישה.",
-        "button": "בדיקת אמון קונים"
+        "description": "נבחן האם פרטי המוצר, מדיניות החנות ואותות האמון נותנים לקונה מספיק מידע להחליט.",
+        "button": "בקשו סקירה מקצועית"
       },
       "checkout": {
         "title": "האם חיכוך בעגלה או בצ׳קאאוט מבזבז תנועה?",
-        "description": "בדקו את הדרך לתשלום לפני שמשקיעים עוד ברכישת טראפיק.",
-        "button": "בדיקת חיכוך בצ׳קאאוט"
+        "description": "נבדוק את העגלה ואת חלקי מסע הרכישה שזמינים לצפייה ציבורית, ונציף נקודות חיכוך אפשריות.",
+        "button": "בקשו סקירה מקצועית"
       }
     },
     "relatedServices": {
@@ -4489,15 +4963,15 @@
   },
   "contact": {
     "hero": {
-      "title": "צרו איתנו קשר",
-      "subtitle": "יש לכם פרויקט בראש? בואו נגרום לזה לקרות.",
-      "description": "ספרו לנו מה אתם בונים ונחזור אליכם תוך 24 שעות.",
+      "title": "ספרו לנו מה צריך לעבוד טוב יותר.",
+      "subtitle": "יש בעיה בחנות או פרויקט חדש?",
+      "description": "השאירו פרטים ונחזור אליכם בהתאם לזמינות ולאופי הבקשה.",
       "badge": "בואו נדבר"
     },
     "title": "פרטי התקשרות",
     "emailLabel": "אימייל",
-    "quickResponseTitle": "תגובה מהירה",
-    "quickResponseText": "בדרך כלל חוזרים תוך 24 שעות.",
+    "quickResponseTitle": "מענה אישי",
+    "quickResponseText": "אנחנו קוראים כל פנייה וחוזרים באופן אישי בהתאם לזמינות.",
     "scheduleTitle": "מעדיפים שיחה?",
     "scheduleText1": "נשמח לשיחת היכרות חינמית של 30 דקות לדבר על מטרות, היקף והצעדים הבאים.",
     "scheduleText2": "ציינו זאת בהודעה ונתאם זמן שנוח לכם.",
@@ -4534,7 +5008,7 @@
       "submitting": "שולח...",
       "privacy": "נשתמש במידע רק כדי לחזור אליכם.",
       "successTitle": "תודה!",
-      "successText": "קיבלנו! נחזור אליכם תוך 24 שעות.",
+      "successText": "קיבלנו את ההודעה. נחזור אליכם לאחר שנבחן את הפרטים.",
       "sendAnother": "שלחו הודעה נוספת"
     }
   },
@@ -4550,8 +5024,8 @@
       "quickLaunch": {
         "name": "השקה מהירה",
         "description": "העלו את חנות השופיפיי לאוויר מהר עם תשתית מוכחת.",
-        "price": "החל מ-$2,500",
-        "timeline": "1-2 שבועות",
+        "price": "מחיר בהתאם להצעה",
+        "timeline": "לוח זמנים לפי היקף",
         "features": [
           "הקמה והגדרת חנות שופיפיי",
           "בחירת תבנית והתאמה בסיסית",
@@ -4565,8 +5039,8 @@
       "growthUpgrade": {
         "name": "שדרוג צמיחה",
         "description": "מטבו את החנות הקיימת לביצועים והמרות טובים יותר.",
-        "price": "החל מ-$3,500",
-        "timeline": "2-4 שבועות",
+        "price": "מחיר בהתאם להצעה",
+        "timeline": "לוח זמנים לפי היקף",
         "popular": true,
         "features": [
           "אודיט מלא לאתר (מהירות, SEO, UX)",
@@ -4581,8 +5055,8 @@
       "customBuild": {
         "name": "בנייה מותאמת",
         "description": "פתרון מותאם לחלוטין סביב הצרכים הייחודיים שלכם.",
-        "price": "החל מ-$8,000",
-        "timeline": "4-8 שבועות",
+        "price": "מחיר בהתאם להצעה",
+        "timeline": "לוח זמנים לפי היקף",
         "features": [
           "גילוי ואסטרטגיה מותאמים",
           "פיתוח תבנית מותאמת",
@@ -4595,9 +5069,9 @@
       },
       "storeAudit": {
         "name": "אודיט חנות",
-        "description": "סקירה מקיפה של החנות עם המלצות מעשיות.",
-        "price": "$500",
-        "timeline": "3-5 ימים",
+        "description": "אודיט מעמיק ונפרד מהסקירה הראשונית בחינם, עם תוכנית פעולה מתועדת.",
+        "price": "מחיר בהתאם להצעה",
+        "timeline": "לוח זמנים לפי היקף",
         "features": [
           "סרטון של 60 דקות עם סקירה",
           "ניתוח מהירות עם תיקונים ספציפיים",
@@ -4634,7 +5108,7 @@
       "items": [
         {
           "question": "אתם מציעים תוכניות תשלום?",
-          "answer": "כן, לפרויקטים מעל $5,000, אנחנו בדרך כלל מחלקים תשלומים לאבני דרך: 40% להתחלה, 30% באישור עיצוב, ו-30% בהשקה."
+          "answer": "תנאי התשלום יופיעו בהצעה המאושרת. ברירת המחדל שלנו היא מקדמה של 50% לפני תחילת העבודה, אלא אם הוסכם אחרת בכתב."
         },
         {
           "question": "מה אם הפרויקט שלי לא מתאים לחבילות האלה?",
@@ -4647,6 +5121,10 @@
         {
           "question": "מה לא כלול במחירים האלה?",
           "answer": "עלויות צד שלישי כמו מנויים לאפליקציות, תבניות (אם רוכשים), רישום דומיין ואחסון שוטף הם נפרדים. נפרט הכול בבירור בהצעה."
+        },
+        {
+          "question": "מה ההבדל בין הסקירה בחינם לאודיט החנות בתשלום?",
+          "answer": "הסקירה בחינם היא אבחון ראשוני ממוקד של חוויית הקנייה הציבורית עם ממצאים מתועדפים. האודיט בתשלום הוא בדיקת עומק רחבה עם תוצרים ותהליך שנקבעים בהצעת העבודה. אפשר להתחיל בחינם ולהחליט רק אחר כך אם נדרש אודיט מלא."
         }
       ]
     },
@@ -4655,6 +5133,12 @@
       "titleSpan": "מתאימה לכם?",
       "description": "קבעו שיחת ייעוץ חינמית של 30 דקות. נלמד על הפרויקט ונמליץ על הדרך הטובה ביותר קדימה.",
       "button": "קבעו שיחה חינם"
+    },
+    "freeReview": {
+      "eyebrow": "רק רוצים להבין מאיפה להתחיל?",
+      "title": "לא חייבים להתחיל באודיט בתשלום",
+      "description": "סקירה מקצועית ראשונית של עמודי החנות הציבוריים היא בחינם. אודיט החנות בתשלום כולל עבודת עומק, תיעוד ופגישת מעבר בהתאם להיקף שסוכם.",
+      "cta": "בקשו סקירה בחינם"
     }
   },
   "maintenance": {
@@ -4779,7 +5263,7 @@
     "hero": {
       "title": "העבודות שלנו",
       "subtitle": "עמודי פרויקט ויזואליים שמותאמים למותג שמאחורי כל עבודה.",
-      "description": "מבט ממוקד על החנויות, הפלטפורמות והאתרים שתכננו או בנינו מחדש, עם מסכים אמיתיים, החלטות פיתוח מתועדות ותוצאות מדודות כשיש נתונים.",
+      "description": "העבודות שביצענו, ההחלטות שקיבלנו והמסכים שבנינו. כשאין מדידה מאומתת, נתאר שינויים איכותניים ולא נציג תוצאות מומצאות.",
       "badge": "עבודות נבחרות",
       "featuredLabel": "פרויקט נבחר"
     },
@@ -4795,9 +5279,9 @@
       "webApp": "Web App"
     },
     "cta": {
-      "title": "מוכנים להצטרף",
-      "titleSpan": "לסיפורי ההצלחה?",
-      "description": "בואו נדבר על הפרויקט שלכם ונראה איך נוכל לעזור.",
+      "title": "יש לכם אתגר דומה",
+      "titleSpan": "בחנות שלכם?",
+      "description": "נבדוק את הצורך, את המצב הקיים ואת האפשרויות שמתאימות לתקציב.",
       "button": "התחילו את הפרויקט"
     },
     "viewProject": "צפייה בפרויקט",
@@ -4832,7 +5316,7 @@
       "clientQuote": "מה הלקוח אומר",
       "projectNotes": "הערות פרויקט",
       "visitSite": "לצפייה באתר",
-      "galleryHint": "צילומי מסך אמיתיים מתוך האתר החי שמשמשים כאן כעוגן הוויזואלי של הפרויקט.",
+      "galleryHint": "צילומי מסך נבחרים המתעדים את הפרויקט בזמן העבודה; חלקם עשויים להציג גרסת Preview ולא את האתר החי כיום.",
       "openImage": "הגדלת צילום המסך",
       "previousScreen": "הקודם",
       "nextScreen": "הבא",
@@ -4849,20 +5333,125 @@
       "evidenceResultsTitle": "הוכחות ותוצאות",
       "whatChangedTitle": "מה השתנה",
       "notesEyebrow": "הקשר נוסף"
+    },
+    "filtersNote": "פרויקט יכול להופיע ביותר מקטגוריה אחת.",
+    "stories": {
+      "title": "מאחורי הפרויקטים",
+      "review": "לסקירת חנות בחינם",
+      "visit": "לאתר הפרויקט",
+      "zoom": "הגדלת מסך",
+      "close": "סגירה",
+      "more": "מאחורי הפיתוח",
+      "result": "מה השתנה",
+      "next": "לפרויקט הבא",
+      "role": "במסגרת העבודה ב־CuraLife",
+      "personal": "פרויקט עצמאי",
+      "contact": "נדבר על הפרויקט שלכם",
+      "projects": {
+        "stiletto-piercing-disposable-jewelry-supply": {
+          "title": "מזמינים כמו סטודיו, לא כמו קונה פרטי",
+          "deck": "איך קטלוג סיטונאי בעברית לאנשי פירסינג קיבל ניווט שמוביל ב-Gauge, הדרכה טכנית משולבת וחלון הזמנה מרוכזת שמכבד את הדרך שבה הזמנה חוזרת באמת קורית.",
+          "chapters": [
+            "הקונה הוא איש מקצוע עם רשימה",
+            "קודם Gauge, ולצידו מילימטרים",
+            "חלון אחד לכל רשימת הווריאנטים",
+            "ידע במקום שבו מתקבלת ההחלטה"
+          ],
+          "outcome": "חנות ה-Shopify המחודשת של סטילטו חיה בעברית ומוכרת לחשבונות עסקיים מאומתים, עם מחירים לפני מע״מ ומשלוח חינם מ-700 ₪. סטודיואים מנווטים בין 16 קולקציות לפי Gauge ומילימטר, קוראים מפרטים על הכרטיסים, נעזרים במדריכים משולבים ובמסמכי יצרן, ומרכיבים הזמנות של כמה וריאנטים בחלון אחד עם רשימות שמורות וסכום משוער. מקרה הבוחן נשען על התנהגות מוצר נצפית, לא על טענות ביצועים מומצאות."
+        },
+        "i-love-my-honeypot-eco-ecommerce": {
+          "title": "הכוונה לקטגוריה שצריך להסביר",
+          "deck": "איך תבנית חדשה וחמישה עמודי שאלון, שעדיין בבדיקת הלקוחה, בונים על חנות בעברית שכבר היה לה עומק: 73 מוצרים, 47 עמודי תוכן ו-81 מאמרים.",
+          "chapters": [
+            "מתחילים ממה שכבר עבד",
+            "תבנית חדשה, מוצגת כ-Preview",
+            "חמישה שאלונים, מחכים לאות"
+          ],
+          "outcome": "התוצר היום הוא גרסת Preview שלמה: תבנית מחודשת בעברית וחמישה עמודי שאלון חדשים בבדיקת הלקוחה, מעל קטלוג חי של 73 מוצרים, 203 וריאנטים, מארזים וכרטיסי מתנה, עם 47 עמודי תוכן ו-81 מאמרים מאורגנים מחדש סביב מסלול הקנייה. ההשקה נשארת החלטת הלקוחה. מקרה הבוחן טוען לעבודת העיצוב והבנייה, ושום דבר על ביצועים שעוד לא קרו."
+        },
+        "curalife-metabolic-wellness-platform": {
+          "title": "ארבע שנים בתוך CuraLife",
+          "deck": "זאת היסטוריית עבודה, לא קייס של סוכנות. הייתי המפתח ומוביל המחקר והפיתוח בתוך CuraLife מיולי 2021 עד נובמבר 2025, והובלתי פיתוח של חנות ה-Shopify, מסלול הדיאטנית והמערכות שמאחורי שניהם.",
+          "chapters": [
+            "מעמוד הדיאטנית לקליטה מאובטחת",
+            "שבעה מוצרים, מוסברים כמו שצריך",
+            "מחקר קליני לצד הקופה"
+          ],
+          "outcome": "תוספים, שירות דיאטנית בכיסוי ביטוחי ומסלול קליטת HIPAA עבדו כפלטפורמה אחת מחוברת, כש-Shopify ו-HubSpot חולקים הקשר לקוח לצורך מעקב."
+        },
+        "alondon-community-portal": {
+          "title": "שלושים שנות דפוס, עמוד בית אחד בעברית",
+          "deck": "איך מגזין קהילתי שמתפרסם מאז 1994, נמצא ברשת מאז 2001 ועדיין יוצא בדפוס פעמיים בשנה מוסגר מחדש כפרסום דיגיטלי קריא, בלי להעמיד פנים שהצפיפות שלו נעלמה.",
+          "chapters": [
+            "מגזין שקדם לאתר שלו",
+            "לעצב עבור צפיפות כנה",
+            "השתתפות לצד פרסום"
+          ],
+          "outcome": "עלונדון נקרא היום כפרסום אחד קוהרנטי בעברית: עמוד בית שמחזיק יחד פס חדשות, כתבות עדכניות, מדריכים ומסלולים קהילתיים, עמודי קטגוריות שמארגנים צפיפות אמיתית במקום להסתיר אותה, ועמודי כתבות עם ההיררכיה הרגועה של מגזין. הרוחב נשאר. הבלבול סביבו לא היה חייב להישאר."
+        },
+        "carmel-faraggi-independent-design-studio": {
+          "title": "שני קהלים, סטודיו אחד שאי אפשר לטעות בו",
+          "deck": "איך פרקטיקת עיצוב לונדונית קיבלה פורטפוליו שמדבר בעד עבודת מותג ועבודת מוזיקה באותו זמן, בלי להתפצל לשני אתרים ובלי לדלל אף אחת מההצעות.",
+          "chapters": [
+            "הבעיה עם פורטפוליו מנומס",
+            "מערכת אחת, שתי כניסות",
+            "מצפייה לפנייה"
+          ],
+          "outcome": "האתר המוגמר מרגיש כמו Carmel Faraggi כבר מהמסך הראשון ונשאר מעשי עד הטופס. מותגים יכולים למקם את הבריף שלהם בתוך טווח גלוי של שמונה פרויקטים, מוזיקאים יכולים לשפוט עשרים ואחת עטיפות לפני שהם קוראים רשימת שירותים, וכל פנייה מגיעה כבר ממוינת לפי סוג. הזהות והשימושיות מפסיקות להתחרות ומתחילות לעשות את אותה עבודה."
+        },
+        "hands-and-vision-artist-collective": {
+          "title": "למצוא את האמן מאחורי העבודה",
+          "deck": "יש מבקרים שמגיעים עם ציור קיר בראש, ויש שמגיעים עם שם של אמן. שמונה תחומי שירות, שבעה פרופילי אמנים ו-70 עבודות בגלריה מחוברים בשני הכיוונים, בעברית ובאנגלית.",
+          "chapters": [
+            "בוחרים שירות",
+            "מסננים 70 עבודות לפי אמן",
+            "מכירים את שבעת האמנים"
+          ],
+          "outcome": "אפשר להתחיל משירות או מאמן ולהגיע לצד השני בצעד אחד, ואז לפנות בטופס, ב-WhatsApp או בבקשת הצעת מחיר."
+        },
+        "colbotekk-label-collective-platform": {
+          "title": "ארכיון של לייבל, כפי שנבנה",
+          "deck": "בנינו ל-Colbo-Tekk פלטפורמת WordPress ו-WooCommerce לאמנים, לריליסים, לאירועים, לרדיו ולקהילה שלו. הדומיין עבר מאז לאתר אחר ולא קשור, ולכן הבנייה שהושלמה מוצגת דרך צילומי מסך מסביבת הפיתוח.",
+          "chapters": [
+            "חמישה עשר ריליסים בגריד אחד",
+            "שבעה לילות, כולם בארכיון",
+            "סט רדיו אחד, בלי להגזים"
+          ],
+          "outcome": "הבנייה שהושלמה מחזיקה 10 אמנים, 15 ריליסים, 7 אירועי עבר, סט רדיו אחד, גלריה של 14 פריטים ו-3 מוצרי מרץ׳, עם טפסי הלפרים ושליחת טראקים ונגישות בעברית, באנגלית ובערבית."
+        },
+        "atlas-irwin-music-identity": {
+          "title": "לא לקוח. דלת כניסה למוזיקה שלי",
+          "deck": "Atlas Irwin הוא פרויקט המוזיקה האישי והעצמאי של יותם. האתר מתייחס אליו באותה רצינות כמו לעבודת לקוח, ובאותו זמן אומר במפורש שהוא שלו וש-AI הוא חלק מהאופן שבו המוזיקה נוצרת.",
+          "chapters": [
+            "למה פרויקט אישי עדיין צריך אתר",
+            "הנבחר ראשון, הקטלוג שלם",
+            "פתוח לגבי התהליך, ספציפי לגבי שיתוף פעולה"
+          ],
+          "outcome": "ל-Atlas Irwin יש עכשיו כתובת אחת שמראה את התמונה המלאה: טרק נבחר בראש, חמישה ריליסים ושישה עשר טרקים מאחוריו, חמש דרכי האזנה וגם SoundCloud במקום, שש דרכים לשיתוף פעולה, ושני טפסים נקיים לשתי כוונות שונות. זה הפרויקט של יותם עצמו, מוצג בכנות ובנוי באותו סטנדרט כמו עבודת הלקוחות שסביבו."
+        },
+        "pedro-music-digital-release-store": {
+          "title": "אלבום אחד, שישה סינגלים, בלי מילוי",
+          "deck": "קטלוג טק האוס של אמן אחד עם שמונה מוצרים לא צריך מנגנון של מרקטפלייס. הוא צריך מחירים שמסבירים את עצמם, עמודי מוצר שעונים לדי-ג׳יי בתוך שניות, והצעת אלבום שהערך שלה הוא חשבון פשוט: חמישה טרקים ב-2 דולר כל אחד, או כל החמישה ב-5 דולר.",
+          "chapters": [
+            "לסרוק את כל הקטלוג",
+            "לבדוק פורמט, ז׳אנר ו-BPM",
+            "לקחת את האלבום ב-5 דולר"
+          ],
+          "outcome": "מבקרים יכולים לראות את כל הקטלוג של Pedro Music בבת אחת, לשפוט כל טרק מעמוד המוצר שלו, ולבחור בין סינגל ב-2 דולר לבין האלבום בן חמשת הטרקים ב-ZIP עם WAV ו-MP3."
+        }
+      },
+      "reviewOffer": "שלחו לנו את כתובת החנות וספרו לנו איפה אתם תקועים. נבדוק את החנות ונמליץ במה להתחיל. אם תרצו ליווי גם ביישום, נוכל לעזור לכם לבצע את השינויים.",
+      "contactOffer": "ספרו לנו מה אתם בונים ואיפה אתם צריכים עזרה. נוכל להציע מה כדאי לכלול בשלב הראשון.",
+      "proof": "ההוכחות",
+      "challenge": "האתגר",
+      "built": "מה בנינו",
+      "scope": "היקף העבודה"
     }
   },
   "testimonials": {
-    "title": "סיפורי הצלחה",
-    "subtitle": "תוצאות אמיתיות מלקוחות אמיתיים",
+    "title": "לקוחות מספרים",
+    "subtitle": "כך הלקוחות שלנו מתארים את העבודה המשותפת",
     "items": [
-      {
-        "quote": "CartShift Studio הבינו את המשימה שלנו מהיום הראשון. הם בנו לנו חנות שמלמדת לקוחות ובו זמנית הופכת את חוויית הקנייה לחלקה. השאלון לבחירת מוצרים לבד שינה לחלוטין את הדרך שבה לקוחות מוצאים את המוצר המושלם.",
-        "author": "דניאל שמיר",
-        "company": "I Love My Honeypot",
-        "role": "מייסדת",
-        "industry": "בריאות ואיכות חיים",
-        "rating": 5
-      },
       {
         "quote": "CartShift Studio הפכו את אלונדון לפורטל קהילתי מתוחכם ובעל ביצועים גבוהים. הארכיטקטורה החדשה מנהלת בצורה חלקה את התוכן המורכב שלנו תוך הגשת חוויית קריאה יוקרתית שבאמת מדברת אל הקהל שלנו.",
         "author": "כרמל פרג'י",
@@ -4870,54 +5459,47 @@
         "role": "מערכת האתר",
         "industry": "הוצאה לאור ודיגיטל",
         "rating": 5
-      },
-      {
-        "quote": "העבודה עם CartShift Studio הייתה מהפך אמיתי עבור הסטודיו שלנו. הם יצרו קטלוג דיגיטלי יוקרתי ומלוטש שמציג את קולקציית התכשיטים שלנו בצורה מושלמת. קלות השימוש עבור הלקוחות שלנו העלתה משמעותית את יעילות ההזמנות והמכירות אונליין.",
-        "author": "תם רובינסון",
-        "company": "Stiletto Piercing",
-        "role": "בעלים",
-        "industry": "תכשיטים ואמנות גוף",
-        "rating": 5
       }
-    ]
+    ],
+    "viewProject": "לפרויקט"
   },
   "whyChoose": {
-    "title": "למה לעבוד איתנו?",
-    "subtitle": "לא רק בונים. שותפים אמיתיים.",
+    "title": "למה CartShift?",
+    "subtitle": "סטודיו קטן, אחריות ישירה ועומק טכני.",
     "items": [
       {
-        "title": "מותאם לעסק שלכם",
-        "description": "בלי תבניות גנריות. מעצבים סביב המטרות, הלקוחות והמוצרים שלכם.",
+        "title": "מדברים עם מי שבונה",
+        "description": "עובדים ישירות עם האנשים שמאפיינים ומפתחים את הפתרון.",
         "icon": "target"
       },
       {
-        "title": "ליווי של בכירים",
-        "description": "עובדים ישירות עם מומחים מנוסים. פחות העברות, יותר התקדמות.",
+        "title": "חשיבה לפני קוד",
+        "description": "נבדוק אם הפתרון המבוקש באמת נחוץ, או שקיים שינוי פשוט יותר.",
         "icon": "handshake"
       },
       {
-        "title": "טכנולוגיה בפשטות",
-        "description": "אנחנו מתמודדים עם המורכבות ומסבירים החלטות בשפה ברורה.",
+        "title": "שקיפות טכנית ועסקית",
+        "description": "מסבירים אפשרויות, מחירים, סיכונים ומגבלות בשפה ברורה.",
         "icon": "bolt"
       },
       {
-        "title": "ממוקדי צמיחה",
-        "description": "בונים עם הצעד הבא בראש: מהירות, SEO, אנליטיקס ושיפור מתמיד.",
+        "title": "מסתכלים לטווח ארוך",
+        "description": "מהירות, נגישות, SEO, תחזוקה ואמינות הם חלק מתהליך התכנון.",
         "icon": "chart-up"
       },
       {
-        "title": "תהליך שקוף",
-        "description": "לוח זמנים ברור, עדכונים כנים ובלי הפתעות. תמיד תדעו בדיוק איפה הפרויקט.",
+        "title": "יודעים מה קורה",
+        "description": "שלבים, תיעוד ועדכונים מסודרים, בלי לאבד את ההקשר העסקי.",
         "icon": "eye"
       }
     ]
   },
   "servicesOverview": {
-    "title": "הפתרונות שלנו",
-    "subtitle": "מומחיות בפיתוח ובצמיחה אורגנית לעסקים שצריכים אתר שמייצר תוצאות",
+    "title": "במה נוכל לעזור לחנות שלכם?",
+    "subtitle": "מתחילים מהבעיה העסקית ובוחרים את הפתרון הטכני בהתאם.",
     "shopify": {
-      "title": "צמיחה באונליין",
-      "description": "כל מה שצריך כדי למכור אונליין. אנחנו דואגים לעיצוב, להקמה ולביצועים כדי שתוכלו להתמקד במוצרים.",
+      "title": "פיתוח ושיפור Shopify",
+      "description": "שיפור חנויות פעילות, דפי מוצר, מובייל, תהליכי הזמנה ומלאי — בלי להחליף מה שכבר עובד.",
       "features": [
         "עיצוב והקמת חנויות",
         "פיתוחים מותאמים",
@@ -4926,12 +5508,12 @@
       ]
     },
     "wordpress": {
-      "title": "עיצוב אתרים מותאם",
-      "description": "אתר ייחודי כמו המותג שלכם. גמיש, קל לניהול ובנוי לבלוט.",
+      "title": "פיתוח ותחזוקת WordPress",
+      "description": "פיתוח אתרי תוכן, מגזינים ואתרים עסקיים שקל לעדכן ולתחזק. שיפורי ביצועים, SEO ואבטחה.",
       "features": [
         "עיצוב ייחודי",
         "קל לעריכה",
-        "מוכן לחנות",
+        "תחזוקה ואבטחה",
         "מוכן ל-SEO"
       ]
     },
@@ -4947,14 +5529,14 @@
     }
   },
   "ctaBanner": {
-    "badge": "מוכנים לצמוח?",
-    "titlePart1": "מוכנים לקחת את העסק",
-    "titlePart2": "לרמה הבאה?",
-    "description": "אתם מביאים את החזון ואנחנו בונים את המנוע. תהליך ברור, קוד נקי, תוצאות מדידות.",
-    "button": "התחילו שיחה"
+    "badge": "מתחילים בסקירה",
+    "titlePart1": "יודעים שהחנות יכולה",
+    "titlePart2": "לעבוד טוב יותר?",
+    "description": "ספרו לנו איפה החנות נתקעת. נבחן את הבקשה ונחזור עם ממצאים ראשוניים מתועדפים והצעות מעשיות, ללא התחייבות.",
+    "button": "בקשו סקירה מקצועית בחינם"
   },
   "footer": {
-    "description": "אתרי מסחר אלקטרוני נועזים לאמנים, יוצרים ומותגים. שופיפיי ווורדפרס שנראים מעולה, נטענים מהר ומוכרים יותר.",
+    "description": "CartShift Studio עוזרת לחנויות Shopify לפתור בעיות בחוויית קנייה, SEO טכני, ביצועים, B2B ואינטגרציות. עובדים ישירות, מסבירים ברור ובונים רק מה שנחוץ.",
     "solutions": "פתרונות",
     "company": "חברה",
     "rights": "כל הזכויות שמורות.",
@@ -4967,7 +5549,7 @@
       "submitting": "נרשמים...",
       "error": "לא הצלחנו להירשם. נסו שוב.",
       "sslSecured": "SSL מאובטח",
-      "shopifyPartner": "שותף Shopify"
+      "shopifyPartner": "פיתוח Shopify"
     },
     "links": {
       "shopify": "פתרונות שופיפיי",
@@ -4981,30 +5563,30 @@
     }
   },
   "process": {
-    "title": "איך אנחנו עובדים",
-    "subtitle": "תהליך מוכח שמוביל להצלחה",
+    "title": "איך עובדים איתנו",
+    "subtitle": "החלטות ברורות, עבודה מתועדת והיקף מוסכם מראש.",
     "steps": {
       "discovery": {
-        "title": "גילוי",
-        "description": "לומדים על העסק, המטרות והחזון שלכם ליצירת אסטרטגיה מותאמת."
+        "title": "מזהים את הבעיה",
+        "description": "מבינים איפה לקוחות או צוות נתקעים, ומה אפשר לבדוק בפועל."
       },
       "design": {
-        "title": "עיצוב",
-        "description": "המעצבים יוצרים ויזואל מרהיב שמבטא את זהות המותג."
+        "title": "מתעדפים ומתכננים",
+        "description": "מציעים פתרונות לפי השפעה, מאמץ וסיכון. מסכמים היקף מראש."
       },
       "develop": {
-        "title": "פיתוח",
-        "description": "בונים את החנות עם קוד נקי וביצועים אופטימליים."
+        "title": "מפתחים ובודקים",
+        "description": "מיישמים את מה שסוכם ובודקים את מסלולי השימוש הרלוונטיים."
       },
       "launch": {
-        "title": "השקה",
-        "description": "החנות עולה לאוויר עם תמיכה מלאה ואופטימיזציה שוטפת."
+        "title": "משיקים ולומדים",
+        "description": "עולים בתיאום, מאמתים את השינוי ובוחרים מה לשפר בהמשך."
       }
     }
   },
   "stats": {
     "title": "ההשפעה שלנו",
-    "subtitle": "מספרים שמדברים בעד עצמם",
+    "subtitle": "העבודה והעדויות חשובות יותר ממספרים ללא מקור.",
     "projects": {
       "label": "פרויקטים שהושקו"
     },
@@ -5031,61 +5613,79 @@
     "support": "תמיכה",
     "getFreeQuote": "קבלו הצעת מחיר חינם",
     "viewOurWork": "צפו בעבודות שלנו",
-    "ctaDescription": "בואו נדבר על הפרויקט שלכם ונראה איך אנחנו יכולים לעזור לכם לצמוח"
+    "ctaDescription": "בואו נדבר על הפרויקט שלכם ונראה איך אנחנו יכולים לעזור לכם לצמוח",
+    "proof": {
+      "title": "איך ניגשים לעסק בתחום שלכם",
+      "description": "מתחילים מהצרכים של הקונים ומהעבודה היומיומית, לא מנתוני ענף כלליים או מהבטחות שיווקיות.",
+      "steps": [
+        {
+          "title": "מבינים את ההקשר",
+          "description": "בודקים מסלולים מייצגים, שאלות של לקוחות ואת המערכות שעליהן העסק מסתמך."
+        },
+        {
+          "title": "בוחרים מה לשפר",
+          "description": "מפרידים בין חסמים דחופים לבין שיפורים אפשריים, ומתעדפים עבודה לפי השפעה ומאמץ."
+        },
+        {
+          "title": "מיישמים ומאמתים",
+          "description": "מבצעים שינויים מוסכמים ובודקים את מסלולי השימוש הרלוונטיים בעזרת המידע הזמין."
+        }
+      ]
+    }
   },
   "industriesContent": {
     "fashion": {
       "title": "אופנה וביגוד",
       "subtitle": "חנויות אונליין ששובות את הלב",
-      "description": "בנו חנות אופנה מרהיבה שממירה מבקרים ללקוחות נאמנים",
+      "description": "תצוגת מוצרים, מידות וחוויית מובייל שמקלות על בחירה ורכישה.",
       "badge": "אופנה"
     },
     "food": {
       "title": "מזון ומשקאות",
       "subtitle": "מהמטבח לשולחן הלקוח",
-      "description": "הזמנות אונליין, תפריטים דיגיטליים ומערכות הזמנות חכמות",
+      "description": "מידע תפריט, הזמנות מקוונות ותהליכי קנייה ברורים.",
       "badge": "מזון"
     },
     "health": {
       "title": "בריאות ואיכות חיים",
       "subtitle": "עזרו ללקוחות לחיות טוב יותר",
-      "description": "חנויות לתוספי תזונה, ציוד ספורט ומוצרי ספא",
+      "description": "מידע מוצר ברור וחוויית רכישה אחראית למותגי בריאות ואיכות חיים.",
       "badge": "בריאות"
     },
     "tech": {
       "title": "טכנולוגיה ו-SaaS",
-      "subtitle": "דפי נחיתה שממירים",
-      "description": "אתרים לסטארטאפים, חברות טכנולוגיה ומוצרי SaaS",
+      "subtitle": "מסבירים מוצר מורכב בבהירות",
+      "description": "אתרי מוצר ודפי נחיתה שמכוונים משתמשים לפעולה מתאימה.",
       "badge": "טכנולוגיה"
     },
     "arts": {
       "title": "אמנות ויצירה",
       "subtitle": "הציגו את היצירות שלכם",
-      "description": "חנויות לאמנים, יוצרים ובעלי מלאכה",
+      "description": "אתרי תיק עבודות וחנויות ליוצרים, עם מעבר ברור מצפייה לפנייה או לרכישה.",
       "badge": "אמנות"
     },
     "local": {
       "title": "עסקים מקומיים",
       "subtitle": "הביאו את העסק לאונליין",
-      "description": "אתרים לעסקים קטנים ובינוניים שרוצים לצמוח",
+      "description": "אתרי שירות לעסקים מקומיים עם יצירת קשר ברורה ותחזוקה נוחה.",
       "badge": "עסקים מקומיים"
     },
     "benefits": [
       {
-        "title": "הגדלת מכירות",
-        "description": "עיצוב ממיר ותהליכי רכישה חלקים שמגדילים הכנסות"
+        "title": "תהליך רכישה ברור",
+        "description": "עוזרים לקונים למצוא מידע, להבין התאמה ולהמשיך לקופה בביטחון."
       },
       {
-        "title": "ביצועים מהירים",
-        "description": "אתרים מהירים שמשפרים דירוג בגוגל ושביעות רצון לקוחות"
+        "title": "ביצועים שמכבדים את המשתמש",
+        "description": "מזהים משאבים ותהליכים שמכבידים על חוויית האתר ומתעדפים תיקונים."
       },
       {
-        "title": "אמינות ואבטחה",
-        "description": "תשלומים מאובטחים ועמידה בתקני פרטיות"
+        "title": "אמון ומידע אמין",
+        "description": "מציגים מדיניות, מידע מוצר ותנאי רכישה במקום שבו הלקוחות צריכים אותם."
       },
       {
-        "title": "מותאם לקהל היעד",
-        "description": "עיצוב וקופי שמדברים ישירות ללקוחות שלכם"
+        "title": "מתאים לקהל ולצוות",
+        "description": "מתכננים תוכן וממשקים סביב השאלות של הלקוחות ותהליך העבודה העסקי."
       }
     ],
     "services": [
@@ -5936,103 +6536,166 @@
       "secondaryButton": "צרו קשר"
     }
   },
-  "storeReview": {
-    "badge": "סקירה אישית לחנות",
-    "title": "החנות שלכם יכולה לעבוד טוב יותר.",
-    "titleHighlight": "בואו נגלה איך.",
-    "subtitle": "מומחה מצוות CartShift יבחן את החנות שלכם, יזהה הזדמנויות אמיתיות לשיפור ויעזור לכם להבין מה כדאי לעשות קודם. בלי ציון אוטומטי גנרי ובלי התחייבות.",
-    "formTitle": "בקשת סקירה מקצועית בחינם",
-    "formDescription": "ספרו לנו איפה כדאי להסתכל. אין צורך בחשבון או בגישה ל־Shopify.",
-    "name": "שם מלא",
-    "namePlaceholder": "איך קוראים לכם?",
-    "email": "כתובת אימייל",
-    "emailPlaceholder": "you@company.com",
-    "storeUrl": "כתובת החנות",
-    "storeUrlPlaceholder": "https://your-store.com",
-    "focusLabel": "מה הכי חשוב לכם לשפר?",
-    "focus": {
-      "conversion": "יותר מכירות",
-      "speed": "מהירות",
-      "seo": "SEO",
-      "trust": "אמון לקוחות",
-      "checkout": "עגלה ותשלום"
-    },
-    "notes": "יש משהו נוסף שחשוב שנדע? (לא חובה)",
-    "notesPlaceholder": "מה האתגר המרכזי של החנות כרגע?",
-    "optional": "לא חובה",
-    "marketing": "אשמח לקבל מדי פעם טיפים מ־CartShift. ההרשמה לא חובה.",
-    "privacy": "נשתמש בפרטים שלכם לצורך בחינת הבקשה ויצירת קשר לגביה בלבד. דיוור שיווקי הוא בחירה נפרדת. קראו את מדיניות הפרטיות שלנו.",
-    "privacyLink": "מדיניות הפרטיות",
-    "submit": "אני רוצה סקירה מקצועית בחינם",
-    "submitting": "שולחים את הבקשה…",
-    "successTitle": "הבקשה שלכם התקבלה!",
-    "successText": "קיבלנו את פרטי החנות. נבחן את הבקשה ונחזור אליכם במייל לגבי המשך התהליך. לא נוצר דוח אוטומטי ברגע זה.",
-    "successReference": "מספר בקשה",
-    "errorTitle": "לא הצלחנו לשלוח את הבקשה.",
-    "errors": {
-      "INVALID_INPUT": "בדקו את הפרטים שהזנתם ונסו שוב.",
-      "INVALID_STORE_URL": "צריך להזין כתובת חנות ציבורית, למשל https://your-store.com.",
-      "SECURITY_CHECK_FAILED": "אימות האבטחה נכשל. רעננו את הדף ונסו שוב.",
-      "INTAKE_PAUSED": "כרגע אנחנו לא מקבלים בקשות סקירה חדשות. כדאי לחזור ולבדוק בהמשך.",
-      "SERVICE_UNAVAILABLE": "השירות אינו זמין כרגע. נסו שוב מאוחר יותר.",
-      "SAVE_FAILED": "לא הצלחנו לשמור את הבקשה. נסו שוב.",
-      "ORIGIN_NOT_ALLOWED": "לא הצלחנו לאמת את הבקשה.",
-      "GENERIC": "משהו השתבש. נסו שוב.",
-      "RATE_LIMIT": "נשלחו יותר מדי בקשות מהחיבור הזה. נסו שוב מאוחר יותר."
-    },
-    "whatTitle": "מה נבדוק בחנות?",
-    "whatDescription": "סקירה ממוקדת של האזורים שמשפיעים על חוויית הקנייה והאמון באתר.",
-    "areas": {
-      "ux": "מובייל וחוויית משתמש",
-      "product": "דפי מוצר והצגת מוצרים",
-      "checkout": "תהליך קנייה ותשלום",
-      "seo": "SEO ונראות בחיפוש",
-      "trust": "אמון וביטחון בקנייה",
-      "performance": "סימני ביצועים ומהירות"
-    },
-    "deliverTitle": "סקירה שאפשר באמת לעבוד איתה",
-    "deliverDescription": "נתמקד בהזדמנויות החשובות ביותר, במקום להציף אתכם בציונים אוטומטיים.",
-    "deliverables": {
-      "findings": "3–5 ממצאים לפי סדר עדיפות",
-      "evidence": "דוגמאות אמיתיות מהחנות",
-      "roadmap": "המלצות מעשיות להמשך",
-      "proposal": "אפשרות להצעת עבודה מסודרת"
-    },
-    "howTitle": "פשוט, אישי ושקוף",
-    "steps": {
-      "request": {
-        "title": "מספרים לנו על החנות",
-        "description": "משאירים קישור לחנות ומתארים בקצרה מה תרצו לשפר."
+  "featuredWork": {
+    "eyebrow": "פרויקטים אמיתיים",
+    "title": "מה נבנה כשמתחילים מהבעיה הנכונה?",
+    "description": "מבחר עבודות בתחום המסחר והתוכן: האתגר, הפתרון ומה השתנה בפועל.",
+    "readMore": "לפרטי הפרויקט",
+    "viewAll": "לכל הפרויקטים"
+  },
+  "wordpressSecurity": {
+    "seoTitle": "חבילת אבטחה ל־WordPress במבצע השקה ₪890 | CartShift Studio",
+    "seoDescription": "מבצע השקה לחבילת אבטחה ותחזוקה לאתרי WordPress רגילים: אימות תיקוני PHP בשרת, סקירת תוספים והרשאות, בדיקת גיבויים ועדכונים מבוקרים. ₪890 לאתר סטנדרטי.",
+    "eyebrow": "בעקבות פרצות PHP2Shell · מבצע השקה",
+    "title": "אתר WordPress?",
+    "titleAccent": "בואו נעשה סדר באבטחה.",
+    "subtitle": "בעקבות פרצות PHP האחרונות, השקנו חבילת אבטחה ותחזוקה ממוקדת: בדיקת השרת, עדכונים, גיבויים והרשאות — עם טיפול מבוקר ודוח מסודר.",
+    "primaryCta": "לבדיקת התאמה למבצע",
+    "secondaryCta": "מה בדיוק בודקים?",
+    "trustNotes": [
+      "לא עוד סריקה אוטומטית — בדיקה מקצועית",
+      "עבודה מבוקרת בתיאום ובאישור מראש",
+      "סיכום מסודר של הבדיקה והעדכונים"
+    ],
+    "alertTitle": "למה המבצע מתקיים עכשיו? פרצות PHP2Shell",
+    "alertText": "ב־21 באוקטובר 2026 פורסמו תיקוני אבטחה לשתי חולשות חמורות ב־PHP (CVE-2026-109618 ו־CVE-2026-109619). לא כל אתר WordPress עדיין חשוף: ספקי אחסון רבים כבר התקינו תיקונים. החבילה כוללת בדיקה של מצב התיקון בשרת לצד סקירת אבטחה ותחזוקה של האתר עצמו.",
+    "alertLink": "המידע הרשמי על הפרצות",
+    "whyTitle": "תיקון בשרת זה חשוב. אבל הוא לא כל הסיפור.",
+    "whyText": "תיקון פרצות PHP מתבצע בדרך כלל על ידי חברת האחסון, ואפשר בהחלט לברר איתה את הסטטוס לבד. חבילת האבטחה שלנו נועדה למשהו רחב יותר: לבדוק גם את מצב WordPress, התוספים, הגיבויים, ההרשאות וההגנות הבסיסיות — ולעדכן בצורה בטוחה כשצריך.",
+    "serviceTitle": "בדיקה יסודית. בלי דרמות.",
+    "serviceIntro": "מהשרת ועד התוספים — בודקים את מה שחשוב לתחזוקה ולאבטחה השוטפת של האתר, ומטפלים במה שניתן במסגרת החבילה.",
+    "features": [
+      {
+        "title": "אימות אבטחת PHP והשרת",
+        "description": "בדיקת גרסת PHP ובירור מול חברת האחסון אם הותקנו התיקונים הרלוונטיים, כולל תיקונים שמופצים ללא שינוי מספר הגרסה."
       },
-      "review": {
-        "title": "אנחנו בודקים בעצמנו",
-        "description": "מומחה של CartShift עובר על המסלולים הציבוריים בחנות ומוודא את הממצאים."
+      {
+        "title": "סקירת WordPress והתוספים",
+        "description": "בדיקת גרסאות הליבה, התבנית והתוספים, זיהוי רכיבים מיושנים ותעדוף עדכוני אבטחה רלוונטיים."
       },
-      "next": {
-        "title": "מקבלים כיוון ברור",
-        "description": "נחזור אליכם עם תובנות לפי סדר עדיפות ואפשרות לעבוד איתנו על הפתרונות."
+      {
+        "title": "בדיקת גיבויים",
+        "description": "בדיקת זמינות גיבויים ותהליך שחזור אפשרי, וביצוע גיבוי מתאים לפני עדכונים שיאושרו."
+      },
+      {
+        "title": "בדיקת משתמשים והתחברות",
+        "description": "סקירת חשבונות מנהל, הרשאות ואפשרויות לאימות דו־שלבי ולהגנה על הכניסה לניהול."
+      },
+      {
+        "title": "הגנות בסיסיות ועדכונים מבוקרים",
+        "description": "בדיקת HTTPS והגדרות אבטחה מרכזיות, וביצוע עדכונים שגרתיים שמתאימים לאתר במסגרת הזמן ובהסכמה."
+      },
+      {
+        "title": "בדיקות תקינות ודוח סיכום",
+        "description": "בדיקת עמודים, טפסים וממשק הניהול לאחר השינויים וסיכום ברור של מה נבדק, מה תוקן ומה דורש טיפול נוסף."
       }
-    },
-    "finePrint": "הסקירה הראשונית הממוקדת היא בחינם. זו אינה בדיקת אבטחה, ייעוץ משפטי, אישור עמידה בתקני נגישות או סקירה ממצה של כל עמוד באתר. כל עבודה עמוקה יותר תסוכם בנפרד.",
-    "faqTitle": "שאלות נפוצות",
-    "faq": {
-      "one": {
-        "q": "הסקירה באמת בחינם?",
-        "a": "כן. הסקירה הראשונית והמסקנות המרכזיות ללא עלות וללא התחייבות לעבוד איתנו."
+    ],
+    "processTitle": "תהליך פשוט, בלי הפתעות.",
+    "process": [
+      {
+        "title": "שולחים את פרטי האתר",
+        "description": "נבדוק שמדובר באתר WordPress רגיל ושהיקפו מתאים לחבילת ₪890. עצם הפנייה אינה כרוכה בתשלום."
       },
-      "two": {
-        "q": "צריך לתת לכם גישה לחנות?",
-        "a": "לא. נתחיל מעמודים ציבוריים. אם יהיה צורך בבדיקה נוספת, נסביר ונבקש אישור מראש."
+      {
+        "title": "מאשרים היקף וגישה",
+        "description": "נסכם מראש את העבודה ואת העלות, ונבקש רק את ההרשאות שנדרשות לביצועה."
       },
-      "three": {
-        "q": "מתי תחזרו אליי?",
-        "a": "נחזור במייל לאחר שנבחן את הבקשה. הזמינות תלויה בעומס הסקירות, ולא נבטיח דוח לפני שהוכן ונשלח בפועל."
-      },
-      "four": {
-        "q": "אתם עובדים רק עם Shopify?",
-        "a": "Shopify היא ההתמחות המרכזית שלנו, אבל במקרים מתאימים נוכל לבדוק גם חנויות בפלטפורמות אחרות."
+      {
+        "title": "בודקים, מעדכנים ומדווחים",
+        "description": "נבצע את הבדיקות והטיפולים שסוכמו, נאמת תקינות ונעביר סיכום ממצאים והמלצות."
       }
+    ],
+    "scopeTitle": "חשוב לדעת מה כלול — ומה לא",
+    "scopeText": "המחיר מיועד לאתר WordPress סטנדרטי אחד, עד 3 שעות עבודה. כולל סקירת אבטחה, בדיקות ועדכונים שגרתיים המתאימים לאתר במסגרת הזמן ובאישור. חנויות WooCommerce, טיפול באתר שנפרץ, הסרת נוזקות, בדיקות חדירה, רישיונות בתשלום, תיקוני קוד ושדרוגים מורכבים אינם כלולים. אם האתר אינו מתאים לחבילה או נדרשת עבודה נוספת, נציע מחיר נפרד לפני שמתחילים. אין התחייבות לאתר חסין לחלוטין.",
+    "faqTitle": "לפני שמתקדמים, כדאי לדעת.",
+    "faq": [
+      {
+        "question": "למה לשלם אם אפשר פשוט לשאול את חברת האחסון?",
+        "answer": "אפשר, ואנחנו אפילו ממליצים לעשות זאת. בדיקת תיקון PHP בלבד היא בדרך כלל פשוטה. החבילה בתשלום כוללת גם סקירה של WordPress, התוספים, הרשאות, גיבויים, הגנות ועדכונים שגרתיים, לצד בדיקות תקינות וסיכום מקצועי."
+      },
+      {
+        "question": "כל אתר WordPress חשוף לפרצות PHP2Shell?",
+        "answer": "לא. החשיפה תלויה בסביבת PHP ובתיקוני האבטחה שהותקנו. חלק מהספקים מפיצים תיקונים שמוטמעים בגרסה קיימת. נבדוק את הסטטוס במקום להסיק רק ממספר הגרסה."
+      },
+      {
+        "question": "האם אתם מבצעים את כל העדכונים במסגרת המחיר?",
+        "answer": "החבילה כוללת עדכונים שגרתיים המתאימים לאתר במסגרת עד 3 שעות עבודה, לאחר גיבוי ואישור. אם תוסף או תבנית דורשים שדרוג מורכב, נציג קודם הצעה נפרדת."
+      },
+      {
+        "question": "האם המבצע מתאים גם לחנות WooCommerce?",
+        "answer": "לא. החבילה מיועדת לאתרי WordPress רגילים — אתרי עסקים, תדמית, תוכן, מגזינים ופורטלים. חנויות WooCommerce אינן כלולות."
+      },
+      {
+        "question": "כמה עולה החבילה ואיך משלמים?",
+        "answer": "מחיר ההשקה הוא ₪890 לאתר WordPress סטנדרטי אחד, עד 3 שעות עבודה. נוודא שהאתר מתאים ונאשר איתכם את העלות וההיקף לפני תחילת עבודה. תשלום יתואם לאחר אישור ההצעה."
+      },
+      {
+        "question": "האם הבדיקה מבטיחה שהאתר מאובטח לגמרי?",
+        "answer": "לא. זו בדיקת אבטחה ותחזוקה ממוקדת, לא בדיקת חדירה או חקירת אירוע אבטחה. נשתף ממצאים, סיכונים והמלצות ונבהיר אם דרושה עבודה נוספת."
+      }
+    ],
+    "form": {
+      "title": "בקשת חבילת אבטחת WordPress",
+      "intro": "מחיר השקה: ₪890 לאתר סטנדרטי. שלחו את פרטי האתר ונבדוק התאמה לפני אישור עבודה ותשלום.",
+      "name": "שם מלא",
+      "email": "כתובת אימייל",
+      "website": "כתובת אתר WordPress",
+      "details": "פרטים נוספים (לא חובה)",
+      "namePlaceholder": "איך קוראים לכם?",
+      "emailPlaceholder": "you@company.com",
+      "websitePlaceholder": "https://example.com",
+      "detailsPlaceholder": "ספק אחסון, בעיות ידועות, עדכון אחרון…",
+      "submit": "אני רוצה את חבילת ההשקה",
+      "submitting": "שולחים את הבקשה…",
+      "successTitle": "הבקשה לחבילת האבטחה התקבלה",
+      "successText": "תודה! נבדוק את התאמת האתר לחבילה ונחזור עם הצעה מסודרת. לא נגבה תשלום ללא אישור.",
+      "error": "לא הצלחנו לשלוח את הבקשה. נסו שוב או כתבו ל־hello@cart-shift.com.",
+      "invalidUrl": "יש להזין כתובת אתר תקינה.",
+      "privacy": "לא נדרש תשלום בשלב זה. הפרטים משמשים למענה לפנייה בלבד. אל תשלחו סיסמאות או גישת מנהל בטופס.",
+      "emailLink": "או שלחו לנו מייל"
     },
-    "ctaShort": "סקירה חינם"
+    "navLabel": "אבטחת אתרי WordPress",
+    "offer": {
+      "label": "חבילת אבטחה · מחיר השקה",
+      "beforePrice": "מחיר מיוחד",
+      "price": "₪890",
+      "afterPrice": "לאתר WordPress סטנדרטי",
+      "detail": "עד 3 שעות עבודה · אתר אחד",
+      "approval": "אישור היקף ועלות לפני תחילת העבודה",
+      "fitNote": "לאתרי תדמית, עסקים, תוכן ומגזינים; לא לחנויות WooCommerce.",
+      "includedTitle": "במסגרת החבילה",
+      "included": [
+        "בדיקת שרת ותיקוני PHP מול האחסון",
+        "סקירת WordPress, תוספים ותבנית",
+        "בדיקת גיבויים, הרשאות והגנות בסיסיות",
+        "עדכונים שגרתיים בהסכמה ובמסגרת הזמן",
+        "בדיקות תקינות ודוח מסכם"
+      ],
+      "excludedTitle": "מחוץ להיקף",
+      "excluded": [
+        "טיפול בפריצה פעילה או הסרת נוזקות",
+        "שדרוגי תבנית/תוספים מורכבים או תיקוני קוד",
+        "בדיקות חדירה ורישיונות בתשלום",
+        "עבודה מעבר ל־3 שעות ללא הצעה נפרדת"
+      ],
+      "disclosure": "זו בקשה להצעה, לא רכישה או התחייבות לתשלום.",
+      "headline": "כל מה שצריך בשביל להתחיל מסודר."
+    },
+    "sectionLabels": {
+      "context": "01 / למה זה חשוב",
+      "coverage": "02 / מה נבדוק",
+      "process": "03 / איך זה עובד",
+      "next": "04 / מתחילים כאן",
+      "faq": "05 / שאלות ותשובות"
+    },
+    "visual": {
+      "title": "מפת הבדיקה שלנו",
+      "subline": "WordPress maintenance / security",
+      "illustration": "המחשה של תחומי הבדיקה — לא תוצאת סריקה של אתר מסוים."
+    },
+    "conversion": {
+      "title": "בואו נבדוק מה באמת צריך טיפול.",
+      "description": "השאירו את כתובת האתר ופרטי הקשר. נבדוק אם הוא מתאים לחבילת ההשקה, ונחזור עם היקף העבודה והמחיר לאישור — בלי התחייבות מראש."
+    }
   }
 }

@@ -22,7 +22,11 @@ type Labels = Record<
   | 'next'
   | 'role'
   | 'personal'
-  | 'contact',
+  | 'contact'
+  | 'proof'
+  | 'challenge'
+  | 'built'
+  | 'scope',
   string
 > & { projects: Record<string, Story> };
 export function useWork() {

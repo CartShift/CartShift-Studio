@@ -11,256 +11,237 @@ siteUrl: 'https://alondon.net/'
 brand:
   primary: '#b82e2c'
   accent: '#f0d8bf'
-thumbnail: '/images/case-studies/alondon-community-portal/hero.jpg?v=20260422b'
-heroImage: '/images/case-studies/alondon-community-portal/hero.jpg?v=20260422b'
+thumbnail: '/images/case-studies/alondon-community-portal/hero.jpg?v=20261214'
+heroImage: '/images/case-studies/alondon-community-portal/hero.jpg?v=20261214'
 hero:
-  image: '/images/case-studies/alondon-community-portal/hero.jpg?v=20260422b'
-  alt: 'Alondon community category page with editorial cards and a denser Hebrew content grid'
-  supportingCopy: 'A content-first WordPress refresh that reframed a long-running community magazine as a modern, readable Hebrew publishing platform.'
+  image: '/images/case-studies/alondon-community-portal/hero.jpg?v=20261214'
+  alt: 'Alondon homepage with Hebrew headlines, news ticker and featured story'
+  supportingCopy: 'A community magazine with thirty years of print behind it cannot be redesigned like a startup landing page. For Alondon, the homepage had to hold a news ticker, current stories, most-viewed articles, guides and community pathways at once, in Hebrew and right to left, and still feel like one publication rather than a pile of modules.'
 overview:
   title: 'Refreshing a legacy community portal without losing its voice'
-  summary: 'We approached Alondon as an editorial product rather than a generic website redesign, focusing on hierarchy, readability, navigation, and a stronger structure for the breadth of content the publication carries.'
-summary: "Strategic redesign of a long-running Hebrew community portal, reframing a legacy magazine as a modern digital publication with clearer navigation and reading flow."
+  summary: 'Alondon has been publishing since 1994, has had a website since 2001, and still produces a print edition twice a year, reaching issue 269. That history is the product. Readers arrive for very different reasons: breaking community news, a practical guide to settling in London, a listing they submitted themselves, or the digital archive of magazine covers. The redesign treated the site as an editorial system rather than a generic website shell. Hierarchy, spacing and category structure were reworked so that twelve navigation sections and roughly seventy categories could coexist with a news ticker, most-viewed lists, search, a newsletter and membership features, while the reading experience itself stayed calm, Hebrew-first and recognisably Alondon.'
+summary: 'Alondon is a Hebrew, right-to-left WordPress community magazine for Israelis living in London and across the UK. Published since 1994, online since 2001 and still printed twice a year, it carries news, magazine features, practical guides, community listings and advertising in one dense editorial home. The work reframed that breadth as a readable digital publication without flattening the character readers have known for decades.'
 cta:
   title: 'Running a content-heavy WordPress platform that needs clearer structure?'
   description: 'We can reorganize navigation, editorial hierarchy, and mobile reading without flattening the character of the publication.'
 deliverables:
-  - title: 'Editorial-first redesign'
-    description: 'Shifted the visual language away from a generic site shell toward an experience that feels like a living digital magazine built around headlines and reading flow.'
-  - title: 'Sharper information architecture'
-    description: 'Reorganized the content hierarchy so categories, guides, current news, and commercial pathways feel easier to discover and move through.'
-  - title: 'Hebrew reading optimization'
-    description: 'Tuned layout rhythm, spacing, and content framing for Hebrew readers so the portal feels more legible and natural in daily use.'
-  - title: 'Modernized theme implementation'
-    description: 'Installed and adapted a newer WordPress theme layer, then shaped it around the site’s editorial and community goals rather than out-of-the-box defaults.'
+- title: 'Editorial-first WordPress redesign'
+  description: 'A newer WordPress theme layer was installed and adapted around headlines, story cards and reading flow, then shaped to Alondon''s editorial and community goals rather than left at out-of-the-box defaults.'
+- title: 'Information architecture for real breadth'
+  description: 'Twelve navigation sections and roughly seventy categories were grouped so news, magazine features, practical guides, listings and the advertise page each have a legible place, with search and most-viewed lists helping readers cut across the structure.'
+- title: 'Hebrew RTL reading system'
+  description: 'Typography, spacing and content framing were tuned for Hebrew readers, from the news ticker and category grids down to long-form article pages, keeping the right-to-left experience consistent across breakpoints.'
+- title: 'Community and commercial pathways'
+  description: 'Membership, user-submitted listings, the newsletter and the advertise page were given clear entry points alongside the editorial content, so participation and revenue routes are visible without taking over the reading experience.'
 gallery:
-  - image: '/images/case-studies/alondon-community-portal/gallery-01.jpg?v=20260422b'
-    alt: 'Alondon article page with a long-form headline, lead image, and article body start'
-    caption: 'Feature stories were reframed with a calmer long-form hierarchy so the article page feels like an editorial destination rather than a generic post template.'
-  - image: '/images/case-studies/alondon-community-portal/gallery-02.jpg?v=20260422b'
-    alt: 'Alondon magazine archive page with digital cover cards and browsing controls'
-    caption: 'The archive is easier to browse as a living magazine library, giving historic issues a cleaner grid and stronger visual continuity.'
-  - image: '/images/case-studies/alondon-community-portal/gallery-03.jpg?v=20260422b'
-    alt: 'Alondon community feed showing additional editorial cards and story summaries lower in the category page'
-    caption: 'Deeper feed sections now hold together more confidently, helping multiple content types coexist without collapsing into clutter.'
+- image: '/images/case-studies/alondon-community-portal/gallery-01.jpg?v=20261214'
+  alt: 'Alondon digital magazine archive showing a grid of sixteen magazine covers from April 2020 to September 2026'
+  caption: 'The digital archive presents 16 covers from April 2020 to September 2026 as a browsable library, connecting the twice-yearly print edition, now at issue 269, to the daily life of the website.'
+- image: '/images/case-studies/alondon-community-portal/gallery-02.jpg?v=20261214'
+  alt: 'Alondon community category page with a dense grid of Hebrew editorial cards and story summaries'
+  caption: 'Category pages hold a genuinely dense grid of Hebrew story cards. The structure groups and paces that density so readers can scan a busy community feed without losing their place.'
+- image: '/images/case-studies/alondon-community-portal/gallery-03.jpg?v=20261214'
+  alt: 'Alondon long-form article page with a Hebrew headline, lead image and the opening of the article body'
+  caption: 'Long-form articles get a calmer hierarchy: a clear headline, a lead image and an unhurried body column, so a feature story reads like a magazine piece rather than a generic blog post.'
 evidence:
-  - title: 'The portal moved from dated to editorial'
-    value: 'Editorial Redesign'
-    description: 'The interface now presents the publication more like a modern content destination, with stronger hierarchy and improved visual consistency.'
-    before: 'Legacy presentation'
-    after: 'Editorial-led experience'
-    tone: 'qualitative'
-  - title: 'Navigation became easier to scan'
-    value: 'Clearer IA'
-    description: 'Key categories and business pathways were restructured so readers can move between current content, guides, and commercial areas with less friction.'
-    before: 'Dense navigation'
-    after: 'Clearer paths'
-    tone: 'qualitative'
-  - title: 'Content structure feels more intentional'
-    value: 'Content Hierarchy'
-    description: 'The new page organization gives different content types a clearer role, making the portal feel less fragmented and more readable.'
-    before: 'Mixed content blocks'
-    after: 'Organized editorial system'
-    tone: 'qualitative'
-  - title: 'Mobile reading experience improved'
-    value: 'Mobile Reading'
-    description: 'The redesign tightened spacing and layout behavior across breakpoints so headlines, modules, and article entry points remain usable on mobile.'
-    before: 'Basic responsiveness'
-    after: 'Refined mobile flow'
-    tone: 'qualitative'
+- after: 'Heritage-led editorial identity'
+  before: 'Legacy site presentation'
+  description: 'Alondon has published since 1994, has been online since 2001 and still prints twice a year. The redesign kept that continuity visible instead of presenting the magazine as if it had started yesterday.'
+  title: 'A print heritage carried into digital'
+  value: 'Since 1994'
+- after: 'Archive as a magazine library'
+  before: 'Archive as storage'
+  description: 'The digital archive presents 16 magazine covers spanning April 2020 to September 2026, with the print run reaching issue 269. Covers are shown as a clean grid that invites browsing rather than hiding history in a file list.'
+  title: 'The magazine archive as a browsable library'
+  value: '16 covers'
+- after: 'Dense, but grouped and scannable'
+  before: 'Dense, hard to scan'
+  description: 'Twelve navigation sections and roughly seventy categories is a lot, and the navigation remains dense because the community genuinely uses that breadth. The work made the density scannable and grouped, rather than pretending it could be designed away.'
+  title: 'Density organised, not denied'
+  value: '12 sections'
+- after: 'Hebrew-first reading flow'
+  before: 'Generic post templates'
+  description: 'Layout rhythm, headline hierarchy and article framing were tuned for right-to-left Hebrew reading, so long-form features, guides and listings feel natural on desktop and on smaller screens alike.'
+  title: 'Reading designed for Hebrew first'
+  value: 'Hebrew RTL'
 results:
-  - metric: 'User Experience'
-    before: 'Legacy'
-    after: 'Modern'
-    improvement: 'Redesign'
-  - metric: 'Navigation'
-    before: 'Complex'
-    after: 'Intuitive'
-    improvement: 'Optimized'
-  - metric: 'Content Structure'
-    before: 'Unstructured'
-    after: 'Categorized'
-    improvement: 'Organized'
-  - metric: 'Mobile Experience'
-    before: 'Basic'
-    after: 'Responsive'
-    improvement: 'Enhanced'
+- metric: 'User Experience'
+  before: 'Legacy'
+  after: 'Modern'
+  improvement: 'Redesign'
+- metric: 'Navigation'
+  before: 'Complex'
+  after: 'Intuitive'
+  improvement: 'Optimized'
+- metric: 'Content Structure'
+  before: 'Unstructured'
+  after: 'Categorized'
+  improvement: 'Organized'
+- metric: 'Mobile Experience'
+  before: 'Basic'
+  after: 'Responsive'
+  improvement: 'Enhanced'
 services:
-  - 'Theme Customization'
-  - 'UI/UX Design'
-  - 'Content Strategy'
-  - 'Information Architecture'
-  - 'Performance Optimization'
-testimonial:
-  quote: "The new design perfectly captures the essence of our community. It's not just a website; it's a home for Israelis in London."
-  author: 'Carmel Faraggi'
-  role: 'Editorial Board'
-
-# Hebrew Translations
+- 'WordPress theme customisation'
+- 'Editorial UX design'
+- 'Information architecture'
+- 'Hebrew RTL typography and layout'
+- 'Category and archive structure'
+- 'Responsive reading design'
 he:
   cta:
     title: 'מנהלים אתר WordPress עשיר בתוכן שצריך מבנה ברור יותר?'
     description: 'אפשר לארגן מחדש ניווט, היררכיה עריכתית וקריאה במובייל בלי לאבד את האופי של המגזין.'
   title: 'Alondon - פורטל קהילה ישראלי בלונדון'
-  summary: 'עיצוב מחדש אסטרטגי של פורטל קהילה ותיק בעברית, שהפך מגזין ותיק לפרסום דיגיטלי מודרני עם ניווט וזרימת קריאה ברורים יותר.'
+  summary: 'עלונדון הוא מגזין קהילתי בעברית, מימין לשמאל, על פלטפורמת WordPress, עבור ישראלים שחיים בלונדון ובבריטניה. הוא מתפרסם מאז 1994, נמצא ברשת מאז 2001 ועדיין יוצא בדפוס פעמיים בשנה, ומחזיק תחת קורת גג אחת חדשות, כתבות מגזין, מדריכים מעשיים, לוחות קהילתיים ופרסום. העבודה מסגרה מחדש את הרוחב הזה כפרסום דיגיטלי קריא, בלי לשטח את האופי שהקוראים מכירים כבר עשרות שנים.'
   industry: 'הוצאה לאור ודיגיטל'
   duration: '8 שבועות'
   hero:
-    alt: 'עמוד הקהילה של עלונדון עם כרטיסי תוכן עריכתיים וגריד צפוף יותר'
-    supportingCopy: 'רענון וורדפרס מבוסס תוכן שהפך מגזין קהילתי ותיק לפלטפורמת תוכן עברית מודרנית, קריאה וברורה יותר.'
+    alt: 'דף הבית של עלונדון עם כותרות בעברית, טיקר חדשות וכתבה מובלטת'
+    supportingCopy: 'מגזין קהילתי עם שלושים שנות דפוס מאחוריו אי אפשר לעצב מחדש כמו דף נחיתה של סטארטאפ. בעמוד הבית של עלונדון היו צריכים לחיות יחד פס חדשות, כתבות עדכניות, הכתבות הנצפות ביותר, מדריכים ומסלולים קהילתיים, בעברית ומימין לשמאל, ועדיין להרגיש כמו פרסום אחד ולא כמו ערימת מודולים.'
+    image: '/images/case-studies/alondon-community-portal/hero.jpg?v=20261214'
   overview:
     title: 'לרענן פורטל קהילתי ותיק בלי לאבד את הקול המוכר שלו'
-    summary: 'התייחסנו ל-Alondon כמוצר מערכתי-עריכתי ולא כעוד redesign גנרי, עם מיקוד בהיררכיה, קריאות, ניווט ומבנה חזק יותר לעומק התוכן שהפורטל מחזיק.'
+    summary: 'עלונדון מתפרסם מאז 1994, יש לו אתר מאז 2001, והוא עדיין מוציא מהדורת דפוס פעמיים בשנה, כשהגיליון האחרון הוא מספר 269. ההיסטוריה הזו היא המוצר עצמו. קוראים מגיעים מסיבות שונות לגמרי: חדשות קהילתיות, מדריך מעשי להתאקלמות בלונדון, מודעה שהם עצמם פרסמו, או הארכיון הדיגיטלי של שערי המגזין. העיצוב מחדש התייחס לאתר כמערכת עריכתית ולא כמעטפת אתר גנרית. ההיררכיה, הריווח ומבנה הקטגוריות עובדו מחדש כך ששנים עשר מדורי ניווט וכשבעים קטגוריות יוכלו לחיות לצד פס חדשות, רשימת הנצפים ביותר, חיפוש, ניוזלטר ואזור חברים, כשהקריאה עצמה נשארת רגועה, בעברית תחילה, ומזוהה מיד כעלונדון.'
   deliverables:
-    - title: 'עיצוב מחדש בגישה עריכתית'
-      description: 'העברנו את השפה הוויזואלית ממעטפת אתר גנרית לחוויה שמרגישה כמו מגזין דיגיטלי חי, סביב כותרות וזרימת קריאה.'
-    - title: 'ארכיטקטורת מידע חדה יותר'
-      description: 'ארגנו מחדש את ההיררכיה כך שקטגוריות, מדריכים, חדשות עדכניות ואזורים מסחריים יהיו קלים יותר לגילוי ולתנועה.'
-    - title: 'אופטימיזציה לקריאה בעברית'
-      description: 'שיפרנו קצב פריסה, ריווח ומסגור תוכן עבור קוראי עברית, כדי שהפורטל ירגיש טבעי ונוח יותר לשימוש יומיומי.'
-    - title: 'מימוש Theme מודרני יותר'
-      description: 'התקנו והתאמנו שכבת Theme חדשה בוורדפרס, ואז עיצבנו אותה סביב היעדים העריכתיים והקהילתיים של האתר ולא סביב ברירות מחדל.'
+  - title: 'עיצוב מחדש עריכתי ב-WordPress'
+    description: 'שכבת Theme חדשה הותקנה והותאמה סביב כותרות, כרטיסי כתבות וזרימת קריאה, ואז עוצבה לפי היעדים העריכתיים והקהילתיים של עלונדון במקום להישאר בברירות המחדל.'
+  - title: 'ארכיטקטורת מידע לרוחב אמיתי'
+    description: 'שנים עשר מדורי ניווט וכשבעים קטגוריות קובצו כך שלחדשות, לכתבות מגזין, למדריכים מעשיים, ללוחות ולעמוד הפרסום יש מקום ברור, כשהחיפוש ורשימת הנצפים ביותר עוזרים לקוראים לחצות את המבנה.'
+  - title: 'מערכת קריאה בעברית מימין לשמאל'
+    description: 'הטיפוגרפיה, הריווח ומסגור התוכן כוונו לקוראי עברית, מפס החדשות וגרידי הקטגוריות ועד עמודי כתבות העומק, עם חוויית RTL עקבית בכל רוחב מסך.'
+  - title: 'מסלולים קהילתיים ומסחריים'
+    description: 'אזור החברים, המודעות שהמשתמשים מפרסמים, הניוזלטר ועמוד הפרסום קיבלו כניסות ברורות לצד התוכן העריכתי, כך שהשתתפות והכנסות נראות לעין בלי להשתלט על הקריאה.'
   gallery:
-    - image: '/images/case-studies/alondon-community-portal/gallery-01.jpg?v=20260422b'
-      alt: 'עמוד כתבה של עלונדון עם כותרת עומק, תמונת פתיחה ותחילת גוף המאמר'
-      caption: 'עמודי כתבה עוצבו מחדש עם היררכיה רגועה יותר לקריאה, כך שהחוויה מרגישה עריכתית ולא כמו תבנית פוסט גנרית.'
-    - image: '/images/case-studies/alondon-community-portal/gallery-02.jpg?v=20260422b'
-      alt: 'עמוד ארכיון המגזין של עלונדון עם כרטיסי גיליונות וניווט'
-      caption: 'הארכיון מרגיש כיום כמו ספרייה חיה של גיליונות, עם גריד נקי יותר והמשכיות ויזואלית טובה יותר בין השנים.'
-    - image: '/images/case-studies/alondon-community-portal/gallery-03.jpg?v=20260422b'
-      alt: 'פיד קהילה עמוק יותר בעלונדון עם כרטיסי תוכן ותקצירים'
-      caption: 'גם החלקים העמוקים יותר בפיד מחזיקים יחד טוב יותר, כך שסוגי תוכן שונים יכולים לחיות זה לצד זה בלי להפוך לעומס.'
+  - image: '/images/case-studies/alondon-community-portal/gallery-01.jpg?v=20261214'
+    alt: 'ארכיון המגזין הדיגיטלי של עלונדון עם גריד של שישה עשר שערי מגזין מאפריל 2020 עד ספטמבר 2026'
+    caption: 'הארכיון הדיגיטלי מציג 16 שערים מאפריל 2020 עד ספטמבר 2026 כספרייה שאפשר לדפדף בה, ומחבר את מהדורת הדפוס החצי שנתית, שהגיעה לגיליון 269, לחיי היומיום של האתר.'
+  - image: '/images/case-studies/alondon-community-portal/gallery-02.jpg?v=20261214'
+    alt: 'עמוד קטגוריה קהילתי של עלונדון עם גריד צפוף של כרטיסי תוכן ותקצירי כתבות בעברית'
+    caption: 'עמודי הקטגוריות מחזיקים גריד צפוף באמת של כרטיסי כתבות בעברית. המבנה מקבץ ומקצב את הצפיפות הזו כך שאפשר לסרוק פיד קהילתי עמוס בלי לאבד את המקום.'
+  - image: '/images/case-studies/alondon-community-portal/gallery-03.jpg?v=20261214'
+    alt: 'עמוד כתבת עומק של עלונדון עם כותרת בעברית, תמונת פתיחה ותחילת גוף המאמר'
+    caption: 'כתבות עומק מקבלות היררכיה רגועה יותר: כותרת ברורה, תמונת פתיחה ועמודת טקסט לא ממהרת, כך שכתבה נקראת כמו חומר מגזיני ולא כמו פוסט בלוג גנרי.'
   evidence:
-    - title: 'הפורטל עבר ממראה מיושן לתחושה עריכתית'
-      value: 'עיצוב עריכתי'
-      description: 'הממשק מציג כיום את המגזין כיעד תוכן מודרני, עם היררכיה ברורה יותר ועקביות ויזואלית משופרת.'
-      before: 'מראה ישן'
-      after: 'חוויה עריכתית'
-      tone: 'qualitative'
-    - title: 'הניווט נהיה קל יותר לסריקה'
-      value: 'ארכיטקטורת מידע'
-      description: 'הקטגוריות המרכזיות והמסלולים העסקיים אורגנו מחדש כך שקל יותר לנוע בין תוכן עדכני, מדריכים ואזורים מסחריים.'
-      before: 'ניווט צפוף'
-      after: 'מסלולים ברורים יותר'
-      tone: 'qualitative'
-    - title: 'מבנה התוכן נהיה מכוון יותר'
-      value: 'היררכיית תוכן'
-      description: 'הארגון החדש נותן לכל סוג תוכן תפקיד ברור יותר, כך שהפורטל מרגיש פחות מפורק ויותר קריא.'
-      before: 'בלוקים מעורבבים'
-      after: 'מערכת עריכתית מאורגנת'
-      tone: 'qualitative'
-    - title: 'הקריאה במובייל השתפרה'
-      value: 'קריאה במובייל'
-      description: 'העיצוב הידק את הריווח וההתנהגות של הפריסה בכל breakpoint, כך שכותרות ומודולים נשארים שימושיים גם במובייל.'
-      before: 'רספונסיביות בסיסית'
-      after: 'זרימה ניידת משופרת'
-      tone: 'qualitative'
+  - after: 'זהות עריכתית עם שורשים'
+    before: 'מראה אתר מיושן'
+    description: 'עלונדון מתפרסם מאז 1994, נמצא ברשת מאז 2001 ועדיין יוצא בדפוס פעמיים בשנה. העיצוב מחדש שמר על ההמשכיות הזו גלויה, במקום להציג את המגזין כאילו נולד אתמול.'
+    title: 'מורשת דפוס שנכנסת לדיגיטל'
+    value: 'מאז 1994'
+  - after: 'ארכיון כספריית מגזינים'
+    before: 'ארכיון כמחסן'
+    description: 'הארכיון הדיגיטלי מציג 16 שערי מגזין מאפריל 2020 עד ספטמבר 2026, כשהדפוס הגיע לגיליון 269. השערים מוצגים בגריד נקי שמזמין דפדוף, במקום להסתיר את ההיסטוריה ברשימת קבצים.'
+    title: 'ארכיון המגזין כספרייה שאפשר לדפדף בה'
+    value: '16 שערים'
+  - after: 'צפוף, אבל מקובץ וקריא'
+    before: 'צפוף וקשה לסריקה'
+    description: 'שנים עשר מדורי ניווט וכשבעים קטגוריות זה הרבה, והניווט נשאר צפוף כי הקהילה באמת משתמשת ברוחב הזה. העבודה הפכה את הצפיפות למקובצת וקלה לסריקה, במקום להעמיד פנים שאפשר לעצב אותה החוצה.'
+    title: 'צפיפות מאורגנת, לא מוכחשת'
+    value: '12 מדורים'
+  - after: 'זרימת קריאה בעברית תחילה'
+    before: 'תבניות פוסט גנריות'
+    description: 'קצב הפריסה, היררכיית הכותרות ומסגור התוכן כוונו לקריאה בעברית מימין לשמאל, כך שכתבות עומק, מדריכים ומודעות מרגישים טבעיים במחשב ובמסכים קטנים כאחד.'
+    title: 'קריאה שמתוכננת קודם כול לעברית'
+    value: 'עברית RTL'
   results:
-    - metric: 'חווית משתמש'
-      before: 'מיושן'
-      after: 'מודרני'
-      improvement: 'עיצוב מחדש'
-    - metric: 'ניווט באתר'
-      before: 'מורכב'
-      after: 'אינטואיטיבי'
-      improvement: 'אופטימיזציה'
-    - metric: 'מבנה תוכן'
-      before: 'לא מובנה'
-      after: 'מקטוגר'
-      improvement: 'ארגון מחדש'
-    - metric: 'חווית מובייל'
-      before: 'בסיסי'
-      after: 'רספונסיבי'
-      improvement: 'שדרוג'
+  - metric: 'חווית משתמש'
+    before: 'מיושן'
+    after: 'מודרני'
+    improvement: 'עיצוב מחדש'
+  - metric: 'ניווט באתר'
+    before: 'מורכב'
+    after: 'אינטואיטיבי'
+    improvement: 'אופטימיזציה'
+  - metric: 'מבנה תוכן'
+    before: 'לא מובנה'
+    after: 'מקטוגר'
+    improvement: 'ארגון מחדש'
+  - metric: 'חווית מובייל'
+    before: 'בסיסי'
+    after: 'רספונסיבי'
+    improvement: 'שדרוג'
   services:
-    - 'התאמת Theme'
-    - 'עיצוב UI/UX'
-    - 'אסטרטגיית תוכן'
-    - 'ארכיטקטורת מידע'
-    - 'שיפור ביצועים'
-  testimonial:
-    quote: 'העיצוב החדש תופס בדיוק את המהות של הקהילה שלנו. זה לא סתם אתר, זה בית לישראלים בלונדון.'
-    author: "כרמל פרג'י"
-    role: 'מערכת האתר'
+  - 'התאמת Theme ב-WordPress'
+  - 'עיצוב חוויית משתמש עריכתית'
+  - 'ארכיטקטורת מידע'
+  - 'טיפוגרפיה ופריסה בעברית RTL'
+  - 'מבנה קטגוריות וארכיון'
+  - 'עיצוב קריאה רספונסיבי'
   content: |
     ## הקשר
-    
+
     Alondon הוא מגזין ופורטל ותיק בעברית לישראלים שחיים בלונדון ובבריטניה או מבקרים בהן. הפלטפורמה משלבת חדשות, כתבות מגזין, מדריכים, אירועים, מידע עסקי ומשאבים קהילתיים.
-    
+
     ## האתגר
-    
+
     זה לא היה redesign של חנות. הבעיה המרכזית הייתה עריכתית: אתר WordPress עשיר בתוכן היה צריך היררכיה ברורה יותר, ניווט קל יותר, קריאה טובה יותר במובייל והפרדה ברורה בין תוכן עדכני, מדריכים ירוקי-עד ותוכן מסחרי.
-    
+
     ## היישום
-    
+
     - התאמת Theme חדש לגלישה וקריאה עריכתית במקום למבנה של מסחר.
     - ארגון מחדש של ארכיטקטורת המידע בין המדורים והקטגוריות המרכזיים.
     - שיפור טיפוגרפיה בעברית, ריווח, ניווט והתנהגות רספונסיבית.
     - יצירת כניסות ברורות יותר לתוכן עסקי ופרסומי בלי לתת לו להשתלט על חוויית הקריאה.
     - שמירה על ארכיון הפרסום תוך הצגת התוכן העדכני במערכת מודרנית יותר.
-    
+
     ## מה השתנה
-    
+
     הפורטל מתנהג היום יותר כמו מגזין דיגיטלי קוהרנטי. קל יותר לסרוק מדורים, לנוע בין תוכן עריכתי למידע שימושי ולקרוא במסכים קטנים. מאחר שזה בעיקר שיפור של ארכיטקטורת מידע ו-UX עריכתי, מקרה הבוחן מציג את השינוי הזה ישירות ולא כטענת מכירות.
 de:
   title: Alondon Community Portal
-  summary: Strategische Neugestaltung eines seit langem bestehenden hebräischen Community-Portals, um ein altes Magazin in eine moderne digitale Publikation mit klarerer Navigation und klarerem Lesefluss umzuwandeln.
+  summary: 'Alondon ist ein hebräisches Community-Magazin auf WordPress, von rechts nach links gelesen, für Israelis in London und in ganz Großbritannien. Es erscheint seit 1994, ist seit 2001 online und wird weiterhin zweimal im Jahr gedruckt. Nachrichten, Magazinbeiträge, praktische Ratgeber, Community-Anzeigen und Werbung leben hier unter einem dichten redaktionellen Dach. Die Arbeit hat diese Breite als lesbare digitale Publikation neu gerahmt, ohne den Charakter zu verwässern, den Leserinnen und Leser seit Jahrzehnten kennen.'
   industry: Digitales Publizieren
   duration: 8 Wochen
   cta:
     title: Betreiben Sie eine inhaltsreiche WordPress-Plattform, die eine klarere Struktur benötigt?
     description: Wir können Navigation, redaktionelle Hierarchie und mobiles Lesen neu organisieren, ohne den Charakter der Publikation zu verflachen.
   hero:
-    image: /images/case-studies/alondon-community-portal/hero.jpg?v=20260422b
-    alt: Alondon-Community-Kategorieseite mit redaktionellen Karten und einem dichteren hebräischen Inhaltsraster
-    supportingCopy: Eine inhaltsorientierte WordPress-Aktualisierung, die ein langjähriges Community-Magazin in eine moderne, lesbare hebräische Veröffentlichungsplattform umgestaltet.
+    image: '/images/case-studies/alondon-community-portal/hero.jpg?v=20261214'
+    alt: 'Alondon-Startseite mit hebräischen Schlagzeilen, Nachrichtenticker und Hauptbeitrag'
+    supportingCopy: 'Ein Community-Magazin mit dreißig Jahren Druckgeschichte lässt sich nicht wie eine Startup-Landingpage neu gestalten. Die Startseite von Alondon musste einen Nachrichtenticker, aktuelle Beiträge, die meistgelesenen Artikel, Ratgeber und Community-Wege gleichzeitig tragen, auf Hebräisch und von rechts nach links, und sich trotzdem wie eine einzige Publikation anfühlen und nicht wie ein Stapel von Modulen.'
   overview:
-    title: Erneuerung eines alten Community-Portals, ohne seine Stimme zu verlieren
-    summary: Wir haben Alondon als redaktionelles Produkt und nicht als allgemeine Neugestaltung der Website betrachtet und uns dabei auf Hierarchie, Lesbarkeit, Navigation und eine stärkere Struktur für die Breite des Inhalts der Publikation konzentriert.
+    title: 'Ein etabliertes Community-Portal erneuern, ohne seine Stimme zu verlieren'
+    summary: 'Alondon erscheint seit 1994, hat seit 2001 eine Website und produziert weiterhin zweimal im Jahr eine Druckausgabe, inzwischen bei Heft 269. Diese Geschichte ist das Produkt. Leserinnen und Leser kommen aus ganz unterschiedlichen Gründen: aktuelle Community-Nachrichten, ein praktischer Ratgeber zum Ankommen in London, eine selbst eingestellte Anzeige oder das digitale Archiv der Magazincover. Die Neugestaltung behandelte die Website als redaktionelles System und nicht als generische Website-Hülle. Hierarchie, Abstände und Kategoriestruktur wurden so überarbeitet, dass zwölf Navigationsbereiche und rund siebzig Kategorien neben Nachrichtenticker, Meistgelesen-Listen, Suche, Newsletter und Mitgliederfunktionen bestehen können, während das Lesen selbst ruhig, hebräisch zuerst und unverkennbar Alondon bleibt.'
   deliverables:
-  - title: Redaktionelle Neugestaltung
-    description: Die visuelle Sprache wurde weg von einer generischen Site-Hülle hin zu einem Erlebnis verschoben, das sich wie ein lebendiges digitales Magazin anfühlt, das auf Schlagzeilen und Lesefluss basiert.
-  - title: Schärfere Informationsarchitektur
-    description: Die Inhaltshierarchie wurde neu organisiert, damit Kategorien, Leitfäden, aktuelle Nachrichten und kommerzielle Pfade leichter zu entdecken und zu durchsuchen sind.
-  - title: Hebräische Leseoptimierung
-    description: Layoutrhythmus, Abstände und Inhaltsrahmen wurden für hebräische Leser angepasst, sodass sich das Portal im täglichen Gebrauch besser lesbar und natürlicher anfühlt.
-  - title: Modernisierte Theme-Implementierung
-    description: Installierte und passte eine neuere WordPress-Themenebene an und passte sie dann an die redaktionellen und Community-Ziele der Website an, anstatt an Standardvorgaben.
+  - title: 'Redaktionelle Neugestaltung in WordPress'
+    description: 'Eine neuere WordPress-Theme-Ebene wurde installiert und um Überschriften, Beitragskarten und Lesefluss herum angepasst, dann auf die redaktionellen und Community-Ziele von Alondon zugeschnitten statt bei den Standardvorgaben zu bleiben.'
+  - title: 'Informationsarchitektur für echte Breite'
+    description: 'Zwölf Navigationsbereiche und rund siebzig Kategorien wurden so gruppiert, dass Nachrichten, Magazinbeiträge, praktische Ratgeber, Anzeigen und die Werbeseite jeweils einen lesbaren Platz haben, während Suche und Meistgelesen-Listen helfen, die Struktur zu durchqueren.'
+  - title: 'Hebräisches RTL-Lesesystem'
+    description: 'Typografie, Abstände und Inhaltsrahmung wurden für hebräische Leserinnen und Leser abgestimmt, vom Nachrichtenticker und den Kategorierastern bis zu langen Artikelseiten, mit konsistentem RTL-Erlebnis über alle Bildschirmbreiten.'
+  - title: 'Community- und kommerzielle Wege'
+    description: 'Mitgliedschaft, von Nutzerinnen und Nutzern eingestellte Anzeigen, der Newsletter und die Werbeseite erhielten klare Einstiege neben den redaktionellen Inhalten, sodass Beteiligung und Einnahmewege sichtbar sind, ohne das Lesen zu dominieren.'
   gallery:
-  - image: /images/case-studies/alondon-community-portal/gallery-01.jpg?v=20260422b
-    alt: Eine Londoner Artikelseite mit einer langen Überschrift, einem Hauptbild und einem Artikelanfang
-    caption: Feature-Storys wurden mit einer ruhigeren Langform-Hierarchie neu gestaltet, sodass die Artikelseite wie ein redaktionelles Ziel und nicht wie eine generische Beitragsvorlage wirkt.
-  - image: /images/case-studies/alondon-community-portal/gallery-02.jpg?v=20260422b
-    alt: Archivseite des Alondon-Magazins mit digitalen Coverkarten und Browsing-Steuerelementen
-    caption: Das Archiv ist als lebendige Zeitschriftenbibliothek einfacher zu durchsuchen und verleiht historischen Themen ein klareres Raster und eine stärkere visuelle Kontinuität.
-  - image: /images/case-studies/alondon-community-portal/gallery-03.jpg?v=20260422b
-    alt: Alondon-Community-Feed mit zusätzlichen redaktionellen Karten und Story-Zusammenfassungen weiter unten auf der Kategorieseite
-    caption: Tiefere Feed-Abschnitte halten jetzt sicherer zusammen, sodass mehrere Inhaltstypen nebeneinander existieren können, ohne dass sie in Unordnung versinken.
+  - image: '/images/case-studies/alondon-community-portal/gallery-01.jpg?v=20261214'
+    alt: 'Digitales Magazinarchiv von Alondon mit einem Raster aus sechzehn Magazincovern von April 2020 bis September 2026'
+    caption: 'Das digitale Archiv zeigt 16 Cover von April 2020 bis September 2026 als durchsuchbare Bibliothek und verbindet die halbjährliche Druckausgabe, inzwischen bei Heft 269, mit dem Alltag der Website.'
+  - image: '/images/case-studies/alondon-community-portal/gallery-02.jpg?v=20261214'
+    alt: 'Community-Kategorieseite von Alondon mit einem dichten Raster hebräischer Beitragskarten und Zusammenfassungen'
+    caption: 'Kategorieseiten tragen ein wirklich dichtes Raster hebräischer Beitragskarten. Die Struktur gruppiert und taktet diese Dichte, sodass sich ein voller Community-Feed scannen lässt, ohne den Überblick zu verlieren.'
+  - image: '/images/case-studies/alondon-community-portal/gallery-03.jpg?v=20261214'
+    alt: 'Lange Artikelseite von Alondon mit hebräischer Überschrift, Hauptbild und dem Anfang des Artikeltexts'
+    caption: 'Lange Artikel erhalten eine ruhigere Hierarchie: eine klare Überschrift, ein Hauptbild und eine entspannte Textspalte, sodass ein Beitrag wie ein Magazinstück liest und nicht wie ein generischer Blogpost.'
   evidence:
-  - title: Das Portal wurde von datiert auf redaktionell umgestellt
-    value: Redaktionelle Neugestaltung
-    description: Die Benutzeroberfläche präsentiert die Publikation jetzt eher wie ein modernes Inhaltsziel mit stärkerer Hierarchie und verbesserter visueller Konsistenz.
-    before: Legacy-Präsentation
-    after: Redaktionell geleitete Erfahrung
-    tone: qualitative
-  - title: Die Navigation wurde einfacher zu scannen
-    value: Klarere Folgenabschätzung
-    description: Schlüsselkategorien und Geschäftspfade wurden neu strukturiert, damit Leser reibungsloser zwischen aktuellen Inhalten, Leitfäden und kommerziellen Bereichen wechseln können.
-    before: Dichte Navigation
-    after: Klarere Wege
-    tone: qualitative
-  - title: Die Inhaltsstruktur wirkt bewusster
-    value: Inhaltshierarchie
-    description: Die neue Seitenorganisation gibt verschiedenen Inhaltstypen eine klarere Rolle, wodurch das Portal weniger fragmentiert und besser lesbar wirkt.
-    before: Blöcke mit gemischtem Inhalt
-    after: Organisiertes Redaktionssystem
-    tone: qualitative
-  - title: Das mobile Leseerlebnis wurde verbessert
-    value: Mobiles Lesen
-    description: Durch die Neugestaltung wurden die Abstände und das Layoutverhalten über Haltepunkte hinweg verschärft, sodass Überschriften, Module und Artikeleinstiegspunkte auf Mobilgeräten weiterhin verwendbar sind.
-    before: Grundlegende Reaktionsfähigkeit
-    after: Verfeinerter mobiler Ablauf
-    tone: qualitative
+  - after: 'Redaktionelle Identität mit Wurzeln'
+    before: 'Veraltete Website-Präsentation'
+    description: 'Alondon erscheint seit 1994, ist seit 2001 online und wird weiterhin zweimal im Jahr gedruckt. Die Neugestaltung hielt diese Kontinuität sichtbar, statt das Magazin so zu präsentieren, als wäre es gestern entstanden.'
+    title: 'Druckerbe, das digital weiterlebt'
+    value: 'Seit 1994'
+  - after: 'Archiv als Magazinbibliothek'
+    before: 'Archiv als Ablage'
+    description: 'Das digitale Archiv zeigt 16 Magazincover von April 2020 bis September 2026, während die Druckausgabe Heft 269 erreicht hat. Die Cover stehen in einem klaren Raster, das zum Stöbern einlädt, statt Geschichte in einer Dateiliste zu verstecken.'
+    title: 'Das Magazinarchiv als durchsuchbare Bibliothek'
+    value: '16 Cover'
+  - after: 'Dicht, aber gruppiert und scannbar'
+    before: 'Dicht und schwer zu scannen'
+    description: 'Zwölf Navigationsbereiche und rund siebzig Kategorien sind viel, und die Navigation bleibt dicht, weil die Community diese Breite wirklich nutzt. Die Arbeit machte die Dichte gruppiert und scannbar, statt so zu tun, als ließe sie sich wegdesignen.'
+    title: 'Dichte organisiert, nicht geleugnet'
+    value: '12 Bereiche'
+  - after: 'Lesefluss mit Hebräisch zuerst'
+    before: 'Generische Beitragsvorlagen'
+    description: 'Layoutrhythmus, Überschriftenhierarchie und Inhaltsrahmung wurden auf das hebräische Lesen von rechts nach links abgestimmt, sodass lange Beiträge, Ratgeber und Anzeigen auf dem Desktop wie auf kleinen Bildschirmen natürlich wirken.'
+    title: 'Lesen, zuerst für Hebräisch entworfen'
+    value: 'Hebräisch RTL'
   results:
   - metric: Benutzererfahrung
     before: Vermächtnis
@@ -279,15 +260,12 @@ de:
     after: Reaktionsfreudig
     improvement: Verbessert
   services:
-  - Theme-Anpassung
-  - UI/UX-Design
-  - Content-Strategie
-  - Informationsarchitektur
-  - Leistungsoptimierung
-  testimonial:
-    quote: Das neue Design fängt die Essenz unserer Community perfekt ein. Es ist nicht nur eine Website; Es ist ein Zuhause für Israelis in London.
-    author: Carmel Faraggi
-    role: Redaktion
+  - 'WordPress-Theme-Anpassung'
+  - 'Redaktionelles UX-Design'
+  - 'Informationsarchitektur'
+  - 'Hebräische RTL-Typografie und Layout'
+  - 'Kategorie- und Archivstruktur'
+  - 'Responsives Lesedesign'
   content: '
 
     ## Kontext
