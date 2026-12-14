@@ -1,8 +1,8 @@
 ---
-title: 'Hands & Vision Artist Collective Platform'
+title: 'Hands & Vision Artist Representation Platform'
 slug: 'hands-and-vision-artist-collective'
 client: 'Hands & Vision Collective'
-industry: 'Art, Events & Creative Production'
+industry: 'Artist Representation & Creative Production'
 platform: 'WordPress + WooCommerce'
 featured: true
 portfolioOrder: 6
@@ -10,90 +10,90 @@ siteUrl: 'https://handsandvision.com/'
 brand:
   primary: '#254b61'
   accent: '#d9b6dc'
-thumbnail: '/images/case-studies/hands-and-vision-artist-collective/hero.jpg?v=20260630b'
-heroImage: '/images/case-studies/hands-and-vision-artist-collective/hero.jpg?v=20260630b'
+thumbnail: '/images/case-studies/hands-and-vision-artist-collective/hero.jpg?v=20261214'
+heroImage: '/images/case-studies/hands-and-vision-artist-collective/hero.jpg?v=20261214'
 hero:
-  image: '/images/case-studies/hands-and-vision-artist-collective/hero.jpg?v=20260630b'
+  image: '/images/case-studies/hands-and-vision-artist-collective/hero.jpg?v=20261214'
   alt: 'Hands & Vision homepage with the collective wordmark, bilingual navigation, and primary calls to action'
-  supportingCopy: 'A bilingual WordPress platform that brings a multidisciplinary artist collective, five creative-service paths, artist discovery, gallery work, and commerce into one expressive digital home.'
+  supportingCopy: 'A bilingual WordPress platform for an artist-representation and creative-production agency: eight service areas, seven artist profiles, and a 70-work gallery, connected in both directions.'
 overview:
-  title: 'Giving a multidisciplinary collective one coherent digital stage'
-  summary: 'Hands & Vision spans live art, murals, digital work, industrial objects, stage design, artist representation, and collectible pieces. The platform turns that range into a navigable system without flattening the energy of the work, balancing strong imagery with clear service, artist, gallery, contact, and shop paths.'
-summary: 'A bilingual WordPress and WooCommerce platform for Hands & Vision, unifying artist discovery, creative services, gallery work, contact paths, and collectible commerce in a bold visual system.'
+  title: 'From the work you loved to the artist behind it'
+  summary: 'Hands & Vision represents visual artists and produces creative work across painting, sculpture, murals, live art, digital art, spatial installations, and design objects. The platform connects every service to the works and artists who deliver it, and every artist back to the services they offer, without flattening the energy of the work.'
+summary: 'A bilingual WordPress and WooCommerce platform for Hands & Vision, connecting eight service areas, seven artist profiles, a 70-work gallery, and inquiry paths in one expressive system.'
 cta:
   title: 'Building a creative platform for multiple audiences?'
-  description: 'We can structure services, artists, content, and commerce so each audience gets a clear path without losing the creative identity.'
+  description: 'We can structure services, artists, content, and inquiry paths so each audience gets a clear route without losing the creative identity.'
 deliverables:
   - title: 'Collective-first visual identity'
-    description: 'Built the experience around high-impact artwork, a custom Hands & Vision mark, and a petrol, lilac, pink, and warm-yellow palette that lets very different disciplines still feel part of one collective.'
-  - title: 'Five clear creative-service paths'
-    description: 'Structured industrial objects, live event art, spatial wall art, digital art, and stage design as distinct offers with direct routes into deeper service pages.'
-  - title: 'Artist discovery system'
-    description: 'Organized the collective into dedicated artist profiles so visitors can move from the group identity to individual practices, styles, and work.'
-  - title: 'Gallery-led storytelling'
-    description: 'Created an image-forward gallery rhythm that gives murals, installations, live work, objects, and digital pieces enough room to communicate before the copy takes over.'
+    description: 'Built the experience around a gradient eye-petal flower mark in warm yellow, pink, and lilac on deep petrol, with cream, pink, and lilac sections that let very different disciplines still feel part of one collective.'
+  - title: 'Eight service areas, twelve ways in'
+    description: 'Structured design and industrial objects, decorative event objects, spatial art, digital art, live art, murals, tattoos, and the art gallery as distinct offers, surfaced through twelve homepage service cards including album covers, apparel print, event graphics, and logos and branding.'
+  - title: 'Two-way artist discovery'
+    description: 'Every service page shows works grouped by artist and links into artist profiles, while each of the seven profiles links back to the services that artist offers, so visitors can start from a service or from a name.'
+  - title: 'A gallery of 70 works'
+    description: 'Organized 70 gallery works into one block per artist with artist filtering, giving murals, installations, live work, objects, and digital pieces room to communicate before the copy takes over.'
   - title: 'Bilingual RTL/LTR experience'
-    description: 'Supported Hebrew and English entry points while keeping navigation, spacing, content hierarchy, and interaction patterns coherent across both reading directions.'
-  - title: 'Commerce-ready foundation'
-    description: 'Connected the editorial experience to WooCommerce shop and cart paths, allowing collectible work to sit inside the same ecosystem as services and artist representation.'
+    description: 'Hebrew is the default with full RTL behavior, and English runs LTR in the same system, keeping navigation, spacing, content hierarchy, and interaction patterns coherent across both reading directions.'
+  - title: 'Inquiry paths, not a hard sell'
+    description: 'Connected the editorial experience to a contact form, WhatsApp and newsletter calls to action, per-service inquiry prompts, and an inquiry-based WooCommerce art collection, so collectible work sits inside the same ecosystem as services and representation.'
 gallery:
-  - image: '/images/case-studies/hands-and-vision-artist-collective/hero.jpg?v=20260630b'
+  - image: '/images/case-studies/hands-and-vision-artist-collective/hero.jpg?v=20261214'
     alt: 'Hands & Vision homepage with the collective wordmark, bilingual navigation, and primary calls to action'
     caption: 'The homepage opens with the collective identity, bilingual navigation, and two direct paths into artist discovery and project inquiries.'
-  - image: '/images/case-studies/hands-and-vision-artist-collective/gallery-01.jpg?v=20260630b'
-    alt: 'Hands & Vision services page with bilingual navigation, editorial typography, and an industrial-object feature image'
-    caption: 'The services page uses a restrained editorial hero and large project imagery to turn a broad creative practice into a clear professional offer.'
-  - image: '/images/case-studies/hands-and-vision-artist-collective/gallery-02.jpg?v=20260630b'
-    alt: 'Hands & Vision gallery page with artist filters and a responsive masonry artwork grid'
-    caption: 'The gallery combines artist filtering, visible collection counts, and an image-led masonry composition without losing the site’s calm navigation system.'
-  - image: '/images/case-studies/hands-and-vision-artist-collective/gallery-03.jpg?v=20260630b'
-    alt: 'Hands & Vision art shop with bilingual navigation, category filters, and the opening product collection'
-    caption: 'The shop extends the same visual language into commerce, pairing collection filters and product discovery with the editorial character of the main site.'
+  - image: '/images/case-studies/hands-and-vision-artist-collective/gallery-01.jpg?v=20261214'
+    alt: 'Hands & Vision live art service page with a collage hero and works-by-artist filter'
+    caption: 'Service pages turn a broad creative practice into a clear professional offer, then show the works behind each service grouped by artist.'
+  - image: '/images/case-studies/hands-and-vision-artist-collective/gallery-02.jpg?v=20261214'
+    alt: 'Hands & Vision art gallery page with a collage hero and works-by-artist filter'
+    caption: 'The gallery groups 70 works by artist with filtering, so visitors can browse the whole collective or follow one artist at a time.'
+  - image: '/images/case-studies/hands-and-vision-artist-collective/gallery-03.jpg?v=20261214'
+    alt: 'Hands & Vision artists index with circular portraits of the seven collective artists'
+    caption: 'The artists index puts faces to the collective: seven profiles, each linking onward to the services that artist offers.'
 evidence:
   - title: 'The offer is organized without losing its creative range'
-    value: '5 Service Verticals'
-    description: 'Five distinct service categories give visitors a direct way into the kind of work they need while preserving one collective identity across the site.'
+    value: '8 Service Areas'
+    description: 'Eight service pages, surfaced through twelve homepage cards, give visitors a direct way into the kind of work they need while preserving one collective identity across the site.'
     before: 'Mixed creative disciplines'
     after: 'Clear service architecture'
     tone: 'qualitative'
-  - title: 'Individual artists are discoverable inside the collective'
-    value: '13 Artist Profiles'
-    description: 'Dedicated profile routes let the homepage introduce the roster while giving every represented artist a focused destination of their own.'
+  - title: 'Artists and services point to each other'
+    value: '7 Artist Profiles'
+    description: 'Service pages group works by artist and link into profiles, and each profile links back to the services that artist offers, so discovery works from either direction.'
     before: 'Collective-only overview'
-    after: 'Artist-level discovery'
+    after: 'Two-way artist discovery'
+    tone: 'qualitative'
+  - title: 'The work itself carries the proof'
+    value: '70 Gallery Works'
+    description: 'Seventy works are grouped and filterable by artist in the gallery, and the same artist-grouped works appear inside each relevant service page.'
+    before: 'Scattered portfolio pieces'
+    after: 'Artist-grouped gallery'
     tone: 'qualitative'
   - title: 'Hebrew and English share one coherent system'
     value: 'Bilingual + RTL'
-    description: 'Language switching, logical layout behavior, and Hebrew-first content support local audiences without closing the platform to international visitors.'
+    description: 'Hebrew-first content with logical RTL layout supports local audiences, while the English LTR experience keeps the platform open to international visitors.'
     before: 'Single-direction experience'
     after: 'RTL and LTR entry points'
-    tone: 'qualitative'
-  - title: 'Services, representation, gallery, and shop connect'
-    value: 'One Creative Ecosystem'
-    description: 'The information architecture links commissioned work, artist discovery, visual proof, contact, and collectible commerce instead of treating them as separate websites.'
-    before: 'Fragmented audience paths'
-    after: 'Connected creative journey'
     tone: 'qualitative'
 results:
   - metric: 'Service Discovery'
     before: 'Mixed disciplines'
-    after: 'Five focused service paths'
+    after: 'Eight service areas, twelve homepage cards'
     improvement: 'Structured'
   - metric: 'Artist Discovery'
     before: 'Collective overview'
-    after: 'Dedicated artist profiles'
-    improvement: 'Expanded'
-  - metric: 'Localization'
-    before: 'Single-direction presentation'
-    after: 'Hebrew RTL and English LTR'
-    improvement: 'Bilingual'
-  - metric: 'Commercial Journey'
+    after: 'Seven profiles linked both ways to services'
+    improvement: 'Connected'
+  - metric: 'Gallery'
+    before: 'Scattered pieces'
+    after: '70 works grouped and filtered by artist'
+    improvement: 'Organized'
+  - metric: 'Inquiry Journey'
     before: 'Separate inquiries and artwork'
-    after: 'Services, contact, and shop connected'
+    after: 'Contact, WhatsApp, newsletter, and collection inquiries connected'
     improvement: 'Unified'
 services:
   - 'Custom WordPress Theme'
-  - 'WooCommerce Integration'
+  - 'WooCommerce Art Collection'
   - 'RTL & Bilingual UX'
   - 'Information Architecture'
   - 'Artist Directory'
@@ -102,192 +102,192 @@ services:
 he:
   cta:
     title: 'בונים פלטפורמה יצירתית לכמה קהלים שונים?'
-    description: 'אפשר לחבר שירותים, אמנים, תוכן ומסחר כך שלכל קהל יהיה מסלול ברור בלי לאבד את הזהות היצירתית.'
-  title: 'פלטפורמת קולקטיב האמנים Hands & Vision'
-  summary: 'פלטפורמת WordPress ו-WooCommerce דו-לשונית עבור Hands & Vision, שמחברת גילוי אמנים, שירותי קריאייטיב, גלריה, יצירת קשר ומסחר ביצירות למערכת ויזואלית אחת.'
-  industry: 'אמנות, אירועים והפקה יצירתית'
+    description: 'אפשר לחבר שירותים, אמנים, תוכן ומסלולי פנייה כך שלכל קהל יהיה מסלול ברור בלי לאבד את הזהות היצירתית.'
+  title: 'פלטפורמת ייצוג האמנים Hands & Vision'
+  summary: 'פלטפורמת WordPress ו-WooCommerce דו-לשונית עבור Hands & Vision, שמחברת שמונה תחומי שירות, שבעה פרופילי אמנים, גלריה של 70 עבודות ומסלולי פנייה למערכת ויזואלית אחת.'
+  industry: 'ייצוג אמנים והפקה יצירתית'
   hero:
     alt: 'דף הבית של Hands & Vision עם לוגו הקולקטיב, ניווט דו-לשוני וקריאות לפעולה'
-    supportingCopy: 'פלטפורמת WordPress דו-לשונית שמחברת קולקטיב רב-תחומי, חמישה מסלולי שירות, גילוי אמנים, גלריה ומסחר לבית דיגיטלי אחד ובעל נוכחות.'
+    supportingCopy: 'פלטפורמת WordPress דו-לשונית לסוכנות ייצוג אמנים והפקה קריאטיבית: שמונה תחומי שירות, שבעה פרופילי אמנים וגלריה של 70 עבודות, מחוברים בשני הכיוונים.'
   overview:
-    title: 'לתת לקולקטיב רב-תחומי במה דיגיטלית אחת וברורה'
-    summary: 'Hands & Vision פועל באמנות לייב, ציורי קיר, אמנות דיגיטלית, אובייקטים תעשייתיים, עיצוב במות, ייצוג אמנים ויצירות לאספנות. הפלטפורמה הופכת את המגוון הזה למערכת קלה לניווט בלי להחליש את האנרגיה של העבודות, עם איזון בין דימויים חזקים לבין מסלולים ברורים לשירותים, אמנים, גלריה, יצירת קשר וחנות.'
+    title: 'מהעבודה שאהבתם לאמן שיצר אותה'
+    summary: 'Hands & Vision מייצג אמנים חזותיים ומפיק עבודות בציור, פיסול, ציורי קיר, אמנות לייב, אמנות דיגיטלית, מיצבים מרחביים ואובייקטים עיצוביים. הפלטפורמה מחברת כל שירות לעבודות ולאמנים שמבצעים אותו, וכל אמן בחזרה לשירותים שהוא מציע, בלי להחליש את האנרגיה של העבודות.'
   deliverables:
     - title: 'זהות ויזואלית שמתחילה בקולקטיב'
-      description: 'בנינו את החוויה סביב עבודות בעלות נוכחות, סימן מותג ייחודי ופלטת פטרול, לילך, ורוד וצהוב חם שמאפשרת לדיסציפלינות שונות להרגיש חלק מאותו עולם.'
-    - title: 'חמישה מסלולי שירות ברורים'
-      description: 'ארגנו אובייקטים תעשייתיים, אמנות לייב באירועים, אמנות קיר מרחבית, אמנות דיגיטלית ועיצוב במות כהצעות נפרדות עם נתיב ישיר לעמודי שירות עמוקים יותר.'
-    - title: 'מערכת לגילוי אמנים'
-      description: 'ארגנו את הקולקטיב בפרופילים ייעודיים כך שמבקרים יכולים לעבור מהזהות הקבוצתית לפרקטיקה, לסגנון ולעבודות של כל אמן ואמנית.'
-    - title: 'סיפור שמובל על ידי גלריה'
-      description: 'יצרנו קצב גלריה מבוסס דימויים שנותן לציורי קיר, מיצבים, אמנות לייב, אובייקטים ועבודות דיגיטליות לדבר לפני שהטקסט משתלט.'
+      description: 'בנינו את החוויה סביב סימן פרח בעלי־עין בגרדיאנט של צהוב חם, ורוד ולילך על פטרול עמוק, עם מקטעי קרם, ורוד ולילך שמאפשרים לדיסציפלינות שונות להרגיש חלק מאותו עולם.'
+    - title: 'שמונה תחומי שירות, שתים־עשרה דרכי כניסה'
+      description: 'ארגנו אובייקטים עיצוביים ותעשייתיים, אובייקטים דקורטיביים לאירועים, אמנות מרחבית, אמנות דיגיטלית, אמנות לייב, ציורי קיר, קעקועים וגלריית אמנות כהצעות נפרדות, שמוצגות ב־12 כרטיסי שירות בדף הבית, כולל עטיפות אלבומים, הדפסי ביגוד, גרפיקה לאירועים ולוגו ומיתוג.'
+    - title: 'גילוי אמנים דו־כיווני'
+      description: 'כל עמוד שירות מציג עבודות מקובצות לפי אמן ומקשר לפרופילי האמנים, וכל אחד משבעת הפרופילים מקשר בחזרה לשירותים שאותו אמן מציע, כך שאפשר להתחיל מהשירות או מהשם.'
+    - title: 'גלריה של 70 עבודות'
+      description: 'ארגנו 70 עבודות בגלריה בבלוק אחד לכל אמן עם סינון לפי אמן, כך שציורי קיר, מיצבים, עבודות לייב, אובייקטים ויצירות דיגיטליות מדברים לפני שהטקסט משתלט.'
     - title: 'חוויה דו-לשונית ב-RTL וב-LTR'
-      description: 'תמכנו בכניסה בעברית ובאנגלית תוך שמירה על ניווט, ריווח, היררכיית תוכן ודפוסי אינטראקציה עקביים בשני כיווני הקריאה.'
-    - title: 'תשתית מוכנה למסחר'
-      description: 'חיברנו את החוויה העריכתית למסלולי חנות ועגלה של WooCommerce, כך שעבודות לאספנות חיות באותה מערכת עם שירותים וייצוג אמנים.'
+      description: 'עברית היא ברירת המחדל עם התנהגות RTL מלאה, והאנגלית רצה ב-LTR באותה מערכת, עם ניווט, ריווח, היררכיית תוכן ודפוסי אינטראקציה עקביים בשני כיווני הקריאה.'
+    - title: 'מסלולי פנייה, לא מכירה קשה'
+      description: 'חיברנו את החוויה העריכתית לטופס יצירת קשר, קריאות WhatsApp וניוזלטר, הנחיות פנייה בכל שירות וקולקציית אמנות ב-WooCommerce במסלול בקשת הצעת מחיר, כך שיצירות לאספנות חיות באותה מערכת עם שירותים וייצוג.'
   gallery:
-    - image: '/images/case-studies/hands-and-vision-artist-collective/hero.jpg?v=20260630b'
+    - image: '/images/case-studies/hands-and-vision-artist-collective/hero.jpg?v=20261214'
       alt: 'דף הבית של Hands & Vision עם לוגו הקולקטיב, ניווט דו-לשוני וקריאות לפעולה'
       caption: 'דף הבית נפתח בזהות הקולקטיב, ניווט דו-לשוני ושני מסלולים ישירים לגילוי אמנים ולפניות פרויקט.'
-    - image: '/images/case-studies/hands-and-vision-artist-collective/gallery-01.jpg?v=20260630b'
-      alt: 'עמוד השירותים של Hands & Vision עם ניווט דו-לשוני, טיפוגרפיה עריכתית ותמונת אובייקט תעשייתי'
-      caption: 'עמוד השירותים משתמש בפתיח עריכתי מאופק ובתמונות פרויקט גדולות כדי להפוך פרקטיקה יצירתית רחבה להצעה מקצועית וברורה.'
-    - image: '/images/case-studies/hands-and-vision-artist-collective/gallery-02.jpg?v=20260630b'
-      alt: 'עמוד הגלריה של Hands & Vision עם סינון לפי אמן וגריד עבודות masonry רספונסיבי'
-      caption: 'הגלריה מחברת סינון לפי אמן, ספירת עבודות גלויה וקומפוזיציית masonry מבוססת תמונות בלי לאבד את מערכת הניווט הרגועה של האתר.'
-    - image: '/images/case-studies/hands-and-vision-artist-collective/gallery-03.jpg?v=20260630b'
-      alt: 'חנות האמנות של Hands & Vision עם ניווט דו-לשוני, מסנני קטגוריה ותחילת אוסף המוצרים'
-      caption: 'החנות מרחיבה את אותה שפה ויזואלית למסחר ומחברת סינון אוספים וגילוי מוצרים לאופי העריכתי של האתר הראשי.'
+    - image: '/images/case-studies/hands-and-vision-artist-collective/gallery-01.jpg?v=20261214'
+      alt: 'עמוד שירות האמנות לייב של Hands & Vision עם קולאז׳ ראשי וסינון עבודות לפי אמן'
+      caption: 'עמודי השירות הופכים פרקטיקה יצירתית רחבה להצעה מקצועית וברורה, ואז מציגים את העבודות מאחורי כל שירות מקובצות לפי אמן.'
+    - image: '/images/case-studies/hands-and-vision-artist-collective/gallery-02.jpg?v=20261214'
+      alt: 'עמוד גלריית האמנות של Hands & Vision עם קולאז׳ ראשי וסינון עבודות לפי אמן'
+      caption: 'הגלריה מקבצת 70 עבודות לפי אמן עם סינון, כך שאפשר לגלוש בכל הקולקטיב או לעקוב אחרי אמן אחד בכל פעם.'
+    - image: '/images/case-studies/hands-and-vision-artist-collective/gallery-03.jpg?v=20261214'
+      alt: 'אינדקס האמנים של Hands & Vision עם דיוקנאות עגולים של שבעת אמני הקולקטיב'
+      caption: 'אינדקס האמנים נותן פנים לקולקטיב: שבעה פרופילים, וכל אחד מהם ממשיך לשירותים שאותו אמן מציע.'
   evidence:
     - title: 'ההצעה מאורגנת בלי לאבד את המגוון היצירתי'
-      value: '5 תחומי שירות'
-      description: 'חמש קטגוריות שירות נותנות למבקרים דרך ישירה לעבודה שהם צריכים, תוך שמירה על זהות קולקטיבית אחת בכל האתר.'
+      value: '8 תחומי שירות'
+      description: 'שמונה עמודי שירות, שמוצגים ב־12 כרטיסים בדף הבית, נותנים למבקרים דרך ישירה לעבודה שהם צריכים תוך שמירה על זהות קולקטיבית אחת בכל האתר.'
       before: 'דיסציפלינות מעורבבות'
       after: 'ארכיטקטורת שירות ברורה'
       tone: 'qualitative'
-    - title: 'אפשר לגלות אמנים יחידים בתוך הקולקטיב'
-      value: '13 פרופילי אמנים'
-      description: 'עמודי פרופיל ייעודיים מאפשרים לדף הבית להציג את הנבחרת ולכל אמן ואמנית לקבל יעד ממוקד משלהם.'
+    - title: 'אמנים ושירותים מצביעים זה על זה'
+      value: '7 פרופילי אמנים'
+      description: 'עמודי שירות מקבצים עבודות לפי אמן ומקשרים לפרופילים, וכל פרופיל מקשר בחזרה לשירותים שאותו אמן מציע, כך שהגילוי עובד משני הכיוונים.'
       before: 'סקירה קבוצתית בלבד'
-      after: 'גילוי ברמת האמן'
+      after: 'גילוי אמנים דו־כיווני'
+      tone: 'qualitative'
+    - title: 'העבודות עצמן הן ההוכחה'
+      value: '70 עבודות בגלריה'
+      description: 'שבעים עבודות מקובצות וניתנות לסינון לפי אמן בגלריה, ואותן עבודות מקובצות־אמן מופיעות גם בתוך כל עמוד שירות רלוונטי.'
+      before: 'יצירות תיק עבודות מפוזרות'
+      after: 'גלריה מקובצת לפי אמן'
       tone: 'qualitative'
     - title: 'עברית ואנגלית חולקות מערכת אחת עקבית'
       value: 'דו-לשוני + RTL'
-      description: 'החלפת שפה, פריסה לוגית ותוכן שמתחיל בעברית תומכים בקהל המקומי בלי לסגור את הפלטפורמה למבקרים בינלאומיים.'
+      description: 'תוכן שמתחיל בעברית עם פריסת RTL לוגית תומך בקהל המקומי, והחוויה האנגלית ב-LTR משאירה את הפלטפורמה פתוחה למבקרים בינלאומיים.'
       before: 'חוויה בכיוון אחד'
       after: 'כניסה ב-RTL וב-LTR'
-      tone: 'qualitative'
-    - title: 'שירותים, ייצוג, גלריה וחנות מתחברים'
-      value: 'אקוסיסטם יצירתי אחד'
-      description: 'ארכיטקטורת המידע מחברת עבודה מוזמנת, גילוי אמנים, הוכחה ויזואלית, יצירת קשר ומסחר ביצירות במקום להתייחס אליהם כאתרים נפרדים.'
-      before: 'מסלולי קהל מפוצלים'
-      after: 'מסע יצירתי מחובר'
       tone: 'qualitative'
   results:
     - metric: 'גילוי שירותים'
       before: 'דיסציפלינות מעורבבות'
-      after: 'חמישה מסלולי שירות ממוקדים'
+      after: 'שמונה תחומי שירות, 12 כרטיסים בדף הבית'
       improvement: 'מובנה'
     - metric: 'גילוי אמנים'
       before: 'סקירת קולקטיב'
-      after: 'פרופילי אמנים ייעודיים'
-      improvement: 'מורחב'
-    - metric: 'לוקליזציה'
-      before: 'תצוגה בכיוון אחד'
-      after: 'עברית RTL ואנגלית LTR'
-      improvement: 'דו-לשוני'
-    - metric: 'מסע מסחרי'
+      after: 'שבעה פרופילים מקושרים דו־כיוונית לשירותים'
+      improvement: 'מחובר'
+    - metric: 'גלריה'
+      before: 'יצירות מפוזרות'
+      after: '70 עבודות מקובצות ומסוננות לפי אמן'
+      improvement: 'מאורגן'
+    - metric: 'מסע פנייה'
       before: 'פניות ויצירות בנפרד'
-      after: 'שירותים, יצירת קשר וחנות מחוברים'
+      after: 'יצירת קשר, WhatsApp, ניוזלטר ובקשות מהקולקציה מחוברים'
       improvement: 'מאוחד'
   services:
     - 'תבנית WordPress מותאמת'
-    - 'אינטגרציית WooCommerce'
+    - 'קולקציית אמנות ב-WooCommerce'
     - 'חוויית RTL דו-לשונית'
     - 'ארכיטקטורת מידע'
     - 'אינדקס אמנים'
     - 'חוויית גלריה'
   content: |
     ## האתגר
-    
-    Hands & Vision מחבר שירותים יצירתיים שניתן להזמין, ייצוג אמנים, עבודות גלריה, תוכן דו-לשוני ומסחר. הסיכון היה לקבל אתר מרשים ויזואלית אך חלש בניווט, או אתר מסודר מדי שמוחק את האופי של הקולקטיב.
-    
+
+    Hands & Vision הוא סוכנות ייצוג אמנים והפקה קריאטיבית: לקוחות מגיעים עם שירות בראש, כמו ציור קיר או אמנות לייב לאירוע, או עם שם של אמן שכבר הכירו. הסיכון היה לקבל אתר מרשים ויזואלית אך חלש בניווט, או אתר מסודר מדי שמוחק את האופי של הקולקטיב.
+
     ## מבנה הפלטפורמה
-    
-    ארגנו את החוויה בהיררכיה ברורה: זהות הקולקטיב, חמישה תחומי שירות, פרופילי אמנים, עבודות גלריה, יצירת קשר ומסחר. לכל סוג תוכן יש תפקיד מוגדר, כך שלקוחות שירות יכולים להבין מה ניתן להזמין בזמן שמבקרים שמגיעים בגלל האמנות עדיין יכולים לגלוש בעבודות בלי להיכנס למשפך של סוכנות.
-    
+
+    ארגנו את החוויה סביב חיבור דו־כיווני: שמונה תחומי שירות, שבעה פרופילי אמנים וגלריה של 70 עבודות. כל עמוד שירות מציג את העבודות שלו מקובצות לפי אמן ומקשר לפרופילים, וכל פרופיל מקשר בחזרה לשירותים שאותו אמן מציע. כך אפשר להגיע מהשירות לעבודות ולאמנים, ומהאמן לשירותים שלו.
+
     ## מערכת דו-לשונית
-    
-    עברית ואנגלית חולקות את אותה ארכיטקטורת תוכן עם התנהגות לוגית ב-RTL וב-LTR. החלפת השפה לא יוצרת אתר שני ומנותק, והמסלולים לאמנים, שירותים ומסחר נשארים עקביים בשני הכיוונים.
-    
+
+    עברית היא ברירת המחדל עם התנהגות RTL מלאה, והאנגלית רצה ב-LTR באותה ארכיטקטורת תוכן. החלפת השפה לא יוצרת אתר שני ומנותק, והמסלולים לאמנים, שירותים ופניות נשארים עקביים בשני הכיוונים.
+
     ## מה השתנה
-    
-    לקולקטיב יש עכשיו פלטפורמה אחת לכמה כוונות שונות. קל יותר לגלות שירותים, לכל אמן מיוצג יש יעד משלו, הגלריה מספקת הוכחה ויזואלית ו-WooCommerce יכול לתמוך בעבודות לאספנות בלי להפוך את כל האתר לחנות.
+
+    לסוכנות יש עכשיו פלטפורמה אחת לכמה כוונות שונות. קל יותר לגלות שירותים דרך 12 כרטיסים בדף הבית, לכל אמן מיוצג יש יעד משלו שמקושר לשירותים שלו, הגלריה מספקת הוכחה ויזואלית של 70 עבודות, ומסלולי הפנייה, מטופס ו-WhatsApp ועד בקשת הצעת מחיר מהקולקציה, מחוברים לאותה מערכת.
 de:
-  title: Kollektive Plattform für Hands & Vision-Künstler
-  summary: Eine zweisprachige WordPress- und WooCommerce-Plattform für Hands & Vision, die Künstlerentdeckung, kreative Dienste, Galeriearbeit, Kontaktwege und Sammlerhandel in einem auffälligen visuellen System vereint.
-  industry: Kunst, Events und kreative Produktion
+  title: Künstlervertretungs-Plattform für Hands & Vision
+  summary: Eine zweisprachige WordPress- und WooCommerce-Plattform für Hands & Vision, die acht Servicebereiche, sieben Künstlerprofile, eine Galerie mit 70 Arbeiten und Anfragewege in einem ausdrucksstarken System verbindet.
+  industry: Künstlervertretung und kreative Produktion
   cta:
     title: Eine kreative Plattform für mehrere Zielgruppen aufbauen?
-    description: Wir können Dienste, Künstler, Inhalte und Handel so strukturieren, dass jedes Publikum einen klaren Weg erhält, ohne die kreative Identität zu verlieren.
+    description: Wir können Dienste, Künstler, Inhalte und Anfragewege so strukturieren, dass jedes Publikum einen klaren Weg erhält, ohne die kreative Identität zu verlieren.
   hero:
-    image: /images/case-studies/hands-and-vision-artist-collective/hero.jpg?v=20260630b
+    image: /images/case-studies/hands-and-vision-artist-collective/hero.jpg?v=20261214
     alt: Hands & Vision-Homepage mit der gemeinsamen Wortmarke, zweisprachiger Navigation und primären Handlungsaufforderungen
-    supportingCopy: Eine zweisprachige WordPress-Plattform, die ein multidisziplinäres Künstlerkollektiv, fünf kreative Servicepfade, Künstlerentdeckung, Galeriearbeit und Handel in einem ausdrucksstarken digitalen Zuhause vereint.
+    supportingCopy: 'Eine zweisprachige WordPress-Plattform für eine Agentur für Künstlervertretung und kreative Produktion: acht Servicebereiche, sieben Künstlerprofile und eine Galerie mit 70 Arbeiten, in beide Richtungen verbunden.'
   overview:
-    title: Einem multidisziplinären Kollektiv eine zusammenhängende digitale Bühne geben
-    summary: Hands & Vision umfasst Live-Kunst, Wandgemälde, digitale Arbeiten, Industrieobjekte, Bühnendesign, Künstlerdarstellungen und Sammlerstücke. Die Plattform verwandelt diesen Bereich in ein navigierbares System, ohne die Energie der Arbeit zu verflachen, indem sie starke Bilder mit klaren Service-, Künstler-, Galerie-, Kontakt- und Shoppfaden in Einklang bringt.
+    title: Von der Arbeit, die Sie liebten, zum Künstler dahinter
+    summary: Hands & Vision vertritt bildende Künstler und produziert kreative Arbeiten in Malerei, Skulptur, Wandmalerei, Live-Kunst, digitaler Kunst, räumlichen Installationen und Designobjekten. Die Plattform verbindet jeden Service mit den Arbeiten und Künstlern, die ihn liefern, und jeden Künstler zurück zu den Services, die er anbietet, ohne die Energie der Arbeit abzuflachen.
   deliverables:
   - title: Kollektiv-erste visuelle Identität
-    description: Das Erlebnis basiert auf beeindruckenden Kunstwerken, einem individuellen Hands & Vision-Zeichen und einer Palette aus Petrol, Flieder, Rosa und warmem Gelb, die dafür sorgt, dass sich sehr unterschiedliche Disziplinen dennoch als Teil eines Kollektivs fühlen.
-  - title: Fünf klare kreative Servicepfade
-    description: Strukturierte Industrieobjekte, Live-Event-Kunst, räumliche Wandkunst, digitale Kunst und Bühnenbild als eigenständige Angebote mit direkten Zugängen zu tieferen Serviceseiten.
-  - title: Künstlererkennungssystem
-    description: Organisierte das Kollektiv in spezielle Künstlerprofile, damit Besucher von der Gruppenidentität zu individuellen Praktiken, Stilen und Werken übergehen können.
-  - title: Galeriegeführtes Geschichtenerzählen
-    description: Erstellte einen bildorientierten Galerierhythmus, der Wandgemälden, Installationen, Live-Arbeiten, Objekten und digitalen Stücken genügend Raum zur Kommunikation gibt, bevor die Kopie die Oberhand gewinnt.
+    description: Das Erlebnis basiert auf einem Farbverlauf-Blütenzeichen aus Augenblättern in warmem Gelb, Rosa und Flieder auf tiefem Petrol, mit Creme-, Rosa- und Fliederabschnitten, die sehr unterschiedliche Disziplinen als Teil eines Kollektivs wirken lassen.
+  - title: Acht Servicebereiche, zwölf Zugänge
+    description: Design- und Industrieobjekte, dekorative Eventobjekte, räumliche Kunst, digitale Kunst, Live-Kunst, Wandmalerei, Tätowierungen und die Kunstgalerie als eigenständige Angebote strukturiert, auf der Homepage über zwölf Servicekarten sichtbar, darunter Albumcover, Bekleidungsdruck, Eventgrafiken sowie Logos und Branding.
+  - title: Künstlerentdeckung in beide Richtungen
+    description: Jede Serviceseite zeigt Arbeiten gruppiert nach Künstler und verlinkt in Künstlerprofile, während jedes der sieben Profile zurück zu den Services verlinkt, die dieser Künstler anbietet, sodass Besucher bei einem Service oder einem Namen beginnen können.
+  - title: Eine Galerie mit 70 Arbeiten
+    description: 70 Galeriearbeiten in einem Block pro Künstler mit Künstlerfilter organisiert, sodass Wandmalereien, Installationen, Live-Arbeiten, Objekte und digitale Stücke sprechen, bevor der Text die Oberhand gewinnt.
   - title: Zweisprachiges RTL/LTR-Erlebnis
-    description: Unterstützte hebräische und englische Einstiegspunkte, wobei Navigation, Abstände, Inhaltshierarchie und Interaktionsmuster in beiden Leserichtungen kohärent bleiben.
-  - title: Handelstaugliches Fundament
-    description: Das redaktionelle Erlebnis wurde mit den Shop- und Warenkorbpfaden von WooCommerce verknüpft, sodass Sammlerstücke im selben Ökosystem wie Dienstleistungen und Künstlervertretung angesiedelt werden können.
+    description: Hebräisch ist die Standardeinstellung mit vollem RTL-Verhalten, und Englisch läuft in LTR im selben System, mit kohärenter Navigation, Abständen, Inhaltshierarchie und Interaktionsmustern in beiden Leserichtungen.
+  - title: Anfragewege statt harter Verkauf
+    description: Das redaktionelle Erlebnis mit Kontaktformular, WhatsApp- und Newsletter-Aufrufen, Anfragehinweisen auf jeder Serviceseite und einer anfragenbasierten WooCommerce-Kunstkollektion verbunden, sodass Sammlerstücke im selben Ökosystem wie Services und Vertretung leben.
   gallery:
-  - image: /images/case-studies/hands-and-vision-artist-collective/hero.jpg?v=20260630b
+  - image: /images/case-studies/hands-and-vision-artist-collective/hero.jpg?v=20261214
     alt: Hands & Vision-Homepage mit der gemeinsamen Wortmarke, zweisprachiger Navigation und primären Handlungsaufforderungen
     caption: Die Homepage öffnet sich mit der kollektiven Identität, zweisprachiger Navigation und zwei direkten Wegen zur Künstlersuche und Projektanfragen.
-  - image: /images/case-studies/hands-and-vision-artist-collective/gallery-01.jpg?v=20260630b
-    alt: Hands & Vision-Dienstleistungsseite mit zweisprachiger Navigation, redaktioneller Typografie und einem Industrieobjekt-Feature-Bild
-    caption: Die Dienstleistungsseite nutzt einen zurückhaltenden redaktionellen Charakter und große Projektbilder, um eine breite kreative Praxis in ein klares professionelles Angebot zu verwandeln.
-  - image: /images/case-studies/hands-and-vision-artist-collective/gallery-02.jpg?v=20260630b
-    alt: Hands & Vision-Galerieseite mit Künstlerfiltern und einem responsiven Mauerwerk-Grafikraster
-    caption: Die Galerie kombiniert Künstlerfilterung, sichtbare Sammlungszahlen und eine bildgesteuerte Mauerwerkskomposition, ohne das ruhige Navigationssystem der Website zu verlieren.
-  - image: /images/case-studies/hands-and-vision-artist-collective/gallery-03.jpg?v=20260630b
-    alt: Hands & Vision-Kunstshop mit zweisprachiger Navigation, Kategoriefiltern und der Eröffnungsproduktkollektion
-    caption: Der Shop überträgt die gleiche visuelle Sprache auf den Handel, indem er Kollektionsfilter und Produkterkundung mit dem redaktionellen Charakter der Hauptseite verbindet.
+  - image: /images/case-studies/hands-and-vision-artist-collective/gallery-01.jpg?v=20261214
+    alt: Hands & Vision-Serviceseite für Live-Art mit Collage-Hero und Filter für Arbeiten nach Künstler
+    caption: Serviceseiten verwandeln eine breite kreative Praxis in ein klares professionelles Angebot und zeigen dann die Arbeiten hinter jedem Service, gruppiert nach Künstler.
+  - image: /images/case-studies/hands-and-vision-artist-collective/gallery-02.jpg?v=20261214
+    alt: Hands & Vision-Kunstgalerie mit Collage-Hero und Filter für Arbeiten nach Künstler
+    caption: Die Galerie gruppiert 70 Arbeiten nach Künstler mit Filter, sodass Besucher das ganze Kollektiv durchstöbern oder einem Künstler folgen können.
+  - image: /images/case-studies/hands-and-vision-artist-collective/gallery-03.jpg?v=20261214
+    alt: Hands & Vision-Künstlerindex mit runden Porträts der sieben Kollektivkünstler
+    caption: 'Der Künstlerindex gibt dem Kollektiv Gesichter: sieben Profile, jedes mit Links zu den Services des jeweiligen Künstlers.'
   evidence:
   - title: Das Angebot ist organisiert, ohne seine kreative Bandbreite einzubüßen
-    value: 5 Dienstleistungsbranchen
-    description: Fünf unterschiedliche Servicekategorien bieten Besuchern einen direkten Zugang zu der Art von Arbeit, die sie benötigen, und wahren gleichzeitig eine gemeinsame Identität auf der gesamten Website.
+    value: 8 Servicebereiche
+    description: Acht Serviceseiten, auf der Homepage über zwölf Karten sichtbar, bieten Besuchern einen direkten Zugang zu der Art von Arbeit, die sie benötigen, und wahren gleichzeitig eine gemeinsame Identität auf der gesamten Website.
     before: Gemischte kreative Disziplinen
     after: Klare Servicearchitektur
     tone: qualitative
-  - title: Einzelne Künstler sind innerhalb des Kollektivs auffindbar
-    value: 13 Künstlerprofile
-    description: Spezielle Profilrouten ermöglichen es der Homepage, die Liste vorzustellen und gleichzeitig jedem vertretenen Künstler ein eigenes, gezieltes Ziel zu bieten.
+  - title: Künstler und Services zeigen aufeinander
+    value: 7 Künstlerprofile
+    description: Serviceseiten gruppieren Arbeiten nach Künstler und verlinken in Profile, und jedes Profil verlinkt zurück zu den Services, die dieser Künstler anbietet, sodass Entdeckung aus beiden Richtungen funktioniert.
     before: Nur kollektive Übersicht
-    after: Entdeckung auf Künstlerebene
+    after: Künstlerentdeckung in beide Richtungen
+    tone: qualitative
+  - title: Die Arbeiten selbst tragen den Beweis
+    value: 70 Galeriearbeiten
+    description: Siebzig Arbeiten sind in der Galerie nach Künstler gruppiert und filterbar, und dieselben nach Künstler gruppierten Arbeiten erscheinen in jeder relevanten Serviceseite.
+    before: Verstreute Portfolio-Stücke
+    after: Nach Künstler gruppierte Galerie
     tone: qualitative
   - title: Hebräisch und Englisch teilen ein kohärentes System
     value: Zweisprachig + RTL
-    description: Sprachwechsel, logisches Layoutverhalten und Inhalte, die zuerst auf Hebräisch basieren, unterstützen das lokale Publikum, ohne die Plattform für internationale Besucher zu schließen.
+    description: Inhalte zuerst auf Hebräisch mit logischem RTL-Layout unterstützen das lokale Publikum, während das englische LTR-Erlebnis die Plattform für internationale Besucher offen hält.
     before: Erlebnis in eine Richtung
     after: RTL- und LTR-Einstiegspunkte
     tone: qualitative
-  - title: Dienstleistungen, Repräsentation, Galerie und Shop-Anbindung
-    value: Ein kreatives Ökosystem
-    description: Die Informationsarchitektur verknüpft Auftragsarbeiten, Künstlerentdeckung, visuelle Beweise, Kontakt und Sammlerhandel, anstatt sie als separate Websites zu behandeln.
-    before: Fragmentierte Publikumspfade
-    after: Vernetzte kreative Reise
-    tone: qualitative
   results:
-  - metric: Diensterkennung
+  - metric: Serviceentdeckung
     before: Gemischte Disziplinen
-    after: Fünf fokussierte Servicepfade
+    after: Acht Servicebereiche, zwölf Homepage-Karten
     improvement: Strukturiert
   - metric: Künstlerentdeckung
     before: Kollektiver Überblick
-    after: Spezielle Künstlerprofile
-    improvement: Erweitert
-  - metric: Lokalisierung
-    before: Präsentation in eine Richtung
-    after: Hebräisches RTL und englisches LTR
-    improvement: Zweisprachig
-  - metric: Kommerzielle Reise
+    after: Sieben Profile, in beide Richtungen mit Services verbunden
+    improvement: Verbunden
+  - metric: Galerie
+    before: Verstreute Stücke
+    after: 70 Arbeiten, nach Künstler gruppiert und gefiltert
+    improvement: Organisiert
+  - metric: Anfrageweg
     before: Separate Anfragen und Druckvorlagen
-    after: Services, Kontakt und Shop verbunden
+    after: Kontakt, WhatsApp, Newsletter und Kollektionsanfragen verbunden
     improvement: Einheitlich
   services:
   - Benutzerdefiniertes WordPress-Theme
-  - WooCommerce-Integration
+  - WooCommerce-Kunstkollektion
   - RTL und zweisprachiges UX
   - Informationsarchitektur
   - Künstlerverzeichnis
@@ -297,41 +297,41 @@ de:
     ## Die Herausforderung
 
 
-    Hands & Vision vereint kreative Auftragsdienstleistungen, Künstlervertretung, Galeriearbeit, zweisprachige Inhalte und Handel. Das Risiko bestand entweder in einer optisch beeindruckenden Website mit schwacher Navigation oder in einer stark strukturierten Website, die den Charakter des Kollektivs abflachte.
+    Hands & Vision ist eine Agentur für Künstlervertretung und kreative Produktion: Kunden kommen mit einem Service im Kopf, etwa einer Wandmalerei oder Live-Kunst für ein Event, oder mit dem Namen eines Künstlers, den sie bereits kennen. Das Risiko war entweder eine optisch beeindruckende Website mit schwacher Navigation oder eine stark strukturierte Website, die den Charakter des Kollektivs abflachte.
 
 
     ## Plattformstruktur
 
 
-    Wir haben das Erlebnis nach einer klaren Hierarchie organisiert: kollektive Identität, fünf Dienstleistungsbereiche, individuelle Künstlerprofile, Galeriearbeit, Kontakt und Handel. Jeder Inhaltstyp hat eine definierte Rolle, sodass Dienstleistungskäufer verstehen können, was provisionspflichtig ist, während kunstorientierte Besucher die Arbeit dennoch durchstöbern können, ohne durch einen Trichter im Agenturstil gedrängt zu werden.
+    Wir haben das Erlebnis um eine Verbindung in beide Richtungen organisiert: acht Servicebereiche, sieben Künstlerprofile und eine Galerie mit 70 Arbeiten. Jede Serviceseite zeigt ihre Arbeiten gruppiert nach Künstler und verlinkt in Profile, und jedes Profil verlinkt zurück zu den Services, die dieser Künstler anbietet. So führt der Weg vom Service zu Arbeiten und Künstlern und vom Künstler zu seinen Services.
 
 
     ## Zweisprachiges System
 
 
-    Hebräisch und Englisch haben dieselbe Inhaltsarchitektur mit logischem RTL- und LTR-Verhalten. Durch den Sprachwechsel entsteht kein zweites, unverbundenes Erlebnis, und Künstler-, Service- und Handelswege bleiben in beide Richtungen konsistent.
+    Hebräisch ist die Standardeinstellung mit vollem RTL-Verhalten, und Englisch läuft in LTR in derselben Inhaltsarchitektur. Durch den Sprachwechsel entsteht kein zweites, unverbundenes Erlebnis, und die Wege zu Künstlern, Services und Anfragen bleiben in beide Richtungen konsistent.
 
 
     ## Was sich geändert hat
 
 
-    Das Kollektiv verfügt nun über eine Plattform für mehrere unterschiedliche Zwecke. Dienstleistungen sind leichter zu entdecken, vertretene Künstler haben spezielle Ziele, die Galerie bietet visuelle Beweise und WooCommerce kann Sammelwerke unterstützen, ohne die gesamte Website in einen Laden zu verwandeln.
+    Die Agentur verfügt nun über eine Plattform für mehrere unterschiedliche Zwecke. Services sind über zwölf Homepage-Karten leichter zu entdecken, jeder vertretene Künstler hat ein eigenes Ziel, das mit seinen Services verbunden ist, die Galerie liefert visuellen Beweis mit 70 Arbeiten, und die Anfragewege, vom Formular und WhatsApp bis zur Preisanfrage aus der Kollektion, sind mit demselben System verbunden.
 
     '
 ---
 
 ## The Challenge
 
-Hands & Vision combines commissioned creative services, artist representation, gallery work, bilingual content, and commerce. The risk was either a visually impressive site with weak navigation or a highly structured site that flattened the character of the collective.
+Hands & Vision is an artist-representation and creative-production agency: clients arrive with a service in mind, such as a mural or live art for an event, or with the name of an artist they already know. The risk was either a visually impressive site with weak navigation or a highly structured site that flattened the character of the collective.
 
 ## Platform Structure
 
-We organized the experience around a clear hierarchy: collective identity, five service verticals, individual artist profiles, gallery work, contact, and commerce. Each content type has a defined role, so service buyers can understand what is commissionable while art-led visitors can still browse the work without being pushed through an agency-style funnel.
+We organized the experience around a two-way connection: eight service areas, seven artist profiles, and a gallery of 70 works. Every service page shows its works grouped by artist and links into profiles, and every profile links back to the services that artist offers. Visitors can move from a service to the works and artists behind it, and from an artist to their services.
 
 ## Bilingual System
 
-Hebrew and English share the same content architecture with logical RTL and LTR behavior. The language switch does not create a second, disconnected experience, and artist, service, and commerce routes remain consistent across both directions.
+Hebrew is the default with full RTL behavior, and English runs LTR in the same content architecture. The language switch does not create a second, disconnected experience, and the routes to artists, services, and inquiries stay consistent across both directions.
 
 ## What Changed
 
-The collective now has one platform for several different intents. Services are easier to discover, represented artists have dedicated destinations, the gallery provides visual proof, and WooCommerce can support collectible work without turning the whole site into a store.
+The agency now has one platform for several different intents. Services are easier to discover through twelve homepage cards, every represented artist has a dedicated destination linked to their services, the gallery provides visual proof with 70 works, and the inquiry paths, from the contact form and WhatsApp to a price request from the collection, connect to the same system.
