@@ -24,7 +24,8 @@ describe('CV browser print template', () => {
     expect(html).toContain('https://starlinker.io');
     expect(html).not.toContain('https://wakemyway.vercel.app');
     expect(html).toContain('https://right-flow.com');
-    expect(html).toContain('https://pileheads.com/play');
+    expect(html).toContain('href="https://pileheads.com"');
+    expect(html).toContain('pileheads.com ↗');
     expect(html).not.toContain('WakeMyWay');
     expect(html.match(/class="product-icon"/g)).toHaveLength(3);
     expect(html).toContain('PILEHEADS');
