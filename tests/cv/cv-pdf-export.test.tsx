@@ -55,8 +55,8 @@ describe('CV PDF export source', () => {
     expect(html).not.toContain('https://wakemyway.vercel.app');
     expect(html).toContain('RightFlow');
     expect(html).toContain('https://right-flow.com');
-    expect(html).toContain('Liquid Loom');
-    expect(html).toContain('https://github.com/yotamon/Liquid-Loom');
+    expect(html).toContain('PILEHEADS');
+    expect(html).toContain('https://pileheads.com/play');
 
     // Project thumbnails are inline SVG so they remain crisp in the generated PDF.
     expect(html.match(/class="product-icon"/g)?.length).toBe(3);
