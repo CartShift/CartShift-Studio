@@ -52,8 +52,8 @@ const printProjects = [
   {
     key: 'pileheads',
     name: 'PILEHEADS',
-    href: 'https://pileheads.com/play',
-    displayHref: 'Play live ↗',
+    href: 'https://pileheads.com',
+    displayHref: 'pileheads.com ↗',
     description:
       'Physical card game and real-time multiplayer platform, built end to end with a custom game engine, AI opponents, and online matchmaking.',
   },
@@ -196,7 +196,7 @@ function renderEarlierExperience(
 
 function renderProject(project: (typeof printProjects)[number], resolvedAssets: ResolvedAssets): string {
   return `<a class="product" href="${escapeAttr(project.href)}">
-    <div class="product-icon"><img src="${escapeAttr(assetUrl(productLogos[project.key], resolvedAssets))}" alt="${escapeAttr(project.name)} logo"/></div>
+    <div class="product-icon" data-product="${project.key}"><img src="${escapeAttr(assetUrl(productLogos[project.key], resolvedAssets))}" alt="${escapeAttr(project.name)} logo"/></div>
     <div>
       <div class="p-title">${escapeHtml(project.name)}</div>
       <div class="p-link">${escapeHtml(project.displayHref)}</div>
@@ -304,7 +304,10 @@ a { color:inherit; text-decoration:none; }
 .side .section-title h2 { font-size:8.1pt; }
 .product { display:grid; grid-template-columns:12.2mm minmax(0,1fr); gap:2.8mm; align-items:start; margin-bottom:3.15mm; }
 .product-icon { width:11.6mm; height:11.6mm; border-radius:2mm; overflow:hidden; display:flex; align-items:center; justify-content:center; box-shadow:0 .4mm 1.5mm rgba(10,55,92,.08); }
-.product-icon img { width:100%; height:100%; object-fit:contain; display:block; }
+.product-icon img { width:100%; height:100%; object-fit:contain; display:block; flex:none; }
+/* Balance the visible mark without changing the existing grid or artwork. */
+.product-icon[data-product="rightflow"] img { width:80%; height:80%; }
+.product-icon[data-product="pileheads"] img { transform:scale(1.10); }
 .p-title { font-size:7.15pt; font-weight:800; color:#063f78; line-height:1.05; margin-top:.2mm; }
 .p-link { margin-top:.45mm; font-size:5.25pt; line-height:1.15; font-weight:700; color:#0b8fe7; }
 .p-desc { margin-top:.5mm; font-size:5.86pt; color:#60768f; line-height:1.26; }

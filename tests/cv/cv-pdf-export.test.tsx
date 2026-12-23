@@ -57,10 +57,19 @@ describe('CV PDF export source', () => {
     expect(html).toContain('RightFlow');
     expect(html).toContain('https://right-flow.com');
     expect(html).toContain('PILEHEADS');
-    expect(html).toContain('https://pileheads.com/play');
+    expect(html).toContain('href="https://pileheads.com"');
+    expect(html).toContain('pileheads.com ↗');
+    expect(html).not.toContain('Play live');
 
     // Product thumbnails use the local official assets.
     expect(html.match(/class="product-icon"/g)?.length).toBe(3);
+  });
+
+  it('balances the logo sizes without changing the selected-product grid', () => {
+    expect(html).toContain('.product-icon[data-product="rightflow"] img { width:80%; height:80%; }');
+    expect(html).toContain('.product-icon[data-product="pileheads"] img { transform:scale(1.10); }');
+    expect(html).toContain('grid-template-columns:12.2mm minmax(0,1fr)');
+    expect(html).toContain('width:11.6mm; height:11.6mm');
   });
 
   it('embeds the three official product logos with their correct MIME types', async () => {
