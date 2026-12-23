@@ -50,12 +50,12 @@ const printProjects = [
       'Full-stack workflow and automation product owned from definition through production, with integrations and AI-assisted workflows.',
   },
   {
-    key: 'liquidloom',
-    name: 'Liquid Loom',
-    href: 'https://github.com/yotamon/Liquid-Loom',
-    displayHref: 'GitHub ↗',
+    key: 'pileheads',
+    name: 'PILEHEADS',
+    href: 'https://pileheads.com/play',
+    displayHref: 'Play live ↗',
     description:
-      'Open-source engineering layer for Shopify Liquid themes with deterministic builds, ownership diagnostics, and agent-readable architecture.',
+      'Real-time multiplayer card game built end to end, with custom game logic, AI opponents, online rooms, and responsive gameplay.',
   },
 ] as const;
 
@@ -132,7 +132,7 @@ function projectLogo(key: (typeof printProjects)[number]['key']): string {
   if (key === 'rightflow') {
     return `<svg viewBox="0 0 64 64"><rect width="64" height="64" rx="13" fill="#0B5F90"/><text x="12" y="31" fill="#fff" font-size="20" font-family="Arial" font-weight="700">RF</text><path d="M8 47c9-8 17-8 25 0s15 8 23 0" fill="none" stroke="#46d6ef" stroke-width="3" stroke-linecap="round"/><text x="13" y="54" fill="#aeeeff" font-size="5" font-family="Arial">01</text></svg>`;
   }
-  return `<svg viewBox="0 0 64 64"><rect width="64" height="64" rx="13" fill="#0A0B0D"/><path d="M19 18v29h23" fill="none" stroke="#f6f7f8" stroke-width="5" stroke-linecap="square"/><path d="M28 13v27" stroke="#53e1d1" stroke-width="5"/><path d="M22 34h27" stroke="#ff8c84" stroke-width="5"/><circle cx="48" cy="24" r="3" fill="#ffe28d"/></svg>`;
+  return `<svg viewBox="0 0 64 64"><rect width="64" height="64" rx="13" fill="#121326"/><rect x="14" y="12" width="25" height="36" rx="4" fill="#f3e7d2" transform="rotate(-10 26 30)"/><rect x="24" y="14" width="25" height="36" rx="4" fill="#ffb553" stroke="#151629" stroke-width="2"/><text x="36.5" y="39" text-anchor="middle" fill="#151629" font-size="24" font-family="Arial" font-weight="800">5</text><path d="M47 13l5 4-5 4" fill="none" stroke="#63e0b0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 }
 
 function companyLogo(experience: CVExperienceItem, resolvedAssets: ResolvedAssets): string {
