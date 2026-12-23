@@ -15,9 +15,20 @@ export const companyLogos: Partial<Record<CVExperienceKey, string>> = {
   airforce: '/images/cv/israeli_air_force_logo.jpg',
 };
 
+// Official source logos, vendored locally from the product repositories.
+// StarLinker: yotamon/StarLinker public/logo-icon.svg
+// RightFlow: RightFlow-Inc/rightpay web/public/logo-contained-sign.png
+// PILEHEADS: CartShift/pileheads apps/web/public/pileheads-icon.png
+export const productLogos = {
+  starlinker: '/images/cv/starlinker-logo.svg',
+  rightflow: '/images/cv/rightflow-logo.png',
+  pileheads: '/images/cv/pileheads-logo.png',
+} as const;
+
 export const cvPdfAssetPaths = [
   CV_PROFILE_IMAGE,
   ...Object.values(companyLogos),
+  ...Object.values(productLogos),
 ] as const;
 
 async function toDataUri(filePath: string): Promise<string> {
@@ -25,7 +36,7 @@ async function toDataUri(filePath: string): Promise<string> {
   const { readFileSync } = await import('node:fs');
   const ext = extname(filePath).toLowerCase();
   const mime =
-    ext === '.png' ? 'image/png' : ext === '.webp' ? 'image/webp' : 'image/jpeg';
+    ext === '.svg' ? 'image/svg+xml' : ext === '.png' ? 'image/png' : ext === '.webp' ? 'image/webp' : 'image/jpeg';
   return `data:${mime};base64,${readFileSync(filePath).toString('base64')}`;
 }
 
@@ -62,7 +73,7 @@ export async function resolveCvPdfAssetAsync(assetPath: string): Promise<string>
 
   const ext = assetPath.split('.').pop()?.toLowerCase();
   const mime =
-    ext === 'png' ? 'image/png' : ext === 'webp' ? 'image/webp' : 'image/jpeg';
+    ext === 'svg' ? 'image/svg+xml' : ext === 'png' ? 'image/png' : ext === 'webp' ? 'image/webp' : 'image/jpeg';
   return `data:${mime};base64,${btoa(binary)}`;
 }
 

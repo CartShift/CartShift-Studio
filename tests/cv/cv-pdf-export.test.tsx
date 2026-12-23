@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { getEnglishCVData } from '@/lib/cv/cv-data';
 import { renderCvHtml } from '@/lib/cv/cv-print-html';
+import { productLogos, resolveCvPdfAssets } from '@/lib/cv/cv-media';
 
 describe('CV PDF export source', () => {
   const html = renderCvHtml(getEnglishCVData(), {});
@@ -58,8 +59,19 @@ describe('CV PDF export source', () => {
     expect(html).toContain('PILEHEADS');
     expect(html).toContain('https://pileheads.com/play');
 
-    // Project thumbnails are inline SVG so they remain crisp in the generated PDF.
+    // Product thumbnails use the local official assets.
     expect(html.match(/class="product-icon"/g)?.length).toBe(3);
+  });
+
+  it('embeds the three official product logos with their correct MIME types', async () => {
+    const assets = await resolveCvPdfAssets();
+    expect(assets[productLogos.starlinker]).toMatch(/^data:image\/svg\+xml;base64,/);
+    expect(assets[productLogos.rightflow]).toMatch(/^data:image\/png;base64,/);
+    expect(assets[productLogos.pileheads]).toMatch(/^data:image\/png;base64,/);
+    const embedded = renderCvHtml(getEnglishCVData(), assets);
+    for (const path of Object.values(productLogos)) {
+      expect(embedded).toContain(`src="${assets[path]}"`);
+    }
   });
 
   it('uses stable date/location columns instead of overlapping metadata', () => {
