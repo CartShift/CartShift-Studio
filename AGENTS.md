@@ -102,3 +102,21 @@ Ready to continue? Just say the word.
 - ❌ Ending with just "Let me know if you have questions."
 - ❌ Completing a task without suggesting what could come next.
 - ❌ Waiting passively instead of proposing the next logical step.
+
+## Local-first development and visual verification
+
+- Prefer the agent's available execution environment (including an isolated cloud workspace with a terminal) for implementation, debugging, builds, tests and screenshots. Do not equate lack of access to the user's computer with lack of local execution.
+- Before falling back to remote CI, inspect the available workspace, wait for an initializing environment when needed, obtain the current repository checkout, read project instructions and check the required runtime, dependency manager, cached dependencies and browser capabilities. Reuse an existing checkout, server and browser installation when practical. Never bypass network or TLS security restrictions.
+- For UI work, run the actual changed application on localhost, exercise the relevant interactions in a real headless/browser session (Playwright or Puppeteer), capture screenshots and inspect them visually. Test at least a representative mobile and desktop viewport, plus relevant states, when the change affects both. Iterate locally until the result is satisfactory.
+- Prefer the repository's existing development commands, browser tests and fixtures. Use system Chromium if available and compatible. Use isolated synthetic test data or documented local emulators/mocks for private or credential-dependent flows; clearly label mocked results. Do not replace real UI verification with a generated mockup or a screenshot of stale production code.
+- **Do not create a commit, push, PR, GitHub Actions run, preview deployment or production deployment merely to obtain a screenshot, inspect a small UI change or run an intermediate test.** Keep iterative changes and screenshots in the workspace; do not commit transient screenshots unless explicitly requested or needed as maintained test fixtures.
+- Run targeted local tests during iteration, then the relevant regression checks once the change is ready. Group related changes into a single coherent PR. Use existing required CI checks for final integration/release verification and preserve branch protection, security checks and deployment authorization.
+- If local execution is genuinely blocked (for example repository access, required runtime, unavailable dependencies or credentials), report the specific failed attempt and distinguish what can still be checked locally from what needs remote verification. Use remote CI only when necessary and authorized, not as the automatic fallback. Do not weaken checks or invent verification results.
+- In the handoff, distinguish locally verified behavior, mocked/emulated behavior, CI results, deployed smoke tests and unverified physical-device behavior. Provide actual visual evidence when requested.
+
+### CartShift Studio local commands
+
+- Use Node.js 24 and the repository-pinned pnpm version. Install with `pnpm install --frozen-lockfile`; use `pnpm dev` for the established local workflow.
+- Where appropriate, use `pnpm dev:web` for Next.js web-only development, and documented Firebase local emulators or fixtures for protected flows. Never write to production customer data for UI checks.
+- Use existing Puppeteer/browser tooling against the changed localhost application; portfolio capture scripts that point to live sites are not evidence of unpushed changes.
+- Run targeted Vitest tests with `pnpm test:run`, relevant type/lint checks and builds when needed; preserve existing localization and RTL requirements when verifying UI.
