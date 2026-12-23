@@ -6,7 +6,6 @@
       "visit": "Zur Website",
       "zoom": "Ansicht vergrößern",
       "close": "Schließen",
-      "more": "Zur Entwicklung",
       "result": "Das Ergebnis",
       "next": "Nächstes Projekt",
       "role": "Inhouse bei CuraLife",
@@ -14,103 +13,111 @@
       "contact": "Kontakt aufnehmen",
       "projects": {
         "stiletto-piercing-disposable-jewelry-supply": {
-          "title": "Bestellen wie ein Studio, nicht wie ein Privatkunde",
-          "deck": "Wie ein hebräischer Großhandelskatalog für Piercingprofis eine Navigation nach Gauge, integrierte technische Ratgeber und einen Sammelbestellungsdialog erhielt, der respektiert, wie Nachbestellungen wirklich ablaufen.",
+          "title": "Ein Shop für Studios, nicht für Privatkunden",
+          "deck": "Stiletto verkauft Ausrüstung an Piercer. Sie kommen nicht zum Stöbern und Zögern. Sie kommen, um nachzubestellen, was sie schon kennen, in der genauen Größe. Also haben wir den Shop um die Nachbestellung gebaut, nicht um die Entdeckung.",
+          "middle": "Ein Piercer denkt in Gauge. Also beginnt die Navigation dort, nicht bei generischen Kategorien. Jede Variante eines Produkts lässt sich in einem Fenster bestellen, ohne zwischen Seiten zu springen. Preise stehen vor Mehrwertsteuer, wie ein Unternehmen es erwartet, und nur für verifizierte Konten.",
           "chapters": [
-            "Der Käufer ist ein Profi mit einer Liste",
-            "Zuerst Gauge, daneben Millimeter",
-            "Ein Dialog für die ganze Variantenliste",
-            "Wissen dort, wo die Entscheidung fällt"
+            "Eine ganze Bestellung in einem Fenster",
+            "Beginnen bei der Größe",
+            "Jede Option an einem Ort",
+            "Eine kurze Erklärung neben dem Produkt"
           ],
-          "outcome": "Der überarbeitete Shopify-Shop von Stiletto ist auf Hebräisch live und verkauft an verifizierte Geschäftskundenkonten, mit Preisen vor Mehrwertsteuer und kostenlosem Versand ab ₪700. Studios navigieren 16 Kollektionen nach Gauge und Millimeter, lesen Spezifikationen auf den Karten, nutzen integrierte Ratgeber und Herstellerdokumente und stellen Bestellungen mehrerer Varianten in einem Dialog mit gespeicherten Listen und geschätzter Summe zusammen. Die Fallstudie stützt sich auf beobachtbares Produktverhalten, nicht auf erfundene Leistungsangaben."
+          "outcome": "Das Ergebnis: ein hebräischer Shop, der sich wie ein Arbeitswerkzeug anfühlt, nicht wie ein Konsumentenshop mit B2B-Logo."
         },
         "i-love-my-honeypot-eco-ecommerce": {
-          "title": "Führung für eine Kategorie, die Erklärung braucht",
-          "deck": "Wie ein neues Theme und fünf Quizseiten, noch in der Kundenprüfung, auf einem hebräischen Shop aufbauen, der bereits Tiefe hatte: 73 Produkte, 47 Inhaltsseiten und 81 Artikel.",
+          "title": "Ein Produkt, das Erklärung braucht, nicht nur ein Regal",
+          "deck": "Honeypot verkauft wiederverwendbare Hygieneprodukte. Die meisten Kundinnen kennen die Kategorie noch nicht, ein normaler Shop reicht also nicht. Man muss erklären, bevor man verkauft.",
+          "middle": "Wir haben ein neues hebräisches Theme und fünf kurze Quizze gebaut, die jede Kundin zum richtigen Produkt führen, statt sie mit einem ganzen Katalog allein zu lassen.",
           "chapters": [
-            "Beginnen bei dem, was schon funktionierte",
-            "Ein neues Theme, als Vorschau gezeigt",
-            "Fünf Quizze, die auf ihr Zeichen warten"
+            "Der neue Shop, vor dem Start",
+            "Ein kurzes Quiz statt Raten",
+            "Das richtige Produkt, ohne Graben"
           ],
-          "outcome": "Das Ergebnis heute ist eine vollständige Vorschau: ein neu gestaltetes hebräisches Theme und fünf neue Quizseiten in der Kundenprüfung, über einem Live-Katalog aus 73 Produkten, 203 Varianten, Sets und Geschenkkarten, mit 47 Inhaltsseiten und 81 Artikeln, neu um den Kaufweg geordnet. Die Veröffentlichung bleibt die Entscheidung der Kundin. Die Fallstudie beansprucht die Gestaltungs- und Bauarbeit und nichts über Leistung, die noch nicht stattgefunden hat."
+          "outcome": "Die neue Version ist fertig und wartet auf das Go der Kundin für den Start."
         },
         "curalife-metabolic-wellness-platform": {
           "title": "Vier Jahre bei CuraLife",
-          "deck": "Das ist Werdegang, kein Agenturfall. Ich war von Juli 2021 bis November 2025 als Full Stack Developer und R&D Lead fest bei CuraLife und leitete die Entwicklung des Shopify-Shops, des Ernährungsberatungs-Funnels und der Systeme hinter beiden.",
+          "deck": "Das ist kein Kundenprojekt. Ich habe von 2021 bis 2025 als R&D Lead bei CuraLife gearbeitet und die Systeme hinter dem Shop gebaut.",
+          "middle": "Shop, Ernährungsberatung und Kundenaufnahme arbeiteten als ein System, nicht als drei getrennte Tools. Inhalte und Forschung saßen neben den Produkten, dort, wo Kunden sie wirklich brauchen.",
           "chapters": [
-            "Von der Beratungsseite zur sicheren Aufnahme",
-            "Sieben Produkte, ordentlich erklärt",
-            "Klinische Forschung neben der Kasse"
+            "Shop und Beratung an einem Ort",
+            "Produkte mit Erklärung, nicht nur mit Preis",
+            "Forschung neben der Kasse",
+            "Geordnete Kundenaufnahme"
           ],
-          "outcome": "Nahrungsergänzungsmittel, eine von Versicherungen gedeckte Ernährungsberatung und ein HIPAA-Aufnahmeprozess liefen als eine verbundene Plattform, wobei Shopify und HubSpot Kundenkontext für die Nachbetreuung teilten."
+          "outcome": "Eine Plattform, die Produkt, Beratung und Inhalte verbindet, ohne dass der Kunde die Nähte spürt."
         },
         "alondon-community-portal": {
-          "title": "Dreißig Jahre Druck, eine hebräische Startseite",
-          "deck": "Wie ein Community-Magazin, das seit 1994 erscheint, seit 2001 online ist und weiterhin zweimal im Jahr gedruckt wird, als lesbare digitale Publikation neu gerahmt wurde, ohne seine Dichte wegzubehaupten.",
+          "title": "Ein Magazin seit 1994, ein Zuhause online",
+          "deck": "Alondon erscheint seit 1994 im Druck. Online war es verstreut und schwer zu lesen.",
+          "middle": "Wir haben Artikel, Ratgeber und Community in eine hebräische Startseite geordnet, die man wirklich lesen kann, ohne dreißig Jahre Reichtum zu löschen.",
           "chapters": [
-            "Ein Magazin, das älter ist als seine Website",
-            "Für ehrliche Dichte gestalten",
-            "Beteiligung neben dem Publizieren"
+            "Eine Startseite, die man lesen kann",
+            "Artikel ohne Lärm",
+            "Dreißig Jahre, geordnet"
           ],
-          "outcome": "Alondon liest sich heute als eine zusammenhängende hebräische Publikation: eine Startseite, die Ticker, aktuelle Beiträge, Ratgeber und Community-Wege zugleich tragen kann, Kategorieseiten, die echte Dichte organisieren statt sie zu verstecken, und Artikelseiten mit der ruhigen Hierarchie eines Magazins. Die Breite blieb. Die Verwirrung darum musste es nicht."
+          "outcome": "Eine erfahrene Publikation, die wie ein Magazin aussieht, nicht wie ein Archiv."
         },
         "carmel-faraggi-independent-design-studio": {
-          "title": "Zwei Zielgruppen, ein unverwechselbares Studio",
-          "deck": "Wie eine Londoner Designpraxis ein Portfolio bekam, das zugleich für Markenarbeit und Musikarbeit argumentiert, ohne sich in zwei Websites zu spalten oder eines der beiden Angebote zu verwässern.",
+          "title": "Ein Studio, zwei Zielgruppen",
+          "deck": "Carmel gestaltet für Marken und für Musiker. Zwei sehr verschiedene Zielgruppen, eine Website.",
+          "middle": "Statt zu trennen, haben wir zwei klare Eingänge gebaut. Marken sehen Projekte, Musiker sehen Cover. Jede Seite versteht in Sekunden, ob das für sie ist.",
           "chapters": [
-            "Das Problem mit einem höflichen Portfolio",
-            "Ein System, zwei Eingänge",
-            "Vom Ansehen zum Anfragen"
+            "Sieht ab dem ersten Bildschirm wie Carmel aus",
+            "Arbeiten für Marken",
+            "Cover für Musiker"
           ],
-          "outcome": "Die fertige Website fühlt sich ab dem ersten Bildschirm nach Carmel Faraggi an und bleibt bis zum Formular praktisch. Marken können ihr Briefing in einer sichtbaren Bandbreite von acht Projekten verorten, Musikerinnen und Musiker können einundzwanzig Cover beurteilen, bevor sie eine Leistungsliste lesen, und jede Anfrage kommt bereits nach Art sortiert an. Identität und Nutzen hören auf zu konkurrieren und machen dieselbe Arbeit."
+          "outcome": "Eine Website, die ab dem ersten Bildschirm wie Carmel aussieht, und Anfragen, die schon sortiert ankommen."
         },
         "hands-and-vision-artist-collective": {
           "title": "Die Künstlerin oder den Künstler hinter der Arbeit finden",
-          "deck": "Manche Besucher kommen mit einem Wandbild im Kopf, andere mit einem Künstlernamen. Acht Servicebereiche, sieben Künstlerprofile und 70 Galeriearbeiten sind in beide Richtungen verbunden, auf Hebräisch und Englisch.",
+          "deck": "Manche Besucher kommen mit einem Wandbild im Kopf. Andere kommen mit dem Namen einer Künstlerin. Die Website muss für beide funktionieren.",
+          "middle": "Acht Services und sieben Künstler sind in beide Richtungen verbunden. Mit einem Service beginnen und bei einem Künstler landen, oder umgekehrt, in einem Schritt.",
           "chapters": [
-            "Einen Service wählen",
-            "70 Arbeiten nach Künstler filtern",
-            "Die sieben Künstler kennenlernen"
+            "Die Identität des Kollektivs",
+            "Mit einem Service beginnen",
+            "70 Arbeiten, nach Künstler",
+            "Die sieben Künstler"
           ],
-          "outcome": "Besucher können bei einem Service oder einem Künstler beginnen und erreichen die andere Seite in einem Schritt, dann per Formular, WhatsApp oder Angebotsanfrage Kontakt aufnehmen."
+          "outcome": "70 Arbeiten, sieben Künstler und ein klarer Weg zur Kontaktaufnahme. Auf Hebräisch und Englisch."
         },
         "colbotekk-label-collective-platform": {
-          "title": "Ein Label-Archiv, gezeigt wie gebaut",
-          "deck": "Wir bauten Colbo-Tekk eine WordPress- und WooCommerce-Plattform für Künstler, Releases, Events, Radio und Community. Die Domain gehört inzwischen zu einer nicht verwandten Website, deshalb wird der abgeschlossene Build anhand von Screenshots aus der Entwicklungsumgebung gezeigt.",
+          "title": "Ein ganzes Label, auf einer Website",
+          "deck": "Colbo-Tekk brauchte ein Zuhause für seine Künstler, Releases und Events. Wir haben es gebaut.",
+          "middle": "Zehn Künstler, fünfzehn Releases und sieben Events lebten in einem Archiv, mit Shop und Formularen für die Community.",
           "chapters": [
-            "Fünfzehn Releases in einem Raster",
-            "Sieben Nächte, alle im Archiv",
-            "Ein Radio-Set, ehrlich gezeigt"
+            "Das Zuhause des Labels",
+            "Die Releases an einem Ort",
+            "Events bleiben im Archiv",
+            "Eine Community, nicht nur ein Katalog"
           ],
-          "outcome": "Der fertige Build enthält 10 Künstler, 15 Releases, 7 vergangene Events, 1 Radio-Set, eine Galerie mit 14 Einträgen und 3 Merch-Produkte, mit Helfer- und Send-Tunes-Formularen und Barrierefreiheit auf Hebräisch, Englisch und Arabisch."
+          "outcome": "Die Website wurde fertiggestellt. Die Domain hat seitdem den Besitzer gewechselt, deshalb wird das Projekt hier in Screenshots aus dem Bau gezeigt."
         },
         "atlas-irwin-music-identity": {
-          "title": "Kein Kunde. Eine Eingangstür für meine eigene Musik",
-          "deck": "Atlas Irwin ist Yotams persönliches, unabhängiges Musikprojekt. Die Website behandelt es mit derselben Ernsthaftigkeit wie Kundenarbeit und sagt zugleich offen, dass es sein eigenes ist und dass KI Teil davon ist, wie die Musik entsteht.",
+          "title": "Meine Musik, zum gleichen Standard",
+          "deck": "Atlas Irwin ist mein persönliches Musikprojekt. Kein Kunde, aber ich habe ihm eine Website wie einem Kunden gebaut.",
+          "middle": "Fünf Releases, sechzehn Tracks und ein Ort zum Hören, Lesen und für Kollaborationsvorschläge.",
           "chapters": [
-            "Warum ein persönliches Projekt trotzdem eine Website braucht",
-            "Ausgewählter Track zuerst, Katalog intakt",
-            "Offen zum Prozess, konkret zur Zusammenarbeit"
+            "Die Musik im Zentrum",
+            "Jedes Release an einem Ort",
+            "Hören und eine Zusammenarbeit vorschlagen"
           ],
-          "outcome": "Atlas Irwin hat jetzt eine Adresse, die das ganze Bild zeigt: ein ausgewählter Track vorne, fünf Releases und sechzehn Tracks dahinter, fünf Hörwege plus SoundCloud an Ort und Stelle, sechs Wege zur Zusammenarbeit und zwei saubere Formulare für zwei unterschiedliche Absichten. Es ist Yotams eigenes Projekt, ehrlich präsentiert und nach demselben Standard gebaut wie die Kundenarbeit darum herum."
+          "outcome": "Eine Adresse für die Musik, ohne Entschuldigung dafür, dass sie persönlich ist."
         },
         "pedro-music-digital-release-store": {
-          "title": "Ein Album, sechs Singles, kein Füllmaterial",
-          "deck": "Ein Tech-House-Katalog eines einzelnen Künstlers mit acht Produkten braucht keine Marktplatz-Maschinerie. Er braucht Preise, die sich selbst erklären, Produktseiten, die einem DJ in Sekunden antworten, und ein Albumangebot, dessen Wert einfache Rechnung ist: fünf Tracks zu je 2 US-Dollar oder alle fünf für 5 US-Dollar.",
+          "title": "Ein Album. Kein Lärm.",
+          "deck": "Pedro hat ein Album und sechs Singles. Er braucht keinen Marktplatz. Er braucht einen kleinen, klaren Shop.",
+          "middle": "Jeder Track hat einen einfachen Preis. Eine Single für 2 Dollar oder das ganze Album für 5. Ein DJ versteht in Sekunden, was er kauft.",
           "chapters": [
-            "Den ganzen Katalog überblicken",
-            "Format, Genre und BPM prüfen",
-            "Das Album für 5 US-Dollar nehmen"
+            "Der ganze Katalog auf einem Bildschirm",
+            "Ein Track, ein Preis",
+            "Das ganze Album für 5 Dollar"
           ],
-          "outcome": "Besucher sehen den gesamten Katalog von Pedro Music auf einmal, beurteilen jeden Track auf seiner Produktseite und wählen zwischen einer Single für 2 US-Dollar und dem Album mit fünf Tracks in einer WAV- und MP3-ZIP."
+          "outcome": "Ein vollständiger Katalog auf einem Bildschirm und Kaufen ohne Reibung."
         }
       },
       "reviewOffer": "Schicken Sie uns Ihren Shop und sagen Sie uns, wo es hakt. Wir prüfen den Shop und empfehlen, womit Sie anfangen können. Bei Bedarf helfen wir auch bei der Umsetzung.",
-      "contactOffer": "Erzählen Sie uns von Ihrem Vorhaben. Gemeinsam finden wir heraus, was in die erste Phase gehört.",
-      "proof": "Die Belege",
-      "challenge": "Die Herausforderung",
-      "built": "Was wir gebaut haben",
-      "scope": "Leistungsumfang"
+      "contactOffer": "Erzählen Sie uns von Ihrem Vorhaben. Gemeinsam finden wir heraus, was in die erste Phase gehört."
     }
   }
 }

@@ -8,7 +8,7 @@ import { orderProjects } from '@/lib/work-projects';
 import type { CSSProperties } from 'react';
 import s from './Showcase.module.css';
 
-type Story = { title: string; deck: string; chapters: string[]; outcome: string };
+type Story = { title: string; deck: string; middle?: string; chapters: string[]; outcome: string };
 type Labels = Record<
   | 'title'
   | 'review'
@@ -17,16 +17,11 @@ type Labels = Record<
   | 'close'
   | 'reviewOffer'
   | 'contactOffer'
-  | 'more'
   | 'result'
   | 'next'
   | 'role'
   | 'personal'
-  | 'contact'
-  | 'proof'
-  | 'challenge'
-  | 'built'
-  | 'scope',
+  | 'contact',
   string
 > & { projects: Record<string, Story> };
 export function useWork() {
