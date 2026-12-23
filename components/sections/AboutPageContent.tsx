@@ -178,10 +178,10 @@ export const AboutPageContent: React.FC = () => {
                     </div>
                     {index === 0 ? (
                       <div className="mt-7 flex flex-wrap gap-x-6 gap-y-3 text-sm font-semibold text-primary-600 dark:text-primary-400">
-                        <Link href="/portfolio" className="inline-flex items-center gap-1.5 hover:underline underline-offset-4">
+                        <Link href="https://yotamfaraggi.com/work" className="inline-flex items-center gap-1.5 hover:underline underline-offset-4">
                           {copy.portfolioLabel} <ArrowUpRight className="size-4" />
                         </Link>
-                        <Link href="/cv" className="inline-flex items-center gap-1.5 hover:underline underline-offset-4">
+                        <Link href="https://yotamfaraggi.com/experience" className="inline-flex items-center gap-1.5 hover:underline underline-offset-4">
                           {copy.cvLabel} <ArrowUpRight className="size-4" />
                         </Link>
                       </div>
