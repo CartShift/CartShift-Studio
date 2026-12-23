@@ -55,7 +55,7 @@ const printProjects = [
     href: 'https://pileheads.com/play',
     displayHref: 'Play live ↗',
     description:
-      'Real-time multiplayer card game built end to end, with custom game logic, AI opponents, online rooms, and responsive gameplay.',
+      'Physical card game and real-time multiplayer platform, built end to end with a custom game engine, AI opponents, and online matchmaking.',
   },
 ] as const;
 
