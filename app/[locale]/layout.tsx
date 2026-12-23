@@ -3,6 +3,7 @@ import { Outfit, Rubik } from 'next/font/google';
 import { hasLocale } from 'next-intl';
 import { setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
+import { Analytics } from '@vercel/analytics/next';
 import { routing } from '@/i18n/routing';
 import { germanMarketingEnabled } from '@/lib/i18n/german-routes';
 import { RadixProvider } from '@/components/providers/RadixProvider';
@@ -134,6 +135,7 @@ export default async function LocaleLayout({
       </head>
       <body className={`font-sans ${isRtl ? 'lang-he' : ''}`} suppressHydrationWarning>
         <RadixProvider dir={direction}>{children}</RadixProvider>
+        <Analytics />
       </body>
     </html>
   );
