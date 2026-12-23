@@ -53,21 +53,20 @@ describe('CV editorial PDF design (production default)', () => {
     expect(editorial).toContain('.section-icon { display:none; }');
   });
 
-  it('uses readable type, measured spacing, and a consistent neutral logo treatment', () => {
+  it('uses readable type, measured spacing, and preserves official product colors', () => {
     expect(editorial).toContain('font-size:6.94pt');
     expect(editorial).toContain('font-size:6.4pt');
     expect(editorial).toContain('font-size:6.18pt');
     expect(editorial).toContain('font-size:9.45pt');
     expect(editorial).toContain('font-size:29pt');
     expect(editorial).toContain('filter:grayscale(.86) saturate(.35)');
-    expect(editorial).toContain('filter:grayscale(.65) saturate(.7)');
+    expect(editorial).not.toContain('filter:grayscale(.65) saturate(.7)');
     expect(editorial).not.toContain('CURRICULUM VITAE');
     expect(editorial).not.toContain('.hero-grid::before');
     expect(editorial).toContain('border-top:1.05mm solid #7060a5');
     expect(editorial).toContain('color:#594a86');
     expect(editorial).toContain('background:#7868ae');
     expect(editorial).toContain('background:#f7f6fa');
-    expect(editorial).toContain('filter:grayscale(.65) saturate(.7)');
   });
 
   it('keeps the entire approved CV content and exactly three selected products', () => {
