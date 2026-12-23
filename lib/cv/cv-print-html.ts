@@ -1,5 +1,5 @@
 import type { CVData, CVExperienceItem, CVExperienceKey, CVSkillKey } from './cv-data';
-import { CV_PROFILE_IMAGE, companyLogos } from './cv-media';
+import { CV_PROFILE_IMAGE, companyLogos, productLogos } from './cv-media';
 
 type ResolvedAssets = Record<string, string>;
 
@@ -125,16 +125,6 @@ function iconSvg(name: 'briefcase' | 'cube' | 'gear' | 'cap' | 'globe' | 'user')
   return `<svg viewBox="0 0 24 24" ${common}>${paths[name]}</svg>`;
 }
 
-function projectLogo(key: (typeof printProjects)[number]['key']): string {
-  if (key === 'starlinker') {
-    return `<svg viewBox="0 0 64 64"><rect width="64" height="64" rx="13" fill="#091b39"/><ellipse cx="31" cy="33" rx="20" ry="9" fill="none" stroke="#8aa5ff" stroke-width="4" transform="rotate(-12 31 33)"/><circle cx="47" cy="25" r="4" fill="#c9d6ff"/><circle cx="23" cy="37" r="3" fill="#6d7fe8"/></svg>`;
-  }
-  if (key === 'rightflow') {
-    return `<svg viewBox="0 0 64 64"><rect width="64" height="64" rx="13" fill="#0B5F90"/><text x="12" y="31" fill="#fff" font-size="20" font-family="Arial" font-weight="700">RF</text><path d="M8 47c9-8 17-8 25 0s15 8 23 0" fill="none" stroke="#46d6ef" stroke-width="3" stroke-linecap="round"/><text x="13" y="54" fill="#aeeeff" font-size="5" font-family="Arial">01</text></svg>`;
-  }
-  return `<svg viewBox="0 0 64 64"><rect width="64" height="64" rx="13" fill="#121326"/><rect x="14" y="12" width="25" height="36" rx="4" fill="#f3e7d2" transform="rotate(-10 26 30)"/><rect x="24" y="14" width="25" height="36" rx="4" fill="#ffb553" stroke="#151629" stroke-width="2"/><text x="36.5" y="39" text-anchor="middle" fill="#151629" font-size="24" font-family="Arial" font-weight="800">5</text><path d="M47 13l5 4-5 4" fill="none" stroke="#63e0b0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
-}
-
 function companyLogo(experience: CVExperienceItem, resolvedAssets: ResolvedAssets): string {
   const path = companyLogos[experience.key];
   if (!path || experience.key === 'airforce') {
@@ -204,9 +194,9 @@ function renderEarlierExperience(
   </div>`;
 }
 
-function renderProject(project: (typeof printProjects)[number]): string {
+function renderProject(project: (typeof printProjects)[number], resolvedAssets: ResolvedAssets): string {
   return `<a class="product" href="${escapeAttr(project.href)}">
-    <div class="product-icon">${projectLogo(project.key)}</div>
+    <div class="product-icon"><img src="${escapeAttr(assetUrl(productLogos[project.key], resolvedAssets))}" alt="${escapeAttr(project.name)} logo"/></div>
     <div>
       <div class="p-title">${escapeHtml(project.name)}</div>
       <div class="p-link">${escapeHtml(project.displayHref)}</div>
@@ -314,7 +304,7 @@ a { color:inherit; text-decoration:none; }
 .side .section-title h2 { font-size:8.1pt; }
 .product { display:grid; grid-template-columns:12.2mm minmax(0,1fr); gap:2.8mm; align-items:start; margin-bottom:3.15mm; }
 .product-icon { width:11.6mm; height:11.6mm; border-radius:2mm; overflow:hidden; display:flex; align-items:center; justify-content:center; box-shadow:0 .4mm 1.5mm rgba(10,55,92,.08); }
-.product-icon svg { width:100%; height:100%; display:block; }
+.product-icon img { width:100%; height:100%; object-fit:contain; display:block; }
 .p-title { font-size:7.15pt; font-weight:800; color:#063f78; line-height:1.05; margin-top:.2mm; }
 .p-link { margin-top:.45mm; font-size:5.25pt; line-height:1.15; font-weight:700; color:#0b8fe7; }
 .p-desc { margin-top:.5mm; font-size:5.86pt; color:#60768f; line-height:1.26; }
@@ -333,7 +323,7 @@ a { color:inherit; text-decoration:none; }
 <body>
 <div class="page">
 <header class="hero"><div class="hero-grid"><div class="portrait"><img src="${escapeAttr(photo)}" alt="${escapeAttr(cv.name)}"/></div><div class="identity"><h1 class="name">${escapeHtml(cv.name)}</h1><div class="role-title">${escapeHtml(cv.headline)}</div><div class="summary">${escapeHtml(cv.summary.text)}</div><div class="contact-row"><span class="contact-item"><span class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s6-5.1 6-12a6 6 0 1 0-12 0c0 6.9 6 12 6 12Z"/><circle cx="12" cy="9" r="2"/></svg></span>${escapeHtml(cv.location)}</span><span class="divider"></span><span>${escapeHtml(cv.workAuthorization)}</span></div><div class="contact-row secondary"><a class="contact-item" href="mailto:${escapeAttr(cv.email)}"><span class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>${escapeHtml(cv.email)}</a><span class="divider"></span><a class="contact-item" href="tel:${escapeAttr(phoneHref)}"><span class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 3h3l2 5-2 1.5a16 16 0 0 0 4.5 4.5L16 12l5 2v3c0 2-1 4-4 4C9 21 3 15 3 7c0-3 2-4 4-4Z"/></svg></span>${escapeHtml(cv.phone)}</a></div><div class="contact-row secondary"><a class="contact-item" href="${escapeAttr(cv.contact.linkedinUrl)}"><strong style="color:#39b9ff">in</strong> LinkedIn</a><span class="divider"></span><a class="contact-item" href="${escapeAttr(cv.contact.githubUrl)}"><strong style="color:#39b9ff">gh</strong> GitHub</a><span class="divider"></span><a class="contact-item" href="${escapeAttr(cv.contact.portfolioUrl)}"><strong style="color:#39b9ff">cv</strong> Portfolio</a></div></div></div></header>
-<div class="body"><main class="main"><div class="section-title"><div class="section-icon">${iconSvg('briefcase')}</div><h2>Professional Experience</h2><div class="line"></div></div>${featured.map(item => renderFeaturedExperience(item, resolvedAssets)).join('')}<div class="section-title earlier-title"><div class="section-icon">${iconSvg('user')}</div><h2>Earlier Experience</h2><div class="line"></div></div><div class="earlier-list">${earlier.map(item => renderEarlierExperience(item, resolvedAssets)).join('')}</div></main><aside class="side"><div class="section-title"><div class="section-icon">${iconSvg('cube')}</div><h2>Selected Products</h2><div class="line"></div></div>${printProjects.map(renderProject).join('')}<div class="side-rule"></div><div class="section-title"><div class="section-icon">${iconSvg('gear')}</div><h2>Core Skills</h2><div class="line"></div></div>${skills}<div class="side-rule"></div><div class="section-title"><div class="section-icon">${iconSvg('cap')}</div><h2>Education</h2><div class="line"></div></div>${education}<div class="side-rule"></div><div class="section-title"><div class="section-icon">${iconSvg('globe')}</div><h2>Languages</h2><div class="line"></div></div>${languages}</aside></div>
+<div class="body"><main class="main"><div class="section-title"><div class="section-icon">${iconSvg('briefcase')}</div><h2>Professional Experience</h2><div class="line"></div></div>${featured.map(item => renderFeaturedExperience(item, resolvedAssets)).join('')}<div class="section-title earlier-title"><div class="section-icon">${iconSvg('user')}</div><h2>Earlier Experience</h2><div class="line"></div></div><div class="earlier-list">${earlier.map(item => renderEarlierExperience(item, resolvedAssets)).join('')}</div></main><aside class="side"><div class="section-title"><div class="section-icon">${iconSvg('cube')}</div><h2>Selected Products</h2><div class="line"></div></div>${printProjects.map(project => renderProject(project, resolvedAssets)).join('')}<div class="side-rule"></div><div class="section-title"><div class="section-icon">${iconSvg('gear')}</div><h2>Core Skills</h2><div class="line"></div></div>${skills}<div class="side-rule"></div><div class="section-title"><div class="section-icon">${iconSvg('cap')}</div><h2>Education</h2><div class="line"></div></div>${education}<div class="side-rule"></div><div class="section-title"><div class="section-icon">${iconSvg('globe')}</div><h2>Languages</h2><div class="line"></div></div>${languages}</aside></div>
 </div>
 </body>
 </html>`;
