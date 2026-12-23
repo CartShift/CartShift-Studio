@@ -43,6 +43,35 @@ const nextConfig = {
   },
   poweredByHeader: false,
 
+  // Phase 12 (2026-12-23): personal portfolio moved to yotamfaraggi.com
+  // with clean URLs (English unprefixed, Hebrew under /he). Permanent
+  // redirects preserve query strings; agency routes are untouched.
+  async redirects() {
+    const dest = 'https://yotamfaraggi.com';
+    return [
+      { source: '/yotam', destination: dest + '/', permanent: true },
+      { source: '/yotam/:path*', destination: dest + '/:path*', permanent: true },
+      { source: '/en/yotam', destination: dest + '/', permanent: true },
+      { source: '/en/yotam/:path*', destination: dest + '/:path*', permanent: true },
+      { source: '/he/yotam', destination: dest + '/he', permanent: true },
+      { source: '/he/yotam/:path*', destination: dest + '/he/:path*', permanent: true },
+      { source: '/de/yotam/:path*', destination: dest + '/:path*', permanent: true },
+      { source: '/en/portfolio/:slug', destination: dest + '/work/:slug', permanent: true },
+      { source: '/he/portfolio/:slug', destination: dest + '/he/work/:slug', permanent: true },
+      { source: '/portfolio', destination: dest + '/work', permanent: true },
+      { source: '/portfolio/:slug', destination: dest + '/work/:slug', permanent: true },
+      { source: '/cv', destination: dest + '/experience', permanent: true },
+      { source: '/cv-v2', destination: dest + '/experience', permanent: true },
+      { source: '/en/cv', destination: dest + '/experience', permanent: true },
+      { source: '/he/cv', destination: dest + '/he/experience', permanent: true },
+      { source: '/portfolio-v2', destination: dest + '/', permanent: true },
+      { source: '/portfolio-v5', destination: dest + '/', permanent: true },
+      { source: '/portfolio-v5/:path*', destination: dest + '/:path*', permanent: true },
+      { source: '/cv/:file.pdf', destination: dest + '/cv/:file.pdf', permanent: true },
+      { source: '/api/cv/render', destination: dest + '/api/cv/render', permanent: true },
+    ];
+  },
+
   async headers() {
     return [
       {
