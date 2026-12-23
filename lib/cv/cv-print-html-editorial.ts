@@ -194,6 +194,8 @@ const editorialStyles = `
 .product-icon {
   border-radius:1.15mm;
   box-shadow:none;
+  filter:grayscale(.65) saturate(.7);
+  opacity:.93;
 }
 .p-title {
   margin-top:.15mm;
