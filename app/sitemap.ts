@@ -2,7 +2,6 @@ import { MetadataRoute } from 'next';
 import { germanMarketingEnabled, isGermanMarketingPath } from '@/lib/i18n/german-routes';
 import { getAllPosts } from '@/lib/markdown';
 import { getAllCaseStudies } from '@/lib/case-studies';
-import { getPortfolioShowcases } from '@/lib/portfolio-showcase';
 import { adminDb } from '@/lib/firebase-admin';
 
 export const dynamic = 'force-static';
@@ -46,7 +45,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   const posts = await getAllPosts();
   const caseStudies = getAllCaseStudies('en');
-  const portfolioProjects = getPortfolioShowcases('en');
 
   const blogUrls = posts.flatMap(post =>
     createLocalizedUrls(baseUrl, `/blog/${post.slug}`, new Date(post.date), 'monthly', 0.7)
@@ -56,15 +54,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     createLocalizedUrls(baseUrl, `/work/${study.slug}`, undefined, 'monthly', 0.7)
   );
 
-  const portfolioProjectUrls = portfolioProjects.flatMap(project =>
-    createLocalizedUrls(
-      baseUrl,
-      `/portfolio/${project.slug}`,
-      new Date(project.updatedAt),
-      'monthly',
-      0.8
-    )
-  );
 
   const approvedInsights = adminDb
     ? await adminDb
@@ -109,11 +98,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: '/tools/client-portal', changeFrequency: 'monthly' as const, priority: 0.7 },
     { path: '/privacy', changeFrequency: 'yearly' as const, priority: 0.3 },
     { path: '/terms', changeFrequency: 'yearly' as const, priority: 0.3 },
-    { path: '/yotam', changeFrequency: 'monthly' as const, priority: 0.9 },
-    { path: '/yotam/work', changeFrequency: 'monthly' as const, priority: 0.8 },
-    { path: '/yotam/experience', changeFrequency: 'monthly' as const, priority: 0.8 },
-    { path: '/yotam/about', changeFrequency: 'monthly' as const, priority: 0.7 },
-    { path: '/yotam/contact', changeFrequency: 'monthly' as const, priority: 0.6 },
     ...industries.map(industry => ({
       path: `/industries/${industry}`,
       changeFrequency: 'monthly' as const,
@@ -125,5 +109,5 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     createLocalizedUrls(baseUrl, page.path, undefined, page.changeFrequency, page.priority)
   );
 
-  return [...staticUrls, ...portfolioProjectUrls, ...blogUrls, ...caseStudyUrls, ...insightUrls];
+  return [...staticUrls, ...blogUrls, ...caseStudyUrls, ...insightUrls];
 }
