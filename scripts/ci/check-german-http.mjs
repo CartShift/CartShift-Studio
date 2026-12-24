@@ -80,4 +80,25 @@ for (const path of ['/de/portal', '/de/yotam', '/de/tools/store-analyzer/report/
   assert(res.status >= 300 && res.status < 400, 'Private/untranslated ' + path + ' must redirect, got ' + res.status);
   console.log('PASS protected', path, res.status, res.location);
 }
+// The portfolio now lives on its own origin. Test the agency's actual
+// responsibility without following redirects into an unrelated deployment.
+for (const [path, destination] of [
+  ['/yotam', '/'],
+  ['/en/yotam/work', '/work'],
+  ['/he/yotam/work/pileheads?ref=ci', '/he/work/pileheads?ref=ci'],
+  ['/de/yotam/work', '/work'],
+  ['/en/portfolio/pileheads', '/work/pileheads'],
+  ['/he/portfolio/pileheads', '/he/work/pileheads'],
+  ['/cv', '/experience'],
+  ['/he/cv', '/he/experience'],
+  ['/cv/yotam-faraggi-senior-full-stack-product-engineer-cv.pdf',
+   '/cv/yotam-faraggi-senior-full-stack-product-engineer-cv.pdf'],
+  ['/api/cv/render?variant=senior', '/api/cv/render?variant=senior'],
+]) {
+  const res = await request(path);
+  assert(res.status === 308, path + ' expected permanent redirect; got ' + res.status);
+  assert(res.location === new URL(destination, 'https://yotamfaraggi.com').href,
+    path + ' unexpected redirect: ' + res.location);
+  console.log('PASS portfolio redirect', path, res.status, res.location);
+}
 console.log('German 1:1 URL integration smoke tests passed');

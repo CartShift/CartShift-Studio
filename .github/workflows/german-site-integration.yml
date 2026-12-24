@@ -3,19 +3,41 @@ name: German site integration QA
 on:
   pull_request:
     branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review, converted_to_draft]
     paths:
       - '.github/workflows/german-site-integration.yml'
       - 'app/**'
+      # Exclude only authenticated workspace leaf screens; keep auth,
+      # portal layouts, shared components and all public routes in scope.
+      - '!app/*/portal/(workspace)/dashboard/**'
+      - '!app/*/portal/(workspace)/files/**'
+      - '!app/*/portal/(workspace)/projects/**'
+      - '!app/*/portal/(workspace)/requests/**'
+      - '!app/*/portal/(workspace)/settings/**'
+      - '!app/*/portal/(workspace)/team/**'
       - 'components/**'
       - 'content/**'
       - 'i18n/**'
       - 'lib/**'
-      - 'messages/src/de/**'
-      - 'messages/src/en/**'
+      - 'messages/src/**'
+      - 'public/**'
+      - 'package.json'
+      - 'pnpm-lock.yaml'
+      - 'pnpm-workspace.yaml'
+      - 'next.config.*'
+      - 'tsconfig*.json'
+      - 'middleware.*'
+      - 'proxy.*'
+      - 'postcss.config.*'
+      - 'tailwind.config.*'
       - 'scripts/check-german-parity.cjs'
-      - 'scripts/ci/check-german-http.mjs'
-      - 'scripts/qa-portfolio-v5.mjs'
-      - 'scripts/capture-pileheads-evidence.mjs'
+      - 'scripts/ci/**'
+      - 'scripts/merge-translations.js'
+      - 'scripts/validate-translations.js'
+      - 'tests/i18n/**'
+      - 'tests/seo/**'
+      - 'tests/lib/german-routes.test.ts'
+      - 'tests/lib/case-studies-locale.test.ts'
   workflow_dispatch:
 
 permissions:
@@ -40,6 +62,7 @@ env:
 
 jobs:
   german-smoke:
+    if: github.event_name != 'pull_request' || !github.event.pull_request.draft
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -52,8 +75,20 @@ jobs:
           node-version: 24
           cache: pnpm
       - run: pnpm install --frozen-lockfile
+      - name: Restore pinned Puppeteer Chrome
+        id: chrome-cache
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
+        with:
+          path: ~/.cache/puppeteer
+          key: puppeteer-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('pnpm-lock.yaml') }}
       - name: Install Chrome required for existing CV generator and browser QA
         run: pnpm exec puppeteer browsers install chrome
+      - name: Save installed Chrome
+        if: steps.chrome-cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
+        with:
+          path: ~/.cache/puppeteer
+          key: puppeteer-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('pnpm-lock.yaml') }}
       - name: Validate complete public German translation
         run: |
           pnpm i18n:merge
@@ -81,7 +116,6 @@ jobs:
           fi
           node scripts/ci/check-german-http.mjs
           node scripts/ci/check-german-browser.mjs
-          PORTFOLIO_V5_BASE_URL=http://127.0.0.1:3210 V5_QA_WORK_ONLY=1 V5_QA_SCREENSHOTS=1 node scripts/qa-portfolio-v5.mjs
       - name: Upload anonymous Hebrew website visual QA captures
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
@@ -90,18 +124,16 @@ jobs:
           path: .artifacts/website-qa/*.png
           if-no-files-found: ignore
           retention-days: 7
-      - name: Capture public PILEHEADS local bot gameplay evidence
-        if: always()
+      - name: Capture public PILEHEADS local bot gameplay evidence (manual only)
+        if: github.event_name == 'workflow_dispatch'
         continue-on-error: true
         run: node scripts/capture-pileheads-evidence.mjs
-      - name: Upload portfolio visual QA and product captures
-        if: always()
+      - name: Upload manual PILEHEADS product captures
+        if: always() && github.event_name == 'workflow_dispatch'
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: portfolio-work-visual-evidence
-          path: |
-            tmp/yotam-qa/*.png
-            tmp/pileheads-evidence/*
+          path: tmp/pileheads-evidence/*
           if-no-files-found: warn
           retention-days: 7
       - name: Explain release restriction
