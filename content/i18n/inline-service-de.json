@@ -161,6 +161,68 @@
       "ctaDescription": "Fordern Sie eine gezielte Shop-Analyse an. Wir ermitteln die sinnvollsten nächsten technischen Prüfungen.",
       "ctaLabel": "Kostenlose Expertenanalyse anfragen",
       "backLabel": "Shopify-Leistungen entdecken"
+    },
+    "shopify-hebrew-rtl": {
+      "title": "Shopify-Entwicklung auf Hebräisch und RTL für Shops in Israel | CartShift Studio",
+      "description": "Shopify-Shops in vollem Hebräisch mit echtem RTL aufbauen und verbessern: Navigation, Produktseiten, Suche, Warenkorb und Kunden-E-Mails. Beginn mit einer kostenlosen Shop-Prüfung.",
+      "eyebrow": "SHOPIFY AUF HEBRÄISCH UND RTL",
+      "introduction": "Bei CartShift Studio bauen und verbessern wir Shopify-Shops in vollem Hebräisch, mit RTL von Grund auf statt auf ein englisches Theme geklebt. Die Arbeit umfasst Navigation, Produkt- und Kategorieseiten, hebräische Suche, Warenkorb, Kunden-E-Mails und die korrekte Mischung aus Hebräisch, Englisch und Zahlen. Wir arbeiten auf Hebräisch und Englisch, remote, mit Shops in Israel.",
+      "problemsHeading": "Warum kosmetisches RTL nicht reicht",
+      "problems": [
+        "Ein Button auf der falschen Seite oder ein Preis, der sich bei Hebräisch und Zahlen umkehrt.",
+        "Hebräische Suche, die ein vorhandenes Produkt im Shop nicht findet.",
+        "Formulare, Warenkorb und E-Mails, die übersetzt statt lokal wirken.",
+        "Das sind keine Designprobleme. Es sind Stellen, an denen Menschen stoppen und nicht kaufen."
+      ],
+      "workHeading": "Was wir bereits auf Hebräisch gebaut haben",
+      "work": [
+        "Stiletto ist ein live geschalteter hebräischer Shopify-Shop für professionelle Studios, mit B2B-Katalog, Navigation nach Maß und Sammelbestellung.",
+        "Wir haben außerdem ein vollständiges hebräisches Theme mit Passform-Quiz für eine israelische Marke gebaut, derzeit in Kundenprüfung vor dem Launch. Wir stellen es nicht als Live-Shop dar, bevor es tatsächlich startet.",
+        "Wir gehen die Kaufreise wie eine Kundin, die den Shop nicht kennt, und beheben zuerst, was Verkäufe stoppt.",
+        "Navigation, Produkt- und Kategorieseiten, Suche, Warenkorb und E-Mails, alles in vollem Hebräisch mit echtem RTL."
+      ],
+      "processHeading": "So beginnen wir",
+      "process": [
+        {
+          "title": "Link zum Shop senden",
+          "text": "Sagen Sie uns, wo der Shop hängen bleibt. Kein Admin-Zugang nötig."
+        },
+        {
+          "title": "Priorisierte Befunde erhalten",
+          "text": "Wir prüfen die öffentlichen Seiten und senden 3 bis 5 priorisierte Befunde, ohne Verpflichtung."
+        },
+        {
+          "title": "Entscheiden, ob es weitergeht",
+          "text": "Erst dann schlagen wir Umfang und Preis vor, vorab vereinbart. Keine Überraschungen mittendrin und keine unnötige Arbeit."
+        }
+      ],
+      "faqHeading": "Häufige Fragen",
+      "faq": [
+        {
+          "question": "Was kostet das?",
+          "answer": "Es hängt davon ab, was tatsächlich behoben werden muss. Deshalb beginnen wir mit einer kostenlosen Prüfung: Wir gehen den öffentlichen Shop durch, senden 3 bis 5 priorisierte Befunde und schlagen erst dann Umfang und Preis vor, vorab vereinbart."
+        },
+        {
+          "question": "Bauen Sie Shops von Grund auf oder verbessern Sie bestehende?",
+          "answer": "Vor allem verbessern wir Live-Shops. Neuaufbau oder Plattformwechsel nur, wenn das wirklich die richtige Antwort ist."
+        },
+        {
+          "question": "Arbeiten Sie nur mit Shopify?",
+          "answer": "Shopify ist unsere Hauptspezialisierung. In geeigneten Fällen schauen wir auch WooCommerce- und WordPress-Seiten an."
+        },
+        {
+          "question": "Müssen wir Shop-Zugang geben, um zu beginnen?",
+          "answer": "Nein. Die erste Prüfung nutzt öffentliche Seiten. Wenn eine tiefere Prüfung nötig ist, erklären wir warum und fragen vorher um Erlaubnis."
+        },
+        {
+          "question": "Versprechen Sie höhere Verkäufe oder Rankings?",
+          "answer": "Nein. Wir versprechen eine ehrliche Prüfung, einen vorab vereinbarten Umfang und dokumentierte Arbeit. Wer Ergebnisse verspricht, bevor er den Shop gesehen hat, rät."
+        }
+      ],
+      "ctaHeading": "Beginn mit einer kostenlosen Shop-Prüfung",
+      "ctaDescription": "Senden Sie einen Link zu Ihrem Shop und sagen Sie uns, wo er hängen bleibt. Wir senden erste priorisierte Befunde, ohne Shop-Zugang und ohne Verpflichtung.",
+      "ctaLabel": "Kostenlose Expertenprüfung anfordern",
+      "backLabel": "Shopify-Leistungen entdecken"
     }
   },
   "subscriptions": {

@@ -119,9 +119,11 @@ export function generateMetadata(config: SEOConfig, locale?: Locale): Metadata {
 export function generateOrganizationSchema() {
   return {
     '@context': 'https://schema.org',
-    '@type': 'Organization',
+    '@type': ['Organization', 'ProfessionalService'],
     '@id': `${siteUrl}/#organization`,
     name: 'CartShift Studio',
+    alternateName: 'CartShift',
+    email: 'hello@cart-shift.com',
     url: siteUrl,
     logo: {
       '@type': 'ImageObject',
@@ -131,17 +133,45 @@ export function generateOrganizationSchema() {
     },
     image: `${siteUrl}/images/og-default.png`,
     description:
-      'Boutique studio improving existing Shopify stores through product UX, technical SEO, reliable integrations, and maintainable development. Request a personal expert store review.',
+      'Small e-commerce development studio improving existing Shopify stores, especially Hebrew and RTL storefronts for Israeli merchants: product pages, speed, B2B and wholesale flows, inventory sync and technical SEO. Start with a free human store review.',
     foundingDate: '2024',
     slogan: 'Bold eCommerce Solutions Built for Your Vision',
     knowsAbout: [
       'Shopify Development',
+      'Hebrew RTL e-commerce',
+      'Shopify B2B and wholesale',
       'WordPress Development',
       'E-commerce Solutions',
       'Custom Theme Development',
       'Store Migration',
+      'Inventory synchronization',
       'Performance Optimization',
       'SEO for E-commerce',
+    ],
+    areaServed: ['IL', 'DE'],
+    availableLanguage: ['he', 'en'],
+    founder: {
+      '@type': 'Person',
+      '@id': `${siteUrl}/#yotam`,
+      name: 'Yotam Faraggi',
+      jobTitle: 'Founder and lead developer, CartShift Studio',
+      worksFor: { '@id': `${siteUrl}/#organization` },
+      sameAs: [
+        'https://www.linkedin.com/in/yotam-faraggi',
+        'https://github.com/yotamon',
+        'https://yotamfaraggi.com/',
+      ],
+    },
+    makesOffer: [
+      {
+        '@type': 'Offer',
+        name: 'Free store review in Hebrew',
+        description:
+          'Human review of a live store with 3 to 5 prioritized findings, no store access needed and no commitment.',
+        price: '0',
+        priceCurrency: 'ILS',
+        url: `${siteUrl}/he/free-store-review`,
+      },
     ],
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
@@ -178,7 +208,7 @@ export function generateOrganizationSchema() {
       'https://linkedin.com/company/cartshift-studio',
       'https://github.com/CartShift',
       'https://www.facebook.com/cartshiftstudio',
-      'https://www.instagram.com/cartshiftstudio',
+      'https://www.instagram.com/cart.shift/',
     ],
     contactPoint: {
       '@type': 'ContactPoint',
@@ -256,7 +286,6 @@ export function generateProfessionalServiceSchema() {
     image: `${siteUrl}/images/og-default.png`,
     description:
       'Expert Shopify & WordPress development agency specializing in custom e-commerce solutions',
-    priceRange: '$$',
     areaServed: 'Worldwide',
     serviceType: [
       'Web Development',
@@ -470,7 +499,6 @@ export function generateLocalBusinessSchema() {
     description: 'E-commerce development agency specializing in Shopify and WordPress solutions',
     url: siteUrl,
     image: `${siteUrl}/images/og-default.png`,
-    priceRange: '$$',
     // Do not invent a local business address or service radius; those require verified details.
     areaServed: 'Worldwide',
     knowsLanguage: ['English', 'Hebrew', ...(germanMarketingEnabled() ? ['German'] : [])],

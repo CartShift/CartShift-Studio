@@ -16,7 +16,41 @@ import {
 } from '@/lib/seo';
 import { setRequestLocale } from 'next-intl/server';
 import Script from 'next/script';
+import { Link } from '@/i18n/navigation';
 import type { Metadata } from 'next';
+
+const identityCopy = {
+  he: {
+    heading: 'מי אנחנו, במשפט אחד',
+    text: 'CartShift Studio הוא סטודיו קטן לפיתוח מסחר אלקטרוני. אנחנו משפרים חנויות Shopify פעילות, במיוחד חנויות בעברית ו-RTL בישראל: דפי מוצר שלא ממירים, חנות איטית, תהליכי B2B וסיטונאות, סנכרון מלאי ו-SEO טכני. מתחילים מבדיקת חנות חינם עם 3 עד 5 ממצאים מתועדפים, בלי גישה לחנות ובלי התחייבות. המחיר של עבודה נוספת נקבע אחרי הבדיקה, לפי היקף מוסכם מראש.',
+    linkLabel: 'פיתוח Shopify בעברית ו-RTL',
+  },
+  en: {
+    heading: 'Who we are, in one paragraph',
+    text: 'CartShift Studio is a small e-commerce development studio. We improve existing Shopify stores, especially Hebrew and RTL storefronts for Israeli merchants: product pages that do not convert, slow stores, B2B and wholesale flows, inventory sync and technical SEO. We start with a free store review with 3 to 5 prioritized findings, no store access needed and no commitment. Further work is scoped and priced after the review, agreed in writing before it starts.',
+    linkLabel: 'Hebrew and RTL Shopify development',
+  },
+  de: {
+    heading: 'Wer wir sind, in einem Absatz',
+    text: 'CartShift Studio ist ein kleines Studio für E-Commerce-Entwicklung. Wir verbessern bestehende Shopify-Shops, besonders hebräische RTL-Storefronts für Händler in Israel: Produktseiten, die nicht konvertieren, langsame Shops, B2B- und Großhandelsprozesse, Bestandssynchronisation und technisches SEO. Wir beginnen mit einer kostenlosen Shop-Prüfung mit 3 bis 5 priorisierten Befunden, ohne Shop-Zugang und ohne Verpflichtung. Weitere Arbeit wird nach der Prüfung im Umfang und Preis schriftlich vereinbart.',
+    linkLabel: 'Shopify-Entwicklung auf Hebräisch und RTL',
+  },
+} as const;
+
+function IdentitySection({ locale }: { locale: 'en' | 'he' | 'de' }) {
+  const copy = identityCopy[locale];
+  return (
+    <section aria-labelledby="cartshift-identity" className="bg-background px-4 py-14 text-surface-900 dark:bg-surface-950 dark:text-white sm:px-6">
+      <div className="mx-auto max-w-3xl">
+        <h2 id="cartshift-identity" className="text-2xl font-bold">{copy.heading}</h2>
+        <p className="mt-4 text-lg leading-relaxed text-surface-600 dark:text-surface-300">{copy.text}</p>
+        <Link href="/services/shopify-hebrew-rtl" className="mt-5 inline-block font-semibold text-primary-600 hover:text-primary-700">
+          {copy.linkLabel}
+        </Link>
+      </div>
+    </section>
+  );
+}
 
 export async function generateMetadata({
   params,
@@ -95,6 +129,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         dangerouslySetInnerHTML={{ __html: JSON.stringify(professionalServiceSchema) }}
       />
       <Hero />
+      <IdentitySection locale={locale as 'en' | 'he' | 'de'} />
       <ServicesOverview />
       <CaseStudiesTeaser caseStudies={selectedCaseStudies} locale={locale as 'en' | 'he' | 'de'} />
       <Process />

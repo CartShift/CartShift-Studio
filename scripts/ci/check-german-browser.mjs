@@ -24,6 +24,7 @@ const pages = [
   '/services/shopify-conversion-optimization',
   '/services/shopify-b2b-integrations',
   '/services/shopify-performance-seo',
+  '/services/shopify-hebrew-rtl',
   '/services/shopify-subscriptions',
   '/services/wordpress-security',
   '/free-store-review',

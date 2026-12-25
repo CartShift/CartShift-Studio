@@ -7,7 +7,7 @@ import { generateMetadata as createSeoMetadata } from '@/lib/seo';
 import germanServiceCopy from '@/content/i18n/inline-service-de.json';
 
 type Locale = 'en' | 'he' | 'de';
-type ServiceSlug = 'shopify-conversion-optimization' | 'shopify-b2b-integrations' | 'shopify-performance-seo';
+type ServiceSlug = 'shopify-conversion-optimization' | 'shopify-b2b-integrations' | 'shopify-performance-seo' | 'shopify-hebrew-rtl';
 
 interface ServiceContent {
   title: string;
@@ -60,6 +60,8 @@ const services: Record<ServiceSlug, Record<'en' | 'he', ServiceContent>> = {
         { question: 'Can you guarantee a conversion lift?', answer: 'No. Conversion is influenced by traffic quality, offer, pricing, and many other factors. We can identify friction, implement improvements, and measure outcomes when usable data exists.' },
         { question: 'Do you need Shopify admin access for the first review?', answer: 'No. The initial review uses public pages. We request access only if a deeper investigation or implementation requires it.' },
         { question: 'Do we need a new theme?', answer: 'Not necessarily. We prefer targeted, maintainable changes when they address the problem without an unnecessary rebuild.' }
+,
+        { question: 'Why is there traffic but not enough orders?', answer: 'Usually not because there are too few visitors, but because of one place in the journey where people drop off: an unclear product page, shipping revealed only at checkout, search that cannot find, or a slow mobile experience. We find that place in the review, prioritize by impact and effort, and fix it before bringing more traffic.' }
       ],
       ctaHeading: 'Find the highest-impact friction first',
       ctaDescription: 'Tell us about your store. We will review the public customer journey and respond with a small number of prioritized observations.',
@@ -96,6 +98,8 @@ const services: Record<ServiceSlug, Record<'en' | 'he', ServiceContent>> = {
         { question: 'אתם מבטיחים שיפור באחוזי ההמרה?', answer: 'לא. ההמרות מושפעות גם ממחירים, הצעה עסקית, איכות התנועה ועוד. אנחנו יכולים למצוא חיכוך, לשפר את החוויה ולמדוד כשהנתונים מאפשרים זאת.' },
         { question: 'צריך לתת גישת מנהל לסקירה הראשונית?', answer: 'לא. מתחילים מעמודים ציבוריים ומבקשים הרשאות רק במידת הצורך ובהסכמה.' },
         { question: 'חייבים להחליף תבנית?', answer: 'ממש לא. כשאפשר לתקן בצורה ממוקדת ותחזוקתית, זה עדיף על בנייה מחדש ללא צורך.' }
+,
+        { question: 'למה יש תנועה אבל אין מספיק הזמנות?', answer: 'בדרך כלל לא בגלל שאין מספיק מבקרים, אלא בגלל מקום אחד במסלול שבו אנשים נופלים: דף מוצר לא ברור, משלוח שמתגלה רק בקופה, חיפוש שלא מוצא, או מובייל איטי. אנחנו מוצאים את המקום הזה בבדיקה, מתעדפים לפי השפעה ומאמץ, ומתקנים אותו לפני שמביאים עוד תנועה.' }
       ],
       ctaHeading: 'נתחיל במה שהכי מפריע לקונים',
       ctaDescription: 'ספרו לנו על החנות שלכם. נבחן את מסלול הקנייה הציבורי ונחזור עם מספר ממצאים לפי סדר עדיפות.',
@@ -134,6 +138,8 @@ const services: Record<ServiceSlug, Record<'en' | 'he', ServiceContent>> = {
         { question: 'Do we need Shopify Plus for B2B?', answer: 'Some native B2B capabilities depend on Shopify plan eligibility. We review your exact requirements and plan before proposing an approach.' },
         { question: 'Can Make or another automation platform be enough?', answer: 'Sometimes. The right choice depends on order volume, consistency needs, failure recovery, and subscription costs. We will not present an automation workaround as a native platform guarantee.' },
         { question: 'Can you promise inventory will never drift?', answer: 'No system is immune to upstream outages and conflicting changes. Good integrations include reconciliation, monitoring, and explicit ownership for exceptions.' }
+,
+        { question: 'Is Shopify suitable for wholesale selling in Hebrew?', answer: 'Yes, when it is built properly. Business customers do not buy like private customers: they need prices before VAT, bulk ordering, fast search by SKU or size, and clear shipping terms up front. At Stiletto we built exactly that in Hebrew, for verified business accounts only.' }
       ],
       ctaHeading: 'Describe the workflow that is slowing you down',
       ctaDescription: 'Share your store and your operational challenge. We will identify the questions to resolve before proposing a technical solution.',
@@ -170,6 +176,8 @@ const services: Record<ServiceSlug, Record<'en' | 'he', ServiceContent>> = {
         { question: 'חייבים Shopify Plus בשביל B2B?', answer: 'חלק מיכולות ה־B2B המובנות תלויות בתוכנית Shopify. נבדוק את הדרישות והזכאות לפני שנמליץ על פתרון.' },
         { question: 'אפשר להסתפק ב־Make או אוטומציה דומה?', answer: 'לפעמים כן. זה תלוי בנפח הזמנות, צורך בעקביות נתונים, טיפול בתקלות ועלויות. לא נציג פתרון עוקף כהבטחה מובנית של Shopify.' },
         { question: 'אפשר להבטיח שהמלאי תמיד יהיה מסונכרן?', answer: 'לא. גם מערכות טובות מושפעות מתקלות ושינויים סותרים. לכן נדרשים ניטור, מנגנוני התאמה ובעלות ברורה על חריגות.' }
+,
+        { question: 'האם Shopify מתאים למכירה סיטונאית בעברית?', answer: 'כן, אם בונים את זה נכון. לקוחות עסקיים לא קונים כמו לקוחות פרטיים: הם צריכים מחירים לפני מע"מ, הזמנה מרוכזת, חיפוש מהיר לפי מק"ט או מידה, ותנאי משלוח ברורים מראש. ב-Stiletto בנינו בדיוק את זה בעברית, לחשבונות עסקיים מאומתים בלבד.' }
       ],
       ctaHeading: 'איזה תהליך גוזל לכם הכי הרבה זמן?',
       ctaDescription: 'שלחו את כתובת החנות ואת האתגר התפעולי. נגדיר מה צריך לברר לפני שמציעים פתרון.',
@@ -208,6 +216,8 @@ const services: Record<ServiceSlug, Record<'en' | 'he', ServiceContent>> = {
         { question: 'Will fixing Core Web Vitals guarantee better Google rankings?', answer: 'No. Search performance depends on relevance, competition, site quality, and many signals. Performance improvements are valuable for users but do not guarantee ranking changes.' },
         { question: 'Should we install another SEO app?', answer: 'Only when it solves a verified problem. Many canonical, indexing, and structured-data issues are better addressed in the theme or site architecture.' },
         { question: 'Can you work without Search Console access?', answer: 'We can review public pages first, but impressions, queries, indexing details, and outcomes are much clearer with verified Search Console access.' }
+,
+        { question: 'Does a slow store hurt sales and Google visibility?', answer: 'Yes, both. A slow store feels untrustworthy, and Google and AI engines cannot cite a page they cannot read. We check speed, indexability, canonicals, sitemap and content structure, and implement the fixes ourselves. Not a report that stays in a drawer.' }
       ],
       ctaHeading: 'Know what to fix before buying more tools',
       ctaDescription: 'Request a focused store review and we will identify the most useful next technical checks.',
@@ -244,11 +254,91 @@ const services: Record<ServiceSlug, Record<'en' | 'he', ServiceContent>> = {
         { question: 'שיפור Core Web Vitals מבטיח עלייה בדירוגים?', answer: 'לא. הדירוג מושפע מרלוונטיות, תחרות, איכות האתר ומאותות נוספים. שיפור ביצועים חשוב למשתמשים אבל אינו מבטיח שינוי בדירוג.' },
         { question: 'כדאי להתקין עוד אפליקציית SEO?', answer: 'רק אם היא פותרת בעיה מאומתת. בעיות רבות של אינדוקס, canonical ונתונים מובנים נפתרות טוב יותר בתבנית או בארכיטקטורה.' },
         { question: 'אפשר לבדוק בלי גישת Search Console?', answer: 'כן, נתחיל מעמודים ציבוריים. אבל מידע על שאילתות, חשיפות, אינדוקס ותוצאות יהיה מדויק יותר עם גישה מאומתת.' }
+,
+        { question: 'האם חנות איטית פוגעת במכירות ובגוגל?', answer: 'כן, בשתיהן. חנות איטית מרגישה לא אמינה, וגוגל ומנועי AI לא יכולים לצטט עמוד שהם לא מצליחים לקרוא. אנחנו בודקים מהירות, אינדוקס, canonicals, sitemap ומבנה תוכן, ומיישמים את התיקונים בעצמנו. לא דוח שנשאר במגירה.' }
       ],
       ctaHeading: 'נדע מה לתקן לפני שמוסיפים עוד כלים',
       ctaDescription: 'בקשו סקירה ממוקדת לחנות ונזהה אילו בדיקות טכניות הכי כדאי לבצע קודם.',
       ctaLabel: 'בקשת סקירה מקצועית בחינם',
       backLabel: 'לשירותי Shopify'
+    }
+  },
+  'shopify-hebrew-rtl': {
+    he: {
+      title: 'פיתוח Shopify בעברית ו-RTL לחנויות בישראל | CartShift Studio',
+      description: 'בנייה ושיפור של חנויות Shopify בעברית מלאה ו-RTL אמיתי: ניווט, דפי מוצר, חיפוש, עגלה ומיילים. מתחילים מבדיקת חנות חינם.',
+      eyebrow: 'SHOPIFY בעברית ו-RTL',
+      introduction: 'אנחנו ב-CartShift Studio בונים ומשפרים חנויות Shopify בעברית מלאה, עם RTL שנבנה מהיסוד ולא מודבק על תבנית באנגלית. העבודה כוללת ניווט, דפי מוצר וקולקציות, חיפוש בעברית, עגלה, מיילים ללקוחות וערבוב תקין של עברית, אנגלית ומספרים. עובדים בעברית, מרחוק, עם חנויות בישראל.',
+      problemsHeading: 'למה RTL קוסמטי לא מספיק?',
+      problems: [
+        'כפתור בצד הלא נכון או מחיר שמתהפך בערבוב עברית ומספרים.',
+        'חיפוש בעברית שלא מוצא מוצר קיים בחנות.',
+        'טפסים, עגלה ומיילים שנראים מתורגמים ולא מקומיים.',
+        'אלה לא בעיות עיצוב. אלה מקומות שבהם אנשים עוצרים ולא קונים.'
+      ],
+      workHeading: 'מה כבר בנינו בעברית?',
+      work: [
+        'Stiletto היא חנות Shopify חיה בעברית לסטודיואים מקצועיים, עם קטלוג B2B, ניווט לפי מידה ודיאלוג הזמנה מרוכזת.',
+        'בנינו גם תבנית עברית מלאה עם שאלון התאמה למותג ישראלי, שנמצאת בבדיקת לקוחה לפני השקה. לא נציג אותה כחנות חיה עד שהיא באמת תעלה.',
+        'בודקים את מסלול הקנייה כמו לקוחה שלא מכירה את החנות, ומתקנים קודם את מה שעוצר מכירה.',
+        'ניווט, דפי מוצר וקולקציות, חיפוש, עגלה ומיילים, כולם בעברית מלאה ו-RTL אמיתי.'
+      ],
+      processHeading: 'איך מתחילים?',
+      process: [
+        { title: 'שולחים קישור לחנות', text: 'מספרים איפה החנות נתקעת. לא צריך לתת גישה לניהול החנות.' },
+        { title: 'מקבלים ממצאים מתועדפים', text: 'אנחנו בודקים את העמודים הציבוריים ומחזירים 3 עד 5 ממצאים לפי סדר עדיפות, בלי התחייבות.' },
+        { title: 'מחליטים אם ממשיכים', text: 'רק אז מציעים היקף ומחיר מוסכמים מראש. בלי הפתעות באמצע ובלי עבודה מיותרת.' }
+      ],
+      faqHeading: 'שאלות נפוצות',
+      faq: [
+        { question: 'כמה זה עולה?', answer: 'תלוי במה שבאמת צריך לתקן. לכן מתחילים מבדיקה חינם: עוברים על החנות הציבורית, מחזירים 3 עד 5 ממצאים מתועדפים, ורק אז מציעים היקף ומחיר מוסכמים מראש.' },
+        { question: 'אתם בונים חנות מאפס או משפרים חנות קיימת?', answer: 'בעיקר משפרים חנויות פעילות. בונים מאפס או עוברים פלטפורמה רק כשזו באמת התשובה הנכונה.' },
+        { question: 'אתם עובדים רק עם Shopify?', answer: 'Shopify היא ההתמחות המרכזית. במקרים מתאימים בודקים גם WooCommerce ואתרי WordPress.' },
+        { question: 'צריך לתת לכם גישה לחנות כדי להתחיל?', answer: 'לא. הבדיקה הראשונית היא על העמודים הציבוריים. אם צריך בדיקה עמוקה יותר, נסביר ונבקש אישור מראש.' },
+        { question: 'אתם מבטיחים עלייה במכירות או בדירוג?', answer: 'לא. מבטיחים בדיקה כנה, היקף מוסכם מראש, ועבודה שמתועדת. מי שמבטיח תוצאה לפני שראה את החנות, מנחש.' }
+      ],
+      ctaHeading: 'מתחילים בבדיקת חנות חינם',
+      ctaDescription: 'שלחו קישור לחנות וספרו איפה היא נתקעת. נחזור עם ממצאים ראשוניים מתועדפים, בלי גישה לחנות ובלי התחייבות.',
+      ctaLabel: 'בקשת סקירה מקצועית בחינם',
+      backLabel: 'לשירותי Shopify'
+    },
+    en: {
+      title: 'Hebrew and RTL Shopify Development for Israeli Stores | CartShift Studio',
+      description: 'Building and improving Shopify stores in full Hebrew with real RTL: navigation, product pages, search, cart and customer emails. Start with a free store review.',
+      eyebrow: 'SHOPIFY IN HEBREW AND RTL',
+      introduction: 'At CartShift Studio we build and improve Shopify stores in full Hebrew, with RTL built from the ground up rather than pasted onto an English theme. The work covers navigation, product and collection pages, Hebrew search, cart, customer emails and correct mixing of Hebrew, English and numbers. We work in Hebrew and English, remotely, with stores in Israel.',
+      problemsHeading: 'Why cosmetic RTL is not enough',
+      problems: [
+        'A button on the wrong side, or a price that flips when Hebrew meets numbers.',
+        'Hebrew search that cannot find a product that exists in the store.',
+        'Forms, cart and emails that look translated rather than local.',
+        'These are not design problems. They are places where people stop and do not buy.'
+      ],
+      workHeading: 'What we have already built in Hebrew',
+      work: [
+        'Stiletto is a live Hebrew Shopify store for professional studios, with a B2B catalog, gauge-first navigation and a bulk-order dialog.',
+        'We also built a full Hebrew theme with a fit quiz for an Israeli brand, currently in client review before launch. We will not present it as a live store until it actually launches.',
+        'We walk the buying journey like a customer who does not know the store, and fix what stops sales first.',
+        'Navigation, product and collection pages, search, cart and emails, all in full Hebrew with real RTL.'
+      ],
+      processHeading: 'How to start',
+      process: [
+        { title: 'Send a link to your store', text: 'Tell us where the store gets stuck. No store admin access is needed.' },
+        { title: 'Get prioritized findings', text: 'We review the public pages and return 3 to 5 prioritized findings, with no commitment.' },
+        { title: 'Decide whether to continue', text: 'Only then do we propose a scope and price agreed in advance. No surprises midway and no unnecessary work.' }
+      ],
+      faqHeading: 'Common questions',
+      faq: [
+        { question: 'How much does it cost?', answer: 'It depends on what actually needs fixing. That is why we start with a free review: we go over the public store, return 3 to 5 prioritized findings, and only then propose a scope and price agreed in advance.' },
+        { question: 'Do you build stores from scratch or improve existing ones?', answer: 'Mainly we improve live stores. We build from scratch or migrate platforms only when that is genuinely the right answer.' },
+        { question: 'Do you work only with Shopify?', answer: 'Shopify is our main specialty. In suitable cases we also look at WooCommerce and WordPress sites.' },
+        { question: 'Do we need to give you store access to start?', answer: 'No. The first review uses public pages. If a deeper review is needed, we explain why and ask for approval first.' },
+        { question: 'Do you promise higher sales or rankings?', answer: 'No. We promise an honest review, a scope agreed in advance, and documented work. Anyone who promises results before seeing the store is guessing.' }
+      ],
+      ctaHeading: 'Start with a free store review',
+      ctaDescription: 'Send a link to your store and tell us where it gets stuck. We will return initial prioritized findings, with no store access and no commitment.',
+      ctaLabel: 'Request a free expert review',
+      backLabel: 'Explore Shopify services'
     }
   }
 };
@@ -264,7 +354,9 @@ function isServiceSlug(slug: string): slug is ServiceSlug {
 function getServiceContent(slug: ServiceSlug, locale: Locale): ServiceContent {
   // Same page component, FAQ, process and imagery for every locale.
   // German copy is a 1:1 structural translation of the existing English record.
-  return locale === 'de' ? germanServiceCopy.shopify[slug] : services[slug][locale];
+  return locale === 'de'
+    ? (germanServiceCopy.shopify as Record<string, ServiceContent>)[slug] ?? services[slug].en
+    : services[slug][locale];
 }
 
 export async function generateMetadata({
