@@ -39,7 +39,7 @@ export const ShopifyTemplate: React.FC = () => {
               ? 'מתחילים באבחון אמיתי ובוחרים את הפתרון המתאים — לא עוד אפליקציה או בנייה מחדש בלי צורך.'
               : 'Start with the actual problem, not a generic score or an unnecessary rebuild.'}
           </p>
-          <div className="mt-8 grid gap-5 md:grid-cols-3">
+          <div className="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
             {([
               {
                 slug: 'shopify-conversion-optimization',
@@ -61,6 +61,13 @@ export const ShopifyTemplate: React.FC = () => {
                 he: 'SEO טכני וביצועים',
                 enDesc: 'Indexability, canonicals, storefront scripts, and site performance.',
                 heDesc: 'אינדוקס, כתובות קנוניות, סקריפטים ומהירות החנות.'
+              },
+              {
+                slug: 'shopify-hebrew-rtl',
+                en: 'Hebrew & RTL Shopify',
+                he: 'Shopify בעברית ו-RTL',
+                enDesc: 'Full Hebrew storefronts with real RTL: navigation, search, cart and emails.',
+                heDesc: 'חנויות בעברית מלאה ו-RTL אמיתי: ניווט, חיפוש, עגלה ומיילים.'
               }
             ] as const).map(item => (
               <Link key={item.slug}

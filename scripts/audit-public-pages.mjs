@@ -13,7 +13,7 @@ const common = [
   '/solutions/wordpress', '/solutions/seo', '/work', '/blog',
   '/tools', '/tools/client-portal', '/privacy', '/terms', '/pricing', '/maintenance',
   '/services/shopify-conversion-optimization', '/services/shopify-b2b-integrations',
-  '/services/shopify-performance-seo',
+  '/services/shopify-performance-seo', '/services/shopify-hebrew-rtl',
   ...['fashion', 'food', 'health', 'tech', 'arts', 'local'].map(s => '/industries/' + s),
   ...slugs('content/blog').map(s => '/blog/' + s),
   ...slugs('content/case-studies').map(s => '/work/' + s),

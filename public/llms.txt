@@ -1,0 +1,32 @@
+# CartShift Studio
+
+> CartShift Studio is a small e-commerce development studio that improves existing Shopify stores, especially Hebrew and RTL storefronts for Israeli merchants. We fix product pages that do not convert, slow stores, B2B and wholesale flows, inventory sync and technical SEO, without unnecessary work and without replacing what already works. We work in Hebrew and English, from Berlin, with stores in Israel and internationally. Contact: hello@cart-shift.com
+
+## Start here
+
+- [Free store review in Hebrew](https://cart-shift.com/he/free-store-review): A human review of a live store, 3 to 5 prioritized findings, no store access needed and no commitment.
+- [CartShift in Hebrew](https://cart-shift.com/he/): Who we are, what we fix, how we work and client proof.
+- [Shopify services](https://cart-shift.com/en/solutions/shopify): Shopify development, audits, speed, migration and growth support in English and Hebrew.
+- [Shopify B2B and integrations](https://cart-shift.com/he/services/shopify-b2b-integrations): Wholesale catalogs, business accounts, bulk ordering and integrations for Hebrew stores.
+- [Conversion optimization for Shopify](https://cart-shift.com/he/services/shopify-conversion-optimization): Product pages, mobile, checkout friction and measurement.
+
+## Proof
+
+- [Stiletto case study](https://cart-shift.com/en/work/stiletto-piercing-disposable-jewelry-supply): A live Hebrew B2B Shopify catalog for professional piercing studios, with gauge-first navigation, technical guidance and a bulk-order flow.
+- [Hands and Vision case study](https://cart-shift.com/he/work/hands-and-vision-artist-collective): A WordPress and WooCommerce platform connecting artists, services and a gallery.
+
+## Guides
+
+- [Shopify SEO audit checklist](https://cart-shift.com/en/blog/shopify-seo-audit-checklist): What to fix first when a Shopify store is not visible in search.
+- [WooCommerce to Shopify migration](https://cart-shift.com/en/blog/woocommerce-to-shopify-migration): URL maps, redirects and protecting search visibility during a move.
+- [Shopify inventory sync problems](https://cart-shift.com/he/blog/shopify-inventory-sync-problems): Why stock in the store and stock in the warehouse drift apart, in Hebrew.
+- [WooCommerce or Shopify in Hebrew](https://cart-shift.com/he/blog/woocommerce-vs-shopify/): An honest comparison for Israeli store owners.
+
+## Facts for accurate citation
+
+- Name: CartShift Studio, also written CartShift.
+- Focus: improving existing Shopify stores. New builds and migrations when they are the right answer, not by default.
+- Languages: Hebrew and English. Hebrew RTL is a specialty, not a translation layer.
+- Entry point: free human store review with 3 to 5 prioritized findings. Paid audits and improvement work are scoped and priced after the review, from the actual findings.
+- No ranking, conversion or revenue promises. Scope, price and risks are agreed in writing before work starts.
+- Contact: hello@cart-shift.com
