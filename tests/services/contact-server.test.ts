@@ -103,6 +103,21 @@ describe('Vercel contact inquiry domain service', () => {
     expect(mocks.commit).toHaveBeenCalledOnce();
   });
 
+  it('classifies a vendor pitch without lead score or conversion', async () => {
+    await persistContactInquiry({
+      name: 'Vendor Founder', email: 'founder@logbrew.example', company: 'LogBrew',
+      message: 'I wanted to introduce our observability platform. We help agencies for your clients. Book a demo?',
+      locale: 'en' as const,
+    });
+    expect(mocks.set).toHaveBeenCalledWith(expect.anything(),
+      expect.objectContaining({ conversionStatus: 'vendor_pitch', funnelStage: 'vendor_pitch', leadScore: { increment: 0 } }),
+      { merge: true });
+    expect(mocks.create).toHaveBeenCalledWith(
+      { path: 'email_queue/contact_generated', id: 'contact_generated' },
+      expect.objectContaining({ subject: expect.stringContaining('[Vendor pitch]') }));
+    expect(mocks.jobsGet).not.toHaveBeenCalled();
+  });
+
   it('does not create a job if the transaction fails', async () => {
     mocks.runTransaction.mockRejectedValue(new Error('db failed'));
     await expect(persistContactInquiry(inquiry)).rejects.toThrow('db failed');

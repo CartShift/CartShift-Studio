@@ -12,6 +12,7 @@ interface ContactFormNotificationProps {
   message?: string | null;
   locale: string;
   leadsUrl: string;
+  classification?: string | null;
 }
 
 export const ContactFormNotification = ({
@@ -22,12 +23,18 @@ export const ContactFormNotification = ({
   message,
   locale,
   leadsUrl,
+  classification,
 }: ContactFormNotificationProps) => {
   const isHe = locale === 'he';
-  const title = isHe ? 'פנייה חדשה מהאתר' : 'New website inquiry';
-  const intro = isHe
-    ? 'התקבלה פנייה חדשה מטופס יצירת הקשר.'
-    : 'A new high-intent inquiry was submitted via the contact form.';
+  const isVendorPitch = classification === 'vendor_pitch';
+  const title = isVendorPitch
+    ? 'Vendor pitch (not a store lead)'
+    : isHe ? 'פנייה חדשה מהאתר' : 'New website inquiry';
+  const intro = isVendorPitch
+    ? 'This looks like a vendor selling to CartShift, not a store inquiry. No reply needed unless relevant.'
+    : isHe
+      ? 'התקבלה פנייה חדשה מטופס יצירת הקשר.'
+      : 'A new inquiry was submitted via the contact form.';
   const activeLocale = isHe ? 'he' : 'en';
   const align = isHe ? ('right' as const) : ('left' as const);
   const valueAlign = isHe ? ('left' as const) : ('right' as const);
@@ -35,7 +42,7 @@ export const ContactFormNotification = ({
   return (
     <Layout locale={activeLocale} title={title} preview={`${name} — ${projectType || 'inquiry'}`}>
       <EmailHero
-        eyebrow={isHe ? 'ליד חדש' : 'New lead'}
+        eyebrow={isVendorPitch ? 'Vendor pitch' : isHe ? 'ליד חדש' : 'New lead'}
         title={title}
         description={intro}
         align={align}

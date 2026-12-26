@@ -4,6 +4,7 @@ import { randomBytes, createHash } from 'node:crypto';
 import { FieldValue } from 'firebase-admin/firestore';
 import { adminDb } from '@/lib/firebase-admin';
 import type { ContactFormData } from '@/lib/validation';
+import { classifyInquiry } from '@/lib/services/inquiry-classification';
 
 const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -35,15 +36,21 @@ export async function persistContactInquiry(input: ContactFormData): Promise<{ s
   const message = input.message || null;
   const teamEmail = process.env.CONTACT_EMAIL || 'hello@cart-shift.com';
   const portalBase = (process.env.PORTAL_BASE_URL || 'https://portal.cart-shift.com').replace(/\/$/, '');
-  const subject = locale === 'he'
-    ? `פנייה חדשה: ${name}${projectType ? ` — ${projectType}` : ''}`
-    : `New inquiry: ${name}${projectType ? ` — ${projectType}` : ''}`;
+  const { classification, vendorSignals, storeSignals } = classifyInquiry({
+    message, company, projectType, interest,
+  });
+  const isVendorPitch = classification === 'vendor_pitch';
+  const subject = isVendorPitch
+    ? `[Vendor pitch] ${name}${company ? ` — ${company}` : ''}`
+    : locale === 'he'
+      ? `פנייה חדשה: ${name}${projectType ? ` — ${projectType}` : ''}`
+      : `New inquiry: ${name}${projectType ? ` — ${projectType}` : ''}`;
 
   await db.runTransaction(async tx => {
     const leadSnapshot = await tx.get(leadRef);
     const existing = leadSnapshot.data() || {};
     tx.create(submissionRef, {
-      name, email, interest, message, company, projectType,
+      name, email, interest, message, company, projectType, classification, vendorSignals, storeSignals,
       locale, attribution: input.attribution || null, timestamp: now,
     });
 
@@ -62,9 +69,10 @@ export async function persistContactInquiry(input: ContactFormData): Promise<{ s
       sources: FieldValue.arrayUnion('contact_form'),
       marketingConsent: existing.marketingConsent === true,
       subscribeNewsletter: existing.subscribeNewsletter === true,
-      conversionStatus: 'project_inquiry',
-      funnelStage: 'converted',
-      leadScore: FieldValue.increment(60),
+      conversionStatus: isVendorPitch ? 'vendor_pitch' : 'project_inquiry',
+      funnelStage: isVendorPitch ? 'vendor_pitch' : 'converted',
+      classification,
+      leadScore: FieldValue.increment(isVendorPitch ? 0 : 60),
       unsubscribeToken: existing.unsubscribeToken || randomBytes(24).toString('hex'),
       lastEngagedAt: now,
       updatedAt: now,
@@ -72,7 +80,7 @@ export async function persistContactInquiry(input: ContactFormData): Promise<{ s
     }, { merge: true });
 
     tx.create(marketingEventRef, {
-      leadId, type: 'project_inquiry_started', source: 'contact_form',
+      leadId, type: isVendorPitch ? 'vendor_pitch_received' : 'project_inquiry_started', source: 'contact_form', classification,
       locale, attribution: input.attribution || null, createdAt: now,
     });
 
@@ -82,7 +90,7 @@ export async function persistContactInquiry(input: ContactFormData): Promise<{ s
       subject,
       templateName: 'contact_form_notification',
       data: {
-        name, email, company, projectType: projectType || interest,
+        name, email, company, projectType: projectType || interest, classification,
         message, locale, leadsUrl: `${portalBase}/${locale === 'de' ? 'en' : locale}/portal/agency/leads`,
       },
       tags: [{ name: 'type', value: 'contact_form_notification' }],
@@ -94,6 +102,7 @@ export async function persistContactInquiry(input: ContactFormData): Promise<{ s
   // Nurture sends are also blocked by their worker when the lead is converted.
   // Cancel pending jobs proactively; a failure here must not lose the inquiry.
   try {
+    if (isVendorPitch) return { submissionId: submissionRef.id };
     const jobs = await db.collection('marketing_email_jobs')
       .where('leadId', '==', leadId).where('status', '==', 'pending').limit(100).get();
     if (!jobs.empty) {
